@@ -1,0 +1,62 @@
+* { box-sizing: border-box; }
+  body { margin: 0; padding: 1.4rem 1.2rem 3rem; background: var(--bg); color: var(--ink); font: 16px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  .muster { max-width: 60rem; margin: 0 auto; }
+  h1 { font-size: 1.45rem; margin: 0 0 .35rem; letter-spacing: -.01em; }
+  .unter { color: var(--ink-2); margin: 0 0 1.1rem; max-width: 46rem; }
+  .teile { display: flex; flex-wrap: wrap; gap: .4rem 1.1rem; margin: 0 0 1.8rem; padding: 0; list-style: none; font-size: .85rem; color: var(--ink-2); }
+  .teile b { display: inline-grid; place-items: center; width: 1.15rem; height: 1.15rem; border-radius: 50%; background: var(--glass-hi); color: var(--ink); font-size: .72rem; margin-right: .3rem; }
+  .abschnitt { margin: 1.8rem 0 .7rem; font-size: .78rem; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-2); }
+
+  .raster { display: grid; grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); gap: .8rem; }
+
+  /* Das gemeinsame Skelett. Jede Kachel ist nur eine andere Füllung davon. */
+  .kachel {
+    display: flex;
+    flex-direction: column;
+    gap: .3rem;
+    min-height: 9.4rem;
+    padding: .9rem 1rem .95rem;
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    background: linear-gradient(160deg, var(--card-a), var(--card-b));
+    box-shadow: var(--card-shadow);
+  }
+  .kachel-kopf { display: flex; align-items: center; justify-content: space-between; gap: .6rem; }
+  .kachel-kopf h2 { margin: 0; font-size: .95rem; font-weight: 650; letter-spacing: -.005em; }
+  .kachel-wert { font-size: 1.7rem; font-weight: 650; line-height: 1.15; font-variant-numeric: tabular-nums; letter-spacing: -.02em; }
+  .kachel-wert small { font-size: .95rem; font-weight: 550; color: var(--ink-2); margin-left: .15rem; }
+  .kachel-hinweis { margin: 0; color: var(--ink-2); font-size: .84rem; }
+  .kachel-fuss { margin: .1rem 0 0; color: var(--ink-2); font-size: .78rem; }
+
+  .chip {
+    flex: none;
+    padding: .14rem .58rem;
+    border: 1px solid color-mix(in srgb, var(--accent) 42%, transparent);
+    border-radius: 999px;
+    background: color-mix(in srgb, var(--accent) 12%, transparent);
+    color: var(--accent);
+    font-size: .74rem;
+    font-weight: 600;
+    white-space: nowrap;
+  }
+  .chip.offen { border-color: var(--line-2); background: none; color: var(--ink-2); }
+
+  .balken { margin-top: auto; height: 5px; border-radius: 3px; background: rgba(var(--w), .12); overflow: hidden; }
+  .balken i { display: block; height: 100%; border-radius: 3px; background: var(--accent); }
+  .balken i.gut { background: #3ddc97; }
+  .balken i.schlecht { background: #f2707c; }
+  .balken i.ruhig { background: var(--ink-2); }
+
+  .gut { color: #3ddc97; }
+  .schlecht { color: #f2707c; }
+
+
+/* Notiz: volle Breite und mehr Höhe, weil dort Text steht statt einer Zahl. */
+.kachel-notiz { grid-column: 1 / -1; min-height: 11rem; }
+.kachel-notiz .notiz-text {
+  margin: .3rem 0 .6rem;
+  font-size: 1.05rem;
+  line-height: 1.5;
+  color: var(--ink-2);
+  white-space: pre-wrap;
+}

@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gewicht — Entwurf</title>
+<link rel="stylesheet" href="/mockups/gewicht.css">
+</head>
+<body>
+  <h1>Gewicht — wie ich das Widget bearbeiten würde</h1>
+  <p class="lead">Zwei Kachel-Varianten für die Startseite, darunter das Fenster beim Antippen.</p>
+
+  <div class="reihe">
+    <div>
+      <p class="label">Variante A — mit Verlauf</p>
+      <div class="kachel">
+        <div class="kopf"><span class="sym">⚖</span><h2>Gewicht</h2></div>
+        <div class="wert">89,5<small>kg</small></div>
+        <div class="delta runter">▼ 1,3 kg <span>seit 14 Tagen</span></div>
+        <div class="kurve">
+          <svg viewBox="0 0 300 78" preserveAspectRatio="none" aria-hidden="true">
+            <line x1="0" y1="26" x2="300" y2="26" stroke="#2b3140" stroke-width="1" stroke-dasharray="4 4"/>
+            <polyline points="4,16 62,24 120,32 178,40 236,48 296,56"
+              fill="none" stroke="#7f8cff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="296" cy="56" r="4" fill="#7f8cff"/>
+          </svg>
+        </div>
+        <div class="fuss">
+          <p>Ziel <strong>82 kg</strong> · noch 7,5 kg</p>
+          <button class="btn">Eintragen</button>
+        </div>
+      </div>
+    </div>
+
+    <div>
+      <p class="label">Variante B — kompakt</p>
+      <div class="kachel">
+        <div class="kopf"><span class="sym">⚖</span><h2>Gewicht</h2></div>
+        <div class="wert">89,5<small>kg</small></div>
+        <div class="delta runter">▼ 0,4 kg <span>zur Vorwoche</span></div>
+        <div class="fuss" class="fuss-oben">
+          <p>Stand <strong>23.11.2026</strong></p>
+          <button class="btn sek">Eintragen</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <p class="label label-abstand">Beim Antippen</p>
+  <div class="fenster">
+    <h2>Gewicht</h2>
+    <p class="sub">Letzter Stand 23.11.2026 · 89,5 kg</p>
+
+    <div class="zwei">
+      <div class="feld">
+        <label for="kg">Gewicht (kg)</label>
+        <input id="kg" type="number" step="0.1" value="89.5">
+      </div>
+      <div class="feld">
+        <label for="datum">Datum</label>
+        <input id="datum" type="date" value="2026-11-25">
+      </div>
+    </div>
+    <div class="feld">
+      <label for="notiz">Notiz (optional)</label>
+      <input id="notiz" type="text" placeholder="z. B. nach dem Sport">
+    </div>
+
+    <ul class="liste">
+      <li><span class="datum">23.11.</span><span class="kg">89,5 kg</span></li>
+      <li><span class="datum">20.11.</span><span class="kg">89,7 kg</span></li>
+      <li><span class="datum">17.11.</span><span class="kg">89,9 kg</span></li>
+      <li><span class="datum">14.11.</span><span class="kg">90,1 kg</span></li>
+      <li><span class="datum">11.11.</span><span class="kg">90,4 kg</span></li>
+    </ul>
+
+    <div class="aktionen">
+      <button class="btn">Speichern</button>
+      <button class="btn sek">Schließen</button>
+    </div>
+  </div>
+</body>
+</html>

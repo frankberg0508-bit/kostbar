@@ -1,0 +1,16 @@
+# Ballast draussen lassen. data/, User/ und katalog/ kommen komplett ins Image
+# (Aufbauphase: ein Image = ein Neustart, keine Volumes fuer die Daten).
+node_modules
+.git
+test
+privat
+public/uploads
+*.log
+
+# Alte Datenbank-Sicherungen gehoeren nicht ins Image.
+data/backup
+data/sicherungen
+data/kostbar-alt.db
+data/kostbar-alt.db-wal
+data/kostbar-alt.db-shm
+data/kostbar-vor-*

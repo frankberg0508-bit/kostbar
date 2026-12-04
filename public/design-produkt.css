@@ -1,0 +1,65 @@
+:root{
+  --bg:#0f1013;--ink:#ececf0;--ink-2:#a9abb4;--line:rgba(255,255,255,.08);
+  --line-2:rgba(255,255,255,.15);--card:rgba(255,255,255,.045);--solid:#1a1b20;
+  --accent:#3ddc97;--on:#03140c;
+}
+*{box-sizing:border-box}
+body{margin:0;padding:2rem 1.25rem 4rem;color:var(--ink);font-family:'Inter Variable','Segoe UI',system-ui,sans-serif;
+  background:radial-gradient(ellipse at 50% 0,rgba(61,220,151,.09),transparent 34rem),var(--bg)}
+.wrap{max-width:76rem;margin:0 auto}
+h1{font-size:1.3rem;margin:0 0 .35rem}
+.lead{color:var(--ink-2);font-size:.9rem;margin:0 0 1.8rem}
+.grid{display:grid;gap:1.4rem;grid-template-columns:repeat(auto-fit,minmax(21rem,1fr))}
+.v{background:linear-gradient(180deg,rgba(255,255,255,.06),rgba(255,255,255,.02));
+  border:1px solid var(--line);border-radius:20px;padding:1.1rem;box-shadow:0 26px 50px -30px rgba(0,0,0,.85)}
+.v h2{font-size:.95rem;margin:.1rem 0 .15rem;display:flex;align-items:center;gap:.5rem}
+.v h2 em{font-style:normal;font-size:.68rem;width:1.35rem;height:1.35rem;border-radius:50%;
+  display:grid;place-items:center;background:rgba(61,220,151,.16);color:var(--accent);border:1px solid rgba(61,220,151,.35)}
+.v .hint{color:var(--ink-2);font-size:.78rem;line-height:1.45;margin:.2rem 0 1rem;min-height:2.2rem}
+label{font-size:.74rem;color:var(--ink-2);letter-spacing:.01em}
+input,select{font:inherit;font-size:.88rem;color:var(--ink);height:2.55rem;padding:0 .75rem;
+  border-radius:10px;border:1px solid var(--line-2);background:rgba(0,0,0,.3);width:100%}
+input:focus,select:focus{outline:2px solid rgba(61,220,151,.45);outline-offset:1px;border-color:transparent}
+.btn{height:2.65rem;padding:0 1.1rem;border-radius:12px;border:0;cursor:pointer;font-weight:600;font-size:.86rem;
+  background:linear-gradient(120deg,#6cf2b6,#3ddc97 48%,#1fb5a0);color:var(--on)}
+.btn.sek{background:transparent;border:1px solid var(--line-2);color:var(--ink);font-weight:500}
+.aktion{display:flex;gap:.55rem;margin-top:.95rem}
+
+/* A – Gruppen */
+.a-group{border:1px solid var(--line);border-radius:14px;background:rgba(0,0,0,.16);padding:.8rem;margin-bottom:.65rem}
+.a-group>b{display:block;font-size:.68rem;letter-spacing:.09em;text-transform:uppercase;color:var(--ink-2);margin-bottom:.55rem;font-weight:600}
+.feld{display:flex;flex-direction:column;gap:.25rem;min-width:0}
+.row{display:grid;gap:.55rem;grid-template-columns:1fr 1fr}
+.row.eng{grid-template-columns:2fr 1fr}
+.einheit{display:flex;align-items:center;border:1px solid var(--line-2);border-radius:10px;background:rgba(0,0,0,.3);height:2.55rem}
+.einheit input{border:0;background:none;text-align:right;height:100%}
+.einheit i{font-style:normal;font-size:.78rem;color:var(--ink-2);padding:0 .7rem 0 .35rem}
+.a-nw{display:grid;gap:.55rem;grid-template-columns:1fr 1fr}
+.schalter{display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  border:1px solid var(--line);border-radius:12px;padding:.65rem .8rem;margin-top:.7rem;background:rgba(0,0,0,.12)}
+.schalter span{font-size:.8rem;color:var(--ink-2)}
+.schalter b{width:2.5rem;height:1.45rem;border-radius:99px;background:rgba(255,255,255,.14);position:relative;flex:none}
+.schalter b::after{content:"";position:absolute;top:.18rem;left:.2rem;width:1.09rem;height:1.09rem;border-radius:50%;background:#fff;transition:.15s}
+.schalter b.an{background:var(--accent)}
+.schalter b.an::after{left:auto;right:.2rem;background:var(--on)}
+
+/* B – Tabelle */
+.b-kopf{display:grid;grid-template-columns:1.1fr .9fr;gap:.55rem;margin-bottom:.9rem}
+.b-table{width:100%;border-collapse:collapse;margin-top:.2rem}
+.b-table td{padding:0 0 .4rem}
+.b-table td.l{font-size:.8rem;color:var(--ink-2);padding-right:.7rem;white-space:nowrap}
+.b-table input{height:2.3rem;text-align:right;padding-right:.7rem}
+.b-table td.u{font-size:.76rem;color:var(--ink-2);width:2.6rem;padding-left:.45rem}
+.b-ean{display:flex;gap:.5rem;align-items:center;font-size:.74rem;color:var(--ink-2);margin-bottom:.9rem}
+.b-ean input{height:2.3rem;font-size:.8rem}
+
+/* C – Stepper */
+.schritte{display:flex;gap:.3rem;margin-bottom:.9rem}
+.schritte i{flex:1;height:4px;border-radius:99px;background:rgba(255,255,255,.12)}
+.schritte i.on{background:var(--accent)}
+.c-titel{font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:.6rem}
+.c-feld{margin-bottom:.6rem}
+.c-hinweis{font-size:.74rem;color:var(--ink-2);margin:.4rem 0 0;line-height:1.45}
+
+.mt{margin-top:.55rem}
+.b-ean input.kurz{width:5rem;text-align:right}

@@ -1,0 +1,15 @@
+{
+  "appId": "de.kostbar.app",
+  "appName": "Kostbar",
+  "webDir": "android-web",
+  "server": {
+    "androidScheme": "https",
+    "url": "https://beispiel.de",
+    "cleartext": false
+  },
+  "android": {
+    "allowMixedContent": false,
+    "captureInput": false,
+    "adjustMarginsForEdgeToEdge": "force"
+  }
+}

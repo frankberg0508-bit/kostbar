@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anima — Einstellungen (Mockup 2)</title>
+<link rel="stylesheet" href="einstellungen-neu.css">
+</head>
+<body>
+<div class="buehne">
+
+  <aside class="leiste">
+    <div class="leiste-kopf">
+      <span class="marke">Anima</span>
+      <button class="icon" type="button" aria-label="Menü">⋮</button>
+    </div>
+
+    <input class="suche" type="search" placeholder="Einstellungen durchsuchen …" aria-label="Einstellungen durchsuchen">
+
+    <div class="leiste-rolle">
+      <h4>Anima &amp; Chat</h4>
+      <button class="eintrag ist-aktiv" type="button" data-seite="modelle">
+        <span class="ico i-blau">◈</span>
+        <span class="txt"><b>Agenten &amp; Modelle</b><i>Modelle, Stimme, Ansicht</i></span>
+      </button>
+      <button class="eintrag" type="button" data-seite="multi">
+        <span class="ico i-violett">⬡</span>
+        <span class="txt"><b>Multi-Chat · Gruppen</b><i>Moderator, Räume, Status</i></span>
+      </button>
+      <button class="eintrag" type="button" data-seite="chat">
+        <span class="ico i-orange">◍</span>
+        <span class="txt"><b>Chat &amp; Design</b><i>Design, Eingabe, Energie</i></span>
+      </button>
+
+      <h4>Anima Hülle · Nativ</h4>
+      <button class="eintrag" type="button" data-seite="laufzeit">
+        <span class="ico i-tuerkis">⛨</span>
+        <span class="txt"><b>Laufzeit &amp; Tresor</b><i>Limits, Secrets, Tresor</i></span>
+      </button>
+      <button class="eintrag" type="button" data-seite="cron">
+        <span class="ico i-rot">◷</span>
+        <span class="txt"><b>Cron · Webhooks · Kanäle</b><i>Zeitplan, Trigger, Kanäle</i></span>
+      </button>
+      <button class="eintrag" type="button" data-seite="skills">
+        <span class="ico i-lila">✧</span>
+        <span class="txt"><b>Skills · Plugins · MCP</b><i>Fähigkeiten, Lexikon, Tools</i></span>
+      </button>
+      <button class="eintrag" type="button" data-seite="kanban">
+        <span class="ico i-gruen">▤</span>
+        <span class="txt"><b>Kanban · System · Doku</b><i>Boards, Diagnose, Zielliste</i></span>
+      </button>
+
+      <h4>Wissen &amp; Sicherheit</h4>
+      <button class="eintrag" type="button" data-seite="wissen">
+        <span class="ico i-violett">◎</span>
+        <span class="txt"><b>Wissen &amp; Auto-Scan</b><i>Regeln, Pfade, Zeitplan</i></span>
+      </button>
+      <button class="eintrag" type="button" data-seite="keys">
+        <span class="ico i-gruen">⚿</span>
+        <span class="txt"><b>Privatsphäre &amp; Keys</b><i>MCP-Schlüssel, Rechte</i></span>
+      </button>
+      <button class="eintrag" type="button" data-seite="daten">
+        <span class="ico i-blau">▣</span>
+        <span class="txt"><b>Daten &amp; Speicher</b><i>Sicherungen, Pfade, Export</i></span>
+      </button>
+    </div>
+  </aside>
+
+  <section class="inhalt-bereich">
+    <header class="kopf">
+      <div>
+        <h1 id="seiten-titel">Agenten &amp; Modelle</h1>
+        <p id="seiten-unter">Modelle, Stimme und Darstellung je Agent</p>
+      </div>
+      <button class="icon gross" type="button" aria-label="Schließen">✕</button>
+    </header>
+
+    <nav class="untertabs" id="untertabs" role="tablist" aria-label="Unterbereiche"></nav>
+
+    <div class="roll" id="seiten"></div>
+  </section>
+
+</div>
+<script src="einstellungen-neu.js"></script>
+</body>
+</html>

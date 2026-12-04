@@ -1,0 +1,15 @@
+[
+  { "barcode": "4000000000001", "name": "Magerquark", "marke": "Testhof", "laden": "Testmarkt", "zutatKey": "magerquark",
+    "packung": { "menge": 500, "einheit": "g" },
+    "je100g": { "kcal": 66, "kh": 4.1, "zucker": 4.1, "eiweiss": 12, "fett": 0.2, "ballaststoffe": null },
+    "bild": "katalog/bilder/produkte/4000000000001.png", "bildQuelle": "https://world.openfoodfacts.org/product/4000000000001",
+    "lizenz": "CC BY-SA 3.0", "quelle": "off", "stand": "2026-11-18" },
+  { "barcode": "4000000000002", "name": "Haferflocken zart", "marke": "Kornfeld", "laden": null, "zutatKey": "haferflocken",
+    "packung": { "menge": 500, "einheit": "g" },
+    "je100g": { "kcal": 372, "kh": 58.7, "zucker": 0.7, "eiweiss": 13.5, "fett": 7, "ballaststoffe": 10 },
+    "bild": null, "bildQuelle": null, "lizenz": "ODbL", "quelle": "off", "stand": "2026-11-18" },
+  { "barcode": "abc", "name": "Kaputtes Produkt", "marke": "X", "laden": null, "zutatKey": null,
+    "packung": { "menge": 0, "einheit": "kiste" },
+    "je100g": { "kcal": 1, "kh": 0, "eiweiss": 0, "fett": 0 },
+    "bild": null, "bildQuelle": null, "lizenz": "ODbL", "quelle": "off", "stand": "2026-11-18" }
+]

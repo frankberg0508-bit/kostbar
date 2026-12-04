@@ -1,0 +1,435 @@
+.kb-wizard {
+  --kb-sheet: var(--card);
+  --kb-card: var(--bg);
+  --kb-ink: var(--fg);
+  --kb-muted: var(--mute);
+  --kb-line: var(--line);
+  --kb-accent: var(--cy);
+  --kb-gutter: clamp(.75rem, 3vw, 1.25rem);
+
+  position: fixed;
+  inset: 0;
+  box-sizing: border-box;
+  width: min(34rem, 100%);
+  max-width: 100%;
+  height: fit-content;
+  max-height: 88dvh;
+  margin: auto auto 0;
+  padding: 0;
+  overflow: hidden;
+  border: 0;
+  border-radius: 1.5rem 1.5rem 0 0;
+  background: var(--kb-sheet);
+  color: var(--kb-ink);
+  box-shadow: 0 -.5rem 2.5rem rgb(0 0 0 / .32);
+  font: 1rem/1.4 system-ui, sans-serif;
+  animation: kb-sheet-up .26s cubic-bezier(.22, 1, .36, 1);
+}
+
+@keyframes kb-sheet-up {
+  from { transform: translateY(100%); }
+  to { transform: translateY(0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .kb-wizard { animation: none; }
+}
+
+.kb-wizard::backdrop { background: rgb(0 0 0 / .45); }
+
+html:has(.kb-wizard[open]) { overflow: hidden; }
+
+.kb-wizard form {
+  display: flex;
+  flex-direction: column;
+  max-height: inherit;
+}
+
+.kb-wizard [hidden] { display: none; }
+
+.kb-wizard-top {
+  flex: none;
+  display: grid;
+  grid-template-columns: 2.75rem minmax(0, 1fr) 2.75rem;
+  align-items: center;
+  padding: .6rem var(--kb-gutter) .35rem;
+}
+
+.kb-wizard-back { grid-column: 1; }
+.kb-wizard-progress { grid-column: 2; }
+.kb-wizard-close { grid-column: 3; }
+
+.kb-wizard-top p {
+  margin: 0 0 .35rem;
+  color: var(--kb-muted);
+  font-size: .8rem;
+  font-weight: 600;
+  text-align: center;
+}
+
+.kb-wizard-track { display: flex; gap: .3rem; }
+
+.kb-wizard-track span {
+  flex: 1;
+  height: .25rem;
+  border-radius: 999px;
+  background: var(--kb-line);
+}
+
+.kb-wizard-track .is-filled { background: var(--kb-accent); }
+
+.kb-wizard-body {
+  flex: 1 1 auto;
+  min-height: 0;
+  padding: .2rem var(--kb-gutter) .75rem;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+.kb-wizard h2 {
+  margin: 0 0 .45rem;
+  font-size: clamp(1.45rem, 6vw, 1.8rem);
+  line-height: 1.15;
+  letter-spacing: -.025em;
+}
+
+.kb-wizard fieldset {
+  display: grid;
+  min-width: 0;
+  gap: .5rem;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.kb-wizard label { margin: 0; color: var(--kb-muted); }
+
+.kb-wizard .kb-wizard-note {
+  margin: 0 0 .3rem;
+  color: var(--kb-muted);
+  font-size: .95rem;
+}
+
+.kb-wizard-grid,
+.kb-wizard-allergens {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .5rem;
+}
+
+.kb-wizard-grid label {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: .25rem;
+  min-width: 0;
+}
+
+.kb-wizard .kb-wizard-choice {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: .65rem;
+  box-sizing: border-box;
+  min-height: 3.25rem;
+  padding: .65rem .8rem;
+  border: 2px solid transparent;
+  border-radius: 1rem;
+  background: var(--kb-card);
+  color: var(--kb-ink);
+  font-size: .95rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.kb-wizard .kb-wizard-choice[hidden] { display: none; }
+
+.kb-wizard-option-group {
+  display: grid;
+  gap: .5rem;
+}
+
+.kb-wizard-option-group h3 {
+  margin: .25rem 0 0;
+  font-size: .9rem;
+  color: var(--kb-muted);
+}
+
+.kb-wizard-choice:has(input:checked) { border-color: var(--kb-accent); }
+.kb-wizard-choice:has(input:disabled) { cursor: default; color: var(--kb-muted); }
+
+.kb-wizard-choice input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  min-height: 0;
+  margin: 0;
+  padding: 0;
+  opacity: 0;
+}
+
+.kb-wizard-choice-label { min-width: 0; overflow-wrap: anywhere; }
+
+.kb-wizard-choice:has(input[type="checkbox"])::after {
+  content: '';
+  flex: none;
+  width: .9rem;
+  height: .9rem;
+  margin-left: auto;
+  border: 1px solid var(--kb-muted);
+  border-radius: 50%;
+}
+
+.kb-wizard-choice:has(input[type="checkbox"]:checked)::after {
+  content: '✓';
+  border-color: var(--kb-ink);
+  background: var(--kb-ink);
+  color: var(--kb-sheet);
+  font: 700 .65rem/.9rem system-ui, sans-serif;
+  text-align: center;
+}
+
+.kb-wizard-allergens .kb-wizard-choice { font-size: .85rem; }
+
+.kb-wizard-energy {
+  flex: none;
+  margin-left: auto;
+  text-align: right;
+  line-height: 1.1;
+}
+
+.kb-wizard-energy strong,
+.kb-wizard-daily strong {
+  font-size: 1.6rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.kb-wizard-energy small {
+  display: block;
+  color: var(--kb-muted);
+  font-size: .75rem;
+}
+
+.kb-wizard-daily {
+  margin: 0;
+  padding: .75rem;
+  border-radius: 1rem;
+  background: var(--kb-card);
+}
+
+.kb-wizard input[type="number"],
+.kb-wizard select,
+.kb-wizard textarea {
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 2.75rem;
+  padding: .55rem;
+  border: 1px solid var(--kb-line);
+  border-radius: .6rem;
+  background: var(--kb-card);
+  color: var(--kb-ink);
+  font: 1rem/1.35 system-ui, sans-serif;
+}
+
+.kb-wizard textarea { resize: vertical; }
+
+.kb-wizard-actions {
+  flex: none;
+  display: grid;
+  gap: .15rem;
+  padding: .45rem var(--kb-gutter) calc(.8rem + env(safe-area-inset-bottom));
+}
+
+.kb-wizard button {
+  min-height: 2.75rem;
+  padding: 0;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--kb-ink);
+  font: inherit;
+  cursor: pointer;
+}
+
+.kb-wizard .kb-wizard-back::before {
+  content: '';
+  display: inline-block;
+  width: .55rem;
+  height: .55rem;
+  border: solid currentColor;
+  border-width: 0 0 2px 2px;
+  transform: rotate(45deg);
+}
+
+.kb-wizard .kb-wizard-close { font-size: 1.55rem; }
+
+.kb-wizard [data-next] {
+  width: 100%;
+  min-height: 3.3rem;
+  background: var(--kb-accent);
+  color: var(--btn-fg);
+  font-weight: 700;
+}
+
+.kb-wizard [data-skip] { color: var(--kb-muted); font-size: .9rem; }
+
+.kb-wizard button:disabled { opacity: .65; cursor: default; }
+
+.kb-wizard :focus-visible,
+.kb-wizard-choice:has(input:focus-visible) {
+  outline: 2px solid var(--kb-accent);
+  outline-offset: 2px;
+}
+
+.kb-wizard-error,
+.kb-wizard-status { margin: .65rem 0 0; font-size: .9rem; }
+
+.kb-wizard-error { color: var(--bad); }
+.kb-wizard-status { color: var(--kb-muted); }
+
+.kb-wizard-error:empty,
+.kb-wizard-status:empty { margin: 0; }
+.kb-wizard-close[hidden] { display: none; }
+
+/* --- Neuer Ablauf: Rad-Picker, Kacheln, Widget-Raster, Rechnung --- */
+/* Erweiterungen für den neuen Assistenten: große Zahl mit Plus/Minus, Kacheln, Widget-Raster. */
+.kb-wizard .kb-pick {
+  display: grid;
+  grid-template-columns: 3.25rem minmax(0, 1fr) 3.25rem;
+  align-items: center;
+  gap: .5rem;
+  margin: .35rem 0 .6rem;
+}
+.kb-pick-btn {
+  width: 3.25rem;
+  height: 3.25rem;
+  border: 0;
+  border-radius: 50%;
+  background: var(--kb-card);
+  color: var(--kb-ink);
+  font: 700 1.5rem/1 system-ui, sans-serif;
+  cursor: pointer;
+}
+.kb-pick-btn:active { transform: scale(.96); }
+.kb-pick-value {
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  gap: .3rem;
+  font-size: clamp(2.6rem, 11vw, 3.4rem);
+  font-weight: 700;
+  letter-spacing: -.03em;
+}
+.kb-pick-value span { font-size: .95rem; font-weight: 600; color: var(--kb-muted); letter-spacing: 0; }
+.kb-scale {
+  width: 100%;
+  height: 2rem;
+  margin: 0;
+  appearance: none;
+  background: transparent;
+  cursor: pointer;
+}
+.kb-scale::-webkit-slider-runnable-track { height: .3rem; border-radius: 999px; background: var(--kb-line); }
+.kb-scale::-moz-range-track { height: .3rem; border-radius: 999px; background: var(--kb-line); }
+.kb-scale::-webkit-slider-thumb {
+  appearance: none; width: 1.15rem; height: 1.15rem; margin-top: -.42rem;
+  border-radius: 50%; background: var(--kb-accent); border: 2px solid var(--kb-sheet);
+}
+.kb-scale::-moz-range-thumb {
+  width: 1.15rem; height: 1.15rem; border-radius: 50%; background: var(--kb-accent); border: 2px solid var(--kb-sheet);
+}
+.kb-wizard .kb-tiles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .5rem; }
+.kb-wizard .kb-tiles .kb-wizard-choice { flex-direction: column; align-items: flex-start; justify-content: center; min-height: 5rem; gap: .2rem; }
+.kb-wizard .kb-tiles .kb-wizard-choice.kb-breit { grid-column: 1 / -1; flex-direction: row; align-items: center; justify-content: center; min-height: 3.25rem; }
+.kb-wizard .kb-zeile { display: grid; gap: .1rem; }
+.kb-wizard .kb-zeile small { color: var(--kb-muted); font-size: .8rem; font-weight: 500; }
+/* Auswahlzeilen bekommen rechts ein Häkchen wie bei der Vorlage. */
+.kb-wizard .kb-wizard-choice:has(input[type="radio"])::after {
+  content: ''; flex: none; width: 1.15rem; height: 1.15rem; margin-left: auto;
+  border: 1px solid var(--kb-muted); border-radius: 50%;
+}
+.kb-wizard .kb-wizard-choice:has(input[type="radio"]:checked)::after {
+  content: '✓'; border-color: var(--kb-ink); background: var(--kb-ink); color: var(--kb-sheet);
+  font: 700 .7rem/1.15rem system-ui, sans-serif; text-align: center;
+}
+/* Widget-Kacheln im letzten Schritt */
+.kb-widgets { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .5rem; }
+.kb-widget {
+  position: relative; display: flex; align-items: center; gap: .45rem;
+  min-height: 3.4rem; padding: .6rem .7rem; border: 2px solid transparent; border-radius: 1rem;
+  background: var(--kb-card); color: var(--kb-ink); font-size: .9rem; font-weight: 600; cursor: pointer;
+}
+.kb-widget input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.kb-widget .kb-widget-symbol { font-size: 1.05rem; }
+.kb-widget:has(input:checked) { border-color: var(--kb-accent); }
+.kb-widget::after { content: ''; width: 1.15rem; height: 1.15rem; margin-left: auto; border: 1px solid var(--kb-muted); border-radius: 50%; }
+.kb-widget:has(input:checked)::after { content: '✓'; border-color: var(--kb-ink); background: var(--kb-ink); color: var(--kb-sheet); font: 700 .7rem/1.15rem system-ui, sans-serif; text-align: center; }
+/* Der Rahmen des Sheets ist kein Fokusring. */
+
+.kb-wizard h2:focus,
+.kb-wizard h2:focus-visible { outline: none; }
+
+/* Rad-Picker: Einheit oben, drei Werte, die Mitte ist ein echtes Eingabefeld. */
+.kb-wheels {
+  display: grid;
+  grid-template-columns: 1.15fr .9fr .95fr;
+  gap: .7rem;
+  margin: .5rem 0 .2rem;
+  padding: .7rem .6rem;
+  border-radius: 1.1rem;
+  background: var(--kb-card);
+}
+.kb-wheel-halter { min-width: 0; text-align: center; }
+.kb-wheel-kopf {
+  display: block; margin-bottom: .5rem;
+  color: var(--kb-muted); font-size: .68rem; letter-spacing: .07em; text-transform: uppercase;
+}
+.kb-rad-neben {
+  height: 2.1rem; display: grid; place-items: center;
+  color: var(--kb-muted); font-size: 1.05rem; font-variant-numeric: tabular-nums;
+}
+.kb-rad-feld {
+  box-sizing: border-box; display: block; width: 100%; height: 2.9rem; margin: .15rem 0;
+  padding: 0 .2rem; text-align: center;
+  border: 0; border-radius: .85rem;
+  background: color-mix(in srgb, var(--kb-ink) 9%, transparent);
+  color: var(--kb-ink); font: 700 1.45rem/1 system-ui, sans-serif; font-variant-numeric: tabular-nums;
+}
+.kb-rad-feld:focus {
+  outline: 2px solid var(--kb-accent); outline-offset: 1px;
+  background: color-mix(in srgb, var(--kb-ink) 14%, transparent);
+}
+/* Seite darf weiter scrollen, auch wenn der Assistent offen ist. */
+
+/* Roll-Animation beim Drehen: die Zahlen gleiten kurz nach. */
+.kb-rad-stapel { transition: transform .12s ease-out; }
+.kb-rad-stapel.rollt-hoch { animation: kb-roll-hoch .2s cubic-bezier(.2,.8,.3,1); }
+.kb-rad-stapel.rollt-runter { animation: kb-roll-runter .2s cubic-bezier(.2,.8,.3,1); }
+.kb-rad-stapel.rollt-neu { animation: kb-roll-neu .16s ease-out; }
+@keyframes kb-roll-hoch { from { transform: translateY(26%); opacity: .35; } to { transform: none; opacity: 1; } }
+@keyframes kb-roll-runter { from { transform: translateY(-26%); opacity: .35; } to { transform: none; opacity: 1; } }
+@keyframes kb-roll-neu { from { opacity: .4; } to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) {
+  .kb-rad-stapel.rollt-hoch, .kb-rad-stapel.rollt-runter, .kb-rad-stapel.rollt-neu { animation: none; }
+}
+/* Scrollen ja, Scrollbalken nein. */
+
+
+/* Offene Rechnung und Quelle beim Kalorienziel. */
+.kb-rechnung { margin: .9rem 0 .6rem; padding: .7rem .8rem; border-radius: .9rem; background: color-mix(in srgb, var(--kb-ink) 6%, transparent); font-size: .88rem; }
+.kb-rechnung div { display: flex; justify-content: space-between; gap: .6rem; padding: .18rem 0; }
+.kb-rechnung dt { color: var(--kb-muted); }
+.kb-rechnung dd { margin: 0; font-weight: 600; font-variant-numeric: tabular-nums; }
+.kb-quelle { margin: .2rem 0 0; color: var(--kb-muted); font-size: .75rem; line-height: 1.45; }
+.kb-quelle a { color: var(--kb-accent); text-decoration: none; }
+.kb-quelle a:hover { text-decoration: underline; }
+
+/* Die Wizard-Überschrift wird beim Öffnen fokussiert, damit Screenreader sie vorlesen.
+   Das ist kein Fokusring — sie soll dabei nicht grün umrandet werden. */
+.kb-wizard h2#kb-wizard-title:focus,
+.kb-wizard h2#kb-wizard-title:focus-visible,
+.kb-wizard h2#kb-wizard-title:focus-within {
+  outline: none;
+  border-color: transparent;
+  box-shadow: none;
+}

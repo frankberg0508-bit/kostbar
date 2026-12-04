@@ -1,0 +1,128 @@
+import groovy.json.JsonSlurper
+import javax.inject.Inject
+import org.gradle.process.ExecOperations
+
+apply plugin: 'com.android.application'
+apply plugin: 'org.jetbrains.kotlin.android'
+
+abstract class KostbarVersionTask extends DefaultTask {
+    @InputFile
+    abstract RegularFileProperty getVersionScript()
+
+    @OutputFile
+    abstract RegularFileProperty getVersionOutput()
+
+    @Inject
+    abstract ExecOperations getExecOperations()
+
+    @TaskAction
+    void reserveVersion() {
+        def output = versionOutput.get().asFile
+        output.parentFile.mkdirs()
+        output.withOutputStream { stream ->
+            execOperations.exec {
+                commandLine 'node', versionScript.get().asFile.absolutePath, 'android'
+                standardOutput = stream
+            }
+        }
+    }
+}
+
+def kostbarVersion = tasks.register('kostbarVersion', KostbarVersionTask) {
+    versionScript.set(rootProject.layout.projectDirectory.file('../scripts/version.mjs'))
+    versionOutput.set(layout.buildDirectory.file('generated/kostbar/version.json'))
+    // Jede Ausführung, die eine APK-Version braucht, reserviert eine neue Nummer.
+    outputs.upToDateWhen { false }
+}
+
+def releaseKeystore = rootProject.file('../keystore/kostbar-release.jks')
+def releasePasswortDatei = rootProject.file('../keystore/passwort-einmal.txt')
+def releaseStorePasswort = System.getenv('KOSTBAR_KEYSTORE_PASS') ?: (
+    releasePasswortDatei.exists() && releasePasswortDatei.canRead()
+        ? releasePasswortDatei.text.trim()
+        : null
+)
+def releaseSignierbar = releaseKeystore.exists() && releaseKeystore.canRead() && releaseStorePasswort
+
+android {
+    namespace "de.kostbar.app"
+    compileSdk rootProject.ext.compileSdkVersion
+    defaultConfig {
+        applicationId "de.kostbar.app"
+        minSdkVersion rootProject.ext.minSdkVersion
+        targetSdkVersion rootProject.ext.targetSdkVersion
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+        aaptOptions {
+             // Files and dirs to omit from the packaged assets dir, modified to accommodate modern web apps.
+             // Default: https://android.googlesource.com/platform/frameworks/base/+/282e181b58cf72b6ca770dc7ca5f91f135444502/tools/aapt/AaptAssets.cpp#61
+            ignoreAssetsPattern '!.svn:!.git:!.ds_store:!*.scc:.*:!CVS:!thumbs.db:!picasa.ini:!*~'
+        }
+    }
+    signingConfigs {
+        release {
+            if (releaseSignierbar) {
+                storeFile releaseKeystore
+                storePassword releaseStorePasswort
+                keyAlias 'kostbar'
+                keyPassword releaseStorePasswort
+            }
+        }
+    }
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro'
+            if (releaseSignierbar) {
+                signingConfig signingConfigs.release
+            }
+        }
+    }
+    kotlinOptions {
+        jvmTarget = '21'
+    }
+}
+
+androidComponents {
+    onVariants(selector().all()) { variant ->
+        def version = kostbarVersion.flatMap { it.versionOutput }.map { output ->
+            new JsonSlurper().parse(output.asFile)
+        }
+        variant.outputs.each { output ->
+            output.versionCode.set(version.map { it.versionCode as Integer })
+            output.versionName.set(version.map { it.versionName as String })
+        }
+    }
+}
+
+repositories {
+    flatDir{
+        dirs '../capacitor-cordova-android-plugins/src/main/libs', 'libs'
+    }
+}
+
+dependencies {
+    implementation fileTree(include: ['*.jar'], dir: 'libs')
+    implementation "androidx.appcompat:appcompat:$androidxAppCompatVersion"
+    implementation "androidx.browser:browser:1.9.0"
+    implementation "androidx.coordinatorlayout:coordinatorlayout:$androidxCoordinatorLayoutVersion"
+    implementation "androidx.core:core-splashscreen:$coreSplashScreenVersion"
+    implementation project(':capacitor-android')
+    implementation "androidx.health.connect:connect-client:1.1.0"
+    implementation "androidx.security:security-crypto:1.1.0"
+    implementation "org.jetbrains.kotlinx:kotlinx-coroutines-android:1.10.2"
+    testImplementation "junit:junit:$junitVersion"
+    androidTestImplementation "androidx.test.ext:junit:$androidxJunitVersion"
+    androidTestImplementation "androidx.test.espresso:espresso-core:$androidxEspressoCoreVersion"
+    implementation project(':capacitor-cordova-android-plugins')
+}
+
+apply from: 'capacitor.build.gradle'
+
+try {
+    def servicesJSON = file('google-services.json')
+    if (servicesJSON.text) {
+        apply plugin: 'com.google.gms.google-services'
+    }
+} catch(Exception e) {
+    logger.info("google-services.json not found, google-services plugin not applied. Push Notifications won't work")
+}

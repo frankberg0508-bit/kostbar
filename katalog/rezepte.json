@@ -1,0 +1,4298 @@
+{
+  "version": 1,
+  "stand": "2026-11-18",
+  "hinweis": "Nährwerte werden aus katalog/zutaten.json (je 100 g) × Menge berechnet. Rezepttexte eigen formuliert.",
+  "rezepte": [
+    {
+      "slug": "quark-beeren-walnuss",
+      "titel": "Quark mit Beeren, Walnüssen und Haferflocken",
+      "rolle": "fruehstueck",
+      "kategorie": "Quark",
+      "zubereitung_min": 5,
+      "portionen": 1,
+      "zutaten": [
+        {
+          "key": "magerquark",
+          "menge": 250,
+          "einheit": "g"
+        },
+        {
+          "key": "beerenmischung_tk",
+          "menge": 125,
+          "einheit": "g"
+        },
+        {
+          "key": "walnuesse",
+          "menge": 25,
+          "einheit": "g"
+        },
+        {
+          "key": "haferflocken_kernig",
+          "menge": 10,
+          "einheit": "g"
+        },
+        {
+          "key": "erythrit",
+          "menge": 3,
+          "einheit": "g"
+        },
+        {
+          "key": "zimt",
+          "menge": 1,
+          "einheit": "tl"
+        }
+      ],
+      "schritte": [
+        "Beeren am Vorabend in einer Schale im Kühlschrank auftauen lassen.",
+        "Quark mit Erythrit, Zimt und etwas Beerensaft glatt rühren.",
+        "Beeren, Haferflocken und grob gebrochene Walnüsse obenauf geben."
+      ],
+      "hinweis": "Der Klassiker aus Woche 1 — gut als Rückfalloption, aber nicht täglich.",
+      "tags": [
+        "schnell",
+        "vegetarisch",
+        "ohne-kochen",
+        "suess"
+      ],
+      "bild": "bilder/rezepte/quark-beeren-walnuss.jpg",
+      "bildAutor": "JIP",
+      "bildLizenz": "CC BY-SA 4.0",
+      "bildQuelle": "https://commons.wikimedia.org/wiki/File:Berry_quark_and_coffee_at_restaurant_Sapusca.jpg"
+    },
+    {
+      "slug": "overnight-oats-skyr-himbeer",
+      "titel": "Overnight Oats mit Skyr, Himbeeren und Mandeln",
+      "rolle": "fruehstueck",
+      "kategorie": "Haferflocken",
+      "zubereitung_min": 5,
+      "portionen": 1,
+      "zutaten": [
+        {
+          "key": "skyr",
+          "menge": 250,
+          "einheit": "g"
+        },
+        {
+          "key": "milch_15",
+          "menge": 50,
+          "einheit": "ml"
+        },
+        {
+          "key": "haferflocken_kernig",
+          "menge": 15,
+          "einheit": "g"
+        },
+        {
+          "key": "chiasamen",
+          "menge": 10,
+          "einheit": "g"
+        },
+        {
+          "key": "himbeeren_tk",
+          "menge": 90,
+          "einheit": "g"
+        },
+        {
+          "key": "mandeln",
+          "menge": 20,
+          "einheit": "g"
+        },
+        {
+          "key": "erythrit",
+          "menge": 2,
+          "einheit": "g"
+        },
+        {
+          "key": "zimt",
+          "menge": 1,
+          "einheit": "tl"
+        }
+      ],
+      "schritte": [
+        "Skyr, Milch, Haferflocken, Chiasamen, Erythrit und Zimt in einem Schraubglas verrühren.",
+        "Gefrorene Himbeeren darauf schichten, Glas schließen und über Nacht kalt stellen.",
+        "Morgens umrühren und die gehackten Mandeln darüberstreuen."
+      ],
+      "hinweis": "Abends ansetzen. Zwei bis drei Gläser halten im Kühlschrank zwei Tage.",
+      "tags": [
+        "schnell",
+        "batch",
+        "vegetarisch",
+        "ohne-kochen",
+        "suess"
+      ],
+      "bild": "bilder/rezepte/overnight-oats-skyr-himbeer.jpg",
+      "bildAutor": "Nervy8924",
+      "bildLizenz": "CC BY-SA 4.0",
+      "bildQuelle": "https://commons.wikimedia.org/wiki/File:Protein_overnight_oats.jpg"
+    },
+    {
+      "slug": "ruehrei-vollkornbrot-tomate",
+      "titel": "Rührei mit Kräutern auf Vollkornbrot und Tomate",
+      "rolle": "fruehstueck",
+      "kategorie": "Ei",
+      "zubereitung_min": 10,
+      "portionen": 1,
+      "zutaten": [
+        {
+          "key": "ei",
+          "menge": 3,
+          "einheit": "stk"
+        },
+        {
+          "key": "milch_15",
+          "menge": 30,
+          "einheit": "ml"
+        },
+        {
+          "key": "butter",
+          "menge": 5,
+          "einheit": "g"
+        },
+        {
+          "key": "vollkornbrot",
+          "menge": 60,
+          "einheit": "g"
+        },
+        {
+          "key": "tomate",
+          "menge": 2,
+          "einheit": "stk"
+        },
+        {
+          "key": "kraeuter_tk",
+          "menge": 5,
+          "einheit": "g"
+        }
+      ],
+      "schritte": [
+        "Eier mit Milch, Kräutern, Salz und Pfeffer verquirlen.",
+        "Butter in einer beschichteten Pfanne bei mittlerer Hitze schmelzen, Eimasse hineingeben und langsam stocken lassen, dabei schieben.",
+        "Brot toasten, Tomaten in Scheiben schneiden und mit dem Rührei anrichten."
+      ],
+      "hinweis": "Brot aus dem Gefrierfach direkt toasten. Eine dünne Scheibe genügt.",
+      "tags": [
+        "schnell",
+        "vegetarisch",
+        "herzhaft",
+        "deutsch"
+      ],
+      "bild": "bilder/rezepte/ruehrei-vollkornbrot-tomate.jpg",
+      "bildAutor": "Alpha from Melbourne, Australia",
+      "bildLizenz": "CC BY-SA 2.0",
+      "bildQuelle": "https://commons.wikimedia.org/wiki/File:Parmesan_scrambled_eggs.jpg"
+    },
+    {
+      "slug": "omelett-spinat-feta",
+      "titel": "Spinat-Feta-Omelett mit Knäckebrot",
+      "rolle": "fruehstueck",
+      "kategorie": "Ei",
+      "zubereitung_min": 12,
+      "portionen": 1,
+      "zutaten": [
+        {
+          "key": "ei",
+          "menge": 3,
+          "einheit": "stk"
+        },
+        {
+          "key": "spinat",
+          "menge": 100,
+          "einheit": "g"
+        },
+        {
+          "key": "feta",
+          "menge": 25,
+          "einheit": "g"
+        },
+        {
+          "key": "zwiebel",
+          "menge": 0.5,
+          "einheit": "stk"
+        },
+        {
+          "key": "olivenoel",
+          "menge": 4,
+          "einheit": "g"
+        },
+        {
+          "key": "vollkornknaecke",
+          "menge": 20,
+          "einheit": "g"
+        }
+      ],
+      "schritte": [
+        "Zwiebel fein würfeln und im Öl glasig dünsten, Spinat zugeben und zusammenfallen lassen.",
+        "Eier mit Pfeffer verquirlen, über das Gemüse gießen und bei kleiner Hitze mit Deckel stocken lassen.",
+        "Feta darüberbröseln, Omelett zusammenklappen und mit dem Knäcke servieren."
+      ],
+      "hinweis": "Feta ist salzig — kein extra Salz an die Eier.",
+      "tags": [
+        "schnell",
+        "vegetarisch",
+        "herzhaft",
+        "mediterran"
+      ],
+      "bild": "bilder/rezepte/omelett-spinat-feta.jpg",
+      "bildAutor": "David Pursehouse from Kawasaki, Japan",
+      "bildLizenz": "CC BY 2.0",
+      "bildQuelle": "https://commons.wikimedia.org/wiki/File:Spinach_omelette_(3278835124).jpg"
+    },
+    {
+      "slug": "huettenkaese-brot-radieschen-ei",
+      "titel": "Hüttenkäse-Brot mit Radieschen, Gurke und Ei",
+      "rolle": "fruehstueck",
+      "kategorie": "Brot",
+      "zubereitung_min": 10,
+      "portionen": 1,
+      "zutaten": [
+        {
+          "key": "huettenkaese",
+          "menge": 200,
+          "einheit": "g"
+        },
+        {
+          "key": "vollkornbrot",
+          "menge": 50,
+          "einheit": "g"
+        },
+        {
+          "key": "radieschen",
+          "menge": 100,
+          "einheit": "g"
+        },
+        {
+          "key": "gurke",
+          "menge": 0.5,
+          "einheit": "stk"
+        },
+        {
+          "key": "ei",
+          "menge": 1,
+          "einheit": "stk"
+        },
+        {
+          "key": "leinsamen",
+          "menge": 10,
+          "einheit": "g"
+        }
+      ],
+      "schritte": [
+        "Ei 9 Minuten kochen, abschrecken und pellen — oder ein vorgekochtes aus dem Kühlschrank nehmen.",
+        "Radieschen und Gurke in dünne Scheiben schneiden.",
+        "Brot mit der Hälfte des Hüttenkäses bestreichen, Gemüse und Eischeiben darauflegen.",
+        "Restlichen Hüttenkäse mit Leinsamen, Salz und Pfeffer als Beilage löffeln."
+      ],
+      "hinweis": "Mit Eiern aus dem Sonntags-Vorrat in fünf Minuten fertig.",
+      "tags": [
+        "schnell",
+        "vegetarisch",
+        "herzhaft",
+        "deutsch"
+      ],
+      "bild": "bilder/rezepte/huettenkaese-brot-radieschen-ei.jpg",
+      "bildAutor": "Manfred&Barbara Aulbach",
+      "bildLizenz": "CC BY-SA 3.0",
+      "bildQuelle": "https://commons.wikimedia.org/wiki/File:Radieschen-Brot.JPG"
+    },
+    {
+      "slug": "skyr-apfel-zimt-bowl",
+      "titel": "Skyr-Bowl mit Apfel, Zimt und Haselnüssen",
+      "rolle": "fruehstueck",
+      "kategorie": "Quark",
+      "zubereitung_min": 5,
+      "portionen": 1,
+      "zutaten": [
+        {
+          "key": "skyr",
+          "menge": 250,
+          "einheit": "g"
+        },
+        {
+          "key": "apfel",
+          "menge": 0.5,
+          "einheit": "stk"
+        },
+        {
+          "key": "haferkleie",
+          "menge": 15,
+          "einheit": "g"
+        },
+        {
+          "key": "haselnuesse",
+          "menge": 20,
+          "einheit": "g"
+        },
+        {
+          "key": "leinsamen",
+          "menge": 10,
+          "einheit": "g"
+        },
+        {
+          "key": "zimt",
+          "menge": 1,
+          "einheit": "tl"
+        }
+      ],
+      "schritte": [
+        "Apfel mit Schale klein würfeln.",
+        "Skyr mit Haferkleie und Zimt verrühren und fünf Minuten quellen lassen.",
+        "Apfelwürfel, gehackte Haselnüsse und Leinsamen darübergeben."
+      ],
+      "hinweis": "Haferkleie sättigt länger als Flocken und lässt den Zucker langsamer steigen.",
+      "tags": [
+        "schnell",
+        "vegetarisch",
+        "ohne-kochen",
+        "suess"
+      ],
+      "bild": "bilder/rezepte/skyr-apfel-zimt-bowl.jpg",
+      "bildAutor": "IMG 4512",
+      "bildLizenz": "CC0",
+      "bildQuelle": "https://commons.wikimedia.org/wiki/File:Skyr_%26_Blackberries_20250816_143415.jpg"
+    },
+    {
+      "slug": "quark-hafer-pfannkuchen-beeren",
+      "titel": "Quark-Hafer-Pfannkuchen mit warmen Beeren",
+      "rolle": "fruehstueck",
+      "kategorie": "Pfanne",
+      "zubereitung_min": 20,
+      "portionen": 1,
+      "zutaten": [
+        {
+          "key": "ei",
+          "menge": 2,
+          "einheit": "stk"
+        },
+        {
+          "key": "magerquark",
+          "menge": 150,
+          "einheit": "g"
+        },
+        {
+          "key": "haferflocken_kernig",
+          "menge": 20,
+          "einheit": "g"
+        },
+        {
+          "key": "rapsoel",
+          "menge": 5,
+          "einheit": "g"
+        },
+        {
+          "key": "beerenmischung_tk",
+          "menge": 100,
+          "einheit": "g"
+        },
+        {
+          "key": "erythrit",
+          "menge": 2,
+          "einheit": "g"
+        },
+        {
+          "key": "zimt",
+          "menge": 1,
+          "einheit": "tl"
+        }
+      ],
+      "schritte": [
+        "Haferflocken im Mixer fein mahlen, mit Eiern, Quark, Zimt und einer Prise Salz zu einem dicken Teig verrühren.",
+        "Öl in einer beschichteten Pfanne erhitzen und aus dem Teig drei kleine Pfannkuchen backen, je Seite etwa 2 Minuten.",
+        "Beeren mit Erythrit in einem kleinen Topf erwärmen, bis sie Saft ziehen, und über die Pfannkuchen geben."
+      ],
+      "hinweis": "Wochenend-Frühstück. Kein Mehl, kein Zucker — die Bindung kommt aus Ei und Quark.",
+      "tags": [
+        "vegetarisch",
+        "suess",
+        "wochenende"
+      ],
+      "bild": "bilder/rezepte/quark-hafer-pfannkuchen-beeren.jpg",
+      "bildAutor": "Ewelina Podrez-Siama",
+      "bildLizenz": "CC BY 2.0",
+      "bildQuelle": "https://commons.wikimedia.org/wiki/File:Cottage_cheese_pancakes_with_berries_(KETO,_LCHF,_Low_Carb,_Gluten_free,_FIT)_-_52774785114.jpg"
+    },
+    {
+      "slug": "harzer-roggenbrot-zwiebel",
+      "titel": "Harzer Käse auf Roggenbrot mit Zwiebel und Gurke",
+      "rolle": "fruehstueck",
+      "kategorie": "Brot",
+      "zubereitung_min": 5,
+      "portionen": 1,
+      "zutaten": [
+        {
+          "key": "roggenbrot",
+          "menge": 60,
+          "einheit": "g"
+        },
+        {
+          "key": "butter",
+          "menge": 5,
+          "einheit": "g"
+        },
+        {
+          "key": "harzer",
+          "menge": 100,
+          "einheit": "g"
+        },
+        {
+          "key": "zwiebel",
+          "menge": 0.5,
+          "einheit": "stk"
+        },
+        {
+          "key": "gurke",
+          "menge": 0.5,
+          "einheit": "stk"
+        },
+        {
+          "key": "walnuesse",
+          "menge": 15,
+          "einheit": "g"
+        }
+      ],
+      "schritte": [
+        "Brot dünn mit Butter bestreichen.",
+        "Harzer in Scheiben schneiden und auflegen, Zwiebel in feine Ringe schneiden und darüber verteilen.",
+        "Mit Pfeffer würzen, Gurkenscheiben und Walnüsse dazu essen."
+      ],
+      "hinweis": "Harzer hat fast kein Fett, aber viel Eiweiß. Geruch lieber nicht vor dem Büro.",
+      "tags": [
+        "schnell",
+        "vegetarisch",
+        "ohne-kochen",
+        "herzhaft",
+        "deutsch"
+      ],
+      "bild": "bilder/rezepte/harzer-roggenbrot-zwiebel.jpg",
+      "bildAutor": "Elke Wetzig",
+      "bildLizenz": "CC BY-SA 4.0",
+      "bildQuelle": "https://commons.wikimedia.org/wiki/File:Harzer_K%C3%A4se_13_WikiCheese_Lokal_K.jpg"
+    },
+    {
+      "slug": "forelle-knaecke-gurke",
+      "titel": "Räucherforelle auf Knäcke mit Frischkäse und Gurke",
+      "rolle": "fruehstueck",
+      "kategorie": "Fisch",
+      "zubereitung_min": 8,
+      "portionen": 1,
+      "zutaten": [
+        {
+          "key": "vollkornknaecke",
+          "menge": 30,
+          "einheit": "g"
+        },
+        {
+          "key": "koerniger_frischkaese",
+          "menge": 100,
+          "einheit": "g"
+        },
+        {
+          "key": "forelle",
+          "menge": 80,
+          "einheit": "g"
+        },
+        {
+          "key": "gurke",
+          "menge": 0.5,
+          "einheit": "stk"
+        },
+        {
+          "key": "ei",
+          "menge": 1,
+          "einheit": "stk"
+        },
+        {
+          "key": "zitrone",
+          "menge": 0.25,
+          "einheit": "stk"
+        },
+        {
+          "key": "kraeuter_tk",
+          "menge": 5,
+          "einheit": "g"
+        }
+      ],
+      "schritte": [
+        "Frischkäse mit Kräutern und einem Spritzer Zitrone verrühren.",
+        "Knäckescheiben damit bestreichen, Forelle zerzupfen und darauflegen.",
+        "Gurke in Scheiben schneiden, ein vorgekochtes Ei halbieren und beides dazulegen."
+      ],
+      "hinweis": "Geräucherte Forellenfilets halten verschlossen gut eine Woche.",
+      "tags": [
+        "schnell",
+        "ohne-kochen",
+        "herzhaft",
+        "fisch"
+      ],
+      "bild": "bilder/rezepte/forelle-knaecke-gurke.jpg",
+      "bildAutor": "Daderot",
+      "bildLizenz": "CC0",
+      "bildQuelle": "https://commons.wikimedia.org/wiki/File:Cold_smoked_trout_and_cheddar_on_German_rye.jpg"
+    },
+    {
+      "slug": "shakshuka-feta",
+      "titel": "Shakshuka mit Paprika und Feta",
+      "rolle": "fruehstueck",
+      "kategorie": "Ei",
+      "zubereitung_min": 25,
+      "portionen": 1,
+      "zutaten": [
+        {
+          "key": "ei",
+          "menge": 3,
+          "einheit": "stk"
+        },
+        {
+          "key": "tomaten_passiert",
+          "menge": 200,
+          "einheit": "g"
+        },
+        {
+          "key": "paprika",
+          "menge": 1,
+          "einheit": "stk"
+        },
+        {
+          "key": "zwiebel",
+          "menge": 0.5,
+          "einheit": "stk"
+        },
+        {
+          "key": "knoblauch",
+          "menge": 1,
+          "einheit": "stk"
+        },
+        {
+          "key": "olivenoel",
+          "menge": 3,
+          "einheit": "g"
+        },
+        {
+          "key": "feta",
+          "menge": 15,
+          "einheit": "g"
+        },
+        {
+          "key": "paprikapulver",
+          "menge": 1,
+          "einheit": "tl"
+        },
+        {
+          "key": "kreuzkuemmel",
+          "menge": 0.5,
+          "einheit": "tl"
+        }
+      ],
+      "schritte": [
+        "Zwiebel, Knoblauch und Paprika klein schneiden und im Öl 5 Minuten anbraten.",
+        "Paprikapulver und Kreuzkümmel kurz mitrösten, passierte Tomaten zugeben und 8 Minuten einkochen lassen.",
+        "Drei Mulden in die Soße drücken, Eier hineinschlagen und mit Deckel 6 bis 8 Minuten garen.",
+        "Mit zerbröseltem Feta bestreuen und direkt aus der Pfanne essen."
+      ],
+      "hinweis": "Ohne Brot — die Soße ist sättigend genug. Passierte Tomaten ohne Zuckerzusatz kaufen.",
+      "tags": [
+        "vegetarisch",
+        "herzhaft",
+        "orientalisch",
+        "wochenende"
+      ],
+      "bild": "bilder/rezepte/shakshuka-feta.jpg",
+      "bildAutor": "Jarosław Ceborski jarson",
+      "bildLizenz": "CC0",
+      "bildQuelle": "https://commons.wikimedia.org/wiki/File:Shakshuka_(Unsplash).jpg"
+    },
+    {
+      "slug": "chia-quark-kakao",
+      "titel": "Kakao-Chia-Quark mit Himbeeren",
+      "rolle": "fruehstueck",
+      "kategorie": "Quark",
+      "zubereitung_min": 5,
+      "portionen": 1,
+      "zutaten": [
+        {
+          "key": "chiasamen",
+          "menge": 25,
+          "einheit": "g"
+        },
+        {
+          "key": "milch_15",
+          "menge": 200,
+          "einheit": "ml"
+        },
+        {
+          "key": "magerquark",
+          "menge": 150,
+          "einheit": "g"
+        },
+        {
+          "key": "kakao",
+          "menge": 5,
+          "einheit": "g"
+        },
+        {
+          "key": "erythrit",
+          "menge": 10,
+          "einheit": "g"
+        },
+        {
+          "key": "himbeeren_tk",
+          "menge": 80,
+          "einheit": "g"
+        },
+        {
+          "key": "mandeln",
+          "menge": 10,
+          "einheit": "g"
+        }
+      ],
+      "schritte": [
+        "Chiasamen mit Milch, Kakao und Erythrit verrühren, nach 5 Minuten noch einmal umrühren und über Nacht kalt stellen.",
+        "Morgens den Quark unterziehen.",
+        "Himbeeren und gehackte Mandeln obenauf geben."
+      ],
+      "hinweis": "Schmeckt nach Schokopudding, ohne Zucker. Backkakao ohne Zuckerzusatz verwenden.",
+      "tags": [
+        "schnell",
+        "batch",
+        "vegetarisch",
+        "ohne-kochen",
+        "suess"
+      ],
+      "bild": "bilder/rezepte/chia-quark-kakao.jpg",
+      "bildAutor": "Daniela Eftimova",
+      "bildLizenz": "CC BY-SA 4.0",
+      "bildQuelle": "https://commons.wikimedia.org/wiki/File:%D0%A7%D0%B8%D0%B0_%D0%BF%D1%83%D0%B4%D0%B8%D0%BD%D0%B3_%D1%81%D0%BE_%D0%BE%D0%B2%D0%BE%D1%88%D1%98%D0%B5.jpg"
+    },
+    {
+      "slug": "protein-porridge-heidelbeeren",
+      "titel": "Warmes Porridge mit Skyr, Heidelbeeren und Walnüssen",
+      "rolle": "fruehstueck",
+      "kategorie": "Haferflocken",
+      "zubereitung_min": 10,
+      "portionen": 1,
+      "zutaten": [
+        {
+          "key": "haferflocken_kernig",
+          "menge": 20,
+          "einheit": "g"
+        },
+        {
+          "key": "milch_15",
+          "menge": 100,
+          "einheit": "ml"
+        },
+        {
+          "key": "skyr",
+          "menge": 200,
+          "einheit": "g"
+        },
+        {
+          "key": "heidelbeeren_tk",
+          "menge": 50,
+          "einheit": "g"
+        },
+        {
+          "key": "walnuesse",
+          "menge": 20,
+          "einheit": "g"
+        },
+        {
+          "key": "zimt",
+          "menge": 1,
+          "einheit": "tl"
+        }
+      ],
+      "schritte": [
+        "Haferflocken mit Milch, 80 ml Wasser und einer Prise Salz aufkochen und bei kleiner Hitze 4 Minuten quellen lassen.",
+        "Vom Herd nehmen, Skyr und Zimt einrühren.",
+        "Heidelbeeren unterheben (sie tauen in der Wärme an) und Walnüsse darüberstreuen."
+      ],
+      "hinweis": "Skyr erst nach dem Kochen einrühren, sonst flockt er aus.",
+      "tags": [
+        "schnell",
+        "vegetarisch",
+        "suess"
+      ],
+      "bild": null,
+      "bildAutor": null,
+      "bildLizenz": null,
+      "bildQuelle": null
+    },
+    {
+      "slug": "avocado-ei-brot",
+      "titel": "Avocado-Brot mit pochiertem Ei und Hüttenkäse",
+      "rolle": "fruehstueck",
+      "kategorie": "Brot",
+      "zubereitung_min": 12,
+      "portionen": 1,
+      "zutaten": [
+        {
+          "key": "vollkornbrot",
+          "menge": 50,
+          "einheit": "g"
+        },
+        {
+          "key": "avocado",
+          "menge": 0.5,
+          "einheit": "stk"
+        },
+        {
+          "key": "ei",
+          "menge": 2,
+          "einheit": "stk"
+        },
+        {
+          "key": "huettenkaese",
+          "menge": 50,
+          "einheit": "g"
+        },
+        {
+          "key": "tomate",
+          "menge": 1,
+          "einheit": "stk"
+        },
+        {
+          "key": "zitrone",
+          "menge": 0.25,
+          "einheit": "stk"
+        }
+      ],
+      "schritte": [
+        "Wasser mit einem Schuss Essig zum Sieden bringen, Eier einzeln hineingleiten lassen und 3 bis 4 Minuten ziehen lassen.",
+        "Avocado mit Zitronensaft, Salz und Pfeffer zerdrücken und auf das getoastete Brot streichen.",
+        "Hüttenkäse und Tomatenscheiben darauflegen, Eier obenauf setzen."
+      ],
+      "hinweis": "Die zweite Avocadohälfte mit Kern und Zitrone abgedeckt kühlen — für den nächsten Tag.",
+      "tags": [
+        "schnell",
+        "vegetarisch",
+        "herzhaft"
+      ],
+      "bild": "bilder/rezepte/avocado-ei-brot.jpg",
+      "bildAutor": "Andy Li",
+      "bildLizenz": "CC0",
+      "bildQuelle": "https://commons.wikimedia.org/wiki/File:Smashed_Avocado_On_Toast_(with_one_poached_egg)_-_Jonny%27s_2026-01-06.jpg"
+    },
+    {
+      "slug": "huettenkaese-erdbeer-mandel",
+      "titel": "Hüttenkäse mit Erdbeeren und Mandeln",
+      "rolle": "fruehstueck",
+      "kategorie": "Quark",
+      "zubereitung_min": 5,
+      "portionen": 1,
+      "zutaten": [
+        {
+          "key": "huettenkaese",
+          "menge": 200,
+          "einheit": "g"
+        },
+        {
+          "key": "erdbeeren",
+          "menge": 150,
+          "einheit": "g"
+        },
+        {
+          "key": "mandeln",
+          "menge": 20,
+          "einheit": "g"
+        },
+        {
+          "key": "leinsamen",
+          "menge": 10,
+          "einheit": "g"
+        },
+        {
+          "key": "erythrit",
+          "menge": 5,
+          "einheit": "g"
+        }
+      ],
+      "schritte": [
+        "Erdbeeren waschen, vierteln und mit Erythrit kurz durchziehen lassen.",
+        "Hüttenkäse in eine Schale geben, Erdbeeren darauf verteilen.",
+        "Gehackte Mandeln und Leinsamen darüberstreuen."
+      ],
+      "hinweis": "Außerhalb der Saison TK-Erdbeeren am Vorabend auftauen.",
+      "tags": [
+        "schnell",
+        "vegetarisch",
+        "ohne-kochen",
+        "suess"
+      ],
+      "bild": "bilder/rezepte/huettenkaese-erdbeer-mandel.jpg",
+      "bildAutor": "Bill Branson",
+      "bildLizenz": "Public domain",
+      "bildQuelle": "https://commons.wikimedia.org/wiki/File:Healthy_snack.jpg"
+    },
+    {
+      "slug": "caprese-brot-ei",
+      "titel": "Tomate-Mozzarella-Brot mit Rucola und Ei",
+      "rolle": "fruehstueck",
+      "kategorie": "Brot",
+      "zubereitung_min": 10,
+      "portionen": 1,
+      "zutaten": [
+        {
+          "key": "vollkornbrot",
+          "menge": 50,
+          "einheit": "g"
+        },
+        {
+          "key": "mozzarella_light",
+          "menge": 80,
+          "einheit": "g"
+        },
+        {
+          "key": "tomate",
+          "menge": 1,
+          "einheit": "stk"
+        },
+        {
+          "key": "ei",
+          "menge": 2,
+          "einheit": "stk"
+        },
+        {
+          "key": "rucola",
+          "menge": 20,
+          "einheit": "g"
+        },
+        {
+          "key": "olivenoel",
+          "menge": 3,
+          "einheit": "g"
+        },
+        {
+          "key": "kraeuter_tk",
+          "menge": 3,
+          "einheit": "g"
+        }
+      ],
+      "schritte": [
+        "Eier 9 Minuten hart kochen oder vorgekochte nehmen, in Scheiben schneiden.",
+        "Brot toasten, mit Rucola belegen, darauf Tomaten- und Mozzarellascheiben.",
+        "Mit wenigen Tropfen Öl, Kräutern, Salz und Pfeffer abschmecken, Eier dazulegen."
+      ],
+      "hinweis": "Mozzarella light nehmen — normaler hat fast doppelt so viel Fett.",
+      "tags": [
+        "schnell",
+        "vegetarisch",
+        "herzhaft",
+        "mediterran"
+      ],
+      "bild": "bilder/rezepte/caprese-brot-ei.jpg",
+      "bildAutor": "MOs810",
+      "bildLizenz": "CC BY-SA 3.0",
+      "bildQuelle": "https://commons.wikimedia.org/wiki/File:Sandwich._Tomato_and_mozarella.JPG"
+    },
+    {
+      "slug": "tzatziki-quark-knaecke",
+      "titel": "Tzatziki-Quark mit Knäcke und Ei",
+      "rolle": "fruehstueck",
+      "kategorie": "Quark",
+      "zubereitung_min": 10,
+      "portionen": 1,
+      "zutaten": [
+        {
+          "key": "magerquark",
+          "menge": 200,
+          "einheit": "g"
+        },
+        {
+          "key": "naturjoghurt_15",
+          "menge": 50,
+          "einheit": "g"
+        },
+        {
+          "key": "gurke",
+          "menge": 0.5,
+          "einheit": "stk"
+        },
+        {
+          "key": "knoblauch",
+          "menge": 1,
+          "einheit": "stk"
+        },
+        {
+          "key": "olivenoel",
+          "menge": 5,
+          "einheit": "g"
+        },
+        {
+          "key": "vollkornknaecke",
+          "menge": 30,
+          "einheit": "g"
+        },
+        {
+          "key": "ei",
+          "menge": 1,
+          "einheit": "stk"
+        }
+      ],
+      "schritte": [
+        "Gurke grob raspeln, mit etwas Salz mischen und nach 2 Minuten kräftig ausdrücken.",
+        "Quark mit Joghurt, gepresstem Knoblauch, Öl und der Gurke verrühren, mit Pfeffer abschmecken.",
+        "Mit Knäckebrot und einem halbierten, vorgekochten Ei essen."
+      ],
+      "hinweis": "Herzhafte Abwechslung zum süßen Quark. Am Vorabend gemacht, schmeckt es kräftiger.",
+      "tags": [
+        "schnell",
+        "vegetarisch",
+        "ohne-kochen",
+        "herzhaft",
+        "mediterran"
+      ],
+      "bild": "bilder/rezepte/tzatziki-quark-knaecke.jpg",
+      "bildAutor": "Nikodem Nijaki",
+      "bildLizenz": "CC BY-SA 3.0",
+      "bildQuelle": "https://commons.wikimedia.org/wiki/File:Tzatziki_meze_or_appetizer,_also_used_as_a_sauce.jpg"
+    },
+    {
+      "slug": "bauernfruehstueck-leicht",
+      "titel": "Leichtes Bauernfrühstück mit Paprika",
+      "rolle": "fruehstueck",
+      "kategorie": "Pfanne",
+      "zubereitung_min": 20,
+      "portionen": 1,
+      "zutaten": [
+        {
+          "key": "kartoffeln",
+          "menge": 120,
+          "einheit": "g"
+        },
+        {
+          "key": "ei",
+          "menge": 3,
+          "einheit": "stk"
+        },
+        {
+          "key": "zwiebel",
+          "menge": 0.5,
+          "einheit": "stk"
+        },
+        {
+          "key": "paprika",
+          "menge": 0.5,
+          "einheit": "stk"
+        },
+        {
+          "key": "olivenoel",
+          "menge": 5,
+          "einheit": "g"
+        },
+        {
+          "key": "kraeuter_tk",
+          "menge": 5,
+          "einheit": "g"
+        }
+      ],
+      "schritte": [
+        "Vorgekochte, kalte Kartoffeln in Scheiben schneiden, Zwiebel und Paprika würfeln.",
+        "Kartoffeln im Öl 6 Minuten goldbraun braten, Zwiebel und Paprika 3 Minuten mitbraten.",
+        "Eier mit Kräutern, Salz und Pfeffer verquirlen, darübergießen und bei kleiner Hitze stocken lassen."
+      ],
+      "hinweis": "Kartoffeln am Vortag kochen und kalt stellen — resistente Stärke, flacherer Anstieg. Kein Speck.",
+      "tags": [
+        "vegetarisch",
+        "herzhaft",
+        "deutsch",
+        "wochenende"
+      ],
+      "bild": "bilder/rezepte/bauernfruehstueck-leicht.jpg",
+      "bildAutor": "Josef Türk Reit im Winkl Chiemgau",
+      "bildLizenz": "CC BY 2.0",
+      "bildQuelle": "https://commons.wikimedia.org/wiki/File:Bauernfr%C3%BChst%C3%BCck-01.jpg"
+    },
+    {
+      "slug": "quark-hafer-kuechlein-ofen",
+      "titel": "Quark-Hafer-Küchlein mit Beeren aus dem Ofen",
+      "rolle": "fruehstueck",
+      "kategorie": "Ofen",
+      "zubereitung_min": 40,
+      "portionen": 3,
+      "zutaten": [
+        {
+          "key": "ei",
+          "menge": 4,
+          "einheit": "stk"
+        },
+        {
+          "key": "magerquark",
+          "menge": 250,
+          "einheit": "g"
+        },
+        {
+          "key": "haferkleie",
+          "menge": 70,
+          "einheit": "g"
+        },
+        {
+          "key": "haferflocken_kernig",
+          "menge": 20,
+          "einheit": "g"
+        },
+        {
+          "key": "beerenmischung_tk",
+          "menge": 200,
+          "einheit": "g"
+        },
+        {
+          "key": "walnuesse",
+          "menge": 30,
+          "einheit": "g"
+        },
+        {
+          "key": "erythrit",
+          "menge": 10,
+          "einheit": "g"
+        },
+        {
+          "key": "zimt",
+          "menge": 2,
+          "einheit": "tl"
+        }
+      ],
+      "schritte": [
+        "Ofen auf 180 °C Ober-/Unterhitze vorheizen, ein Muffinblech mit 6 Papierförmchen auslegen.",
+        "Eier, Quark, Erythrit und Zimt glatt rühren, Haferkleie und Haferflocken unterrühren.",
+        "Gefrorene Beeren und gehackte Walnüsse unterheben, Teig auf die Förmchen verteilen.",
+        "Etwa 25 Minuten backen, bis sie fest sind. Abkühlen lassen und je zwei Stück als Portion einpacken."
+      ],
+      "hinweis": "Batch für drei Morgen. Halten im Kühlschrank vier Tage, lassen sich einfrieren. Am besten mit einem Klecks Skyr.",
+      "tags": [
+        "batch",
+        "vegetarisch",
+        "suess"
+      ],
+      "bild": "bilder/rezepte/quark-hafer-kuechlein-ofen.jpg",
+      "bildAutor": "SKopp",
+      "bildLizenz": "CC BY-SA 3.0",
+      "bildQuelle": "https://commons.wikimedia.org/wiki/File:Blueberry_muffins,_whole_and_partial.jpg"
+    },
+    {
+      "slug": "erdnuss-apfel-quark",
+      "titel": "Apfel-Zimt-Quark mit gerösteten Erdnüssen",
+      "rolle": "fruehstueck",
+      "kategorie": "Quark",
+      "zubereitung_min": 7,
+      "portionen": 1,
+      "zutaten": [
+        {
+          "key": "magerquark",
+          "menge": 250,
+          "einheit": "g"
+        },
+        {
+          "key": "apfel",
+          "menge": 0.5,
+          "einheit": "stk"
+        },
+        {
+          "key": "erdnuesse",
+          "menge": 20,
+          "einheit": "g"
+        },
+        {
+          "key": "haferkleie",
+          "menge": 10,
+          "einheit": "g"
+        },
+        {
+          "key": "leinsamen",
+          "menge": 10,
+          "einheit": "g"
+        },
+        {
+          "key": "zimt",
+          "menge": 1,
+          "einheit": "tl"
+        },
+        {
+          "key": "erythrit",
+          "menge": 5,
+          "einheit": "g"
+        }
+      ],
+      "schritte": [
+        "Erdnüsse in einer trockenen Pfanne 2 Minuten rösten und grob hacken.",
+        "Apfel mit Schale reiben und mit Quark, Haferkleie, Zimt und Erythrit verrühren.",
+        "Erdnüsse und Leinsamen darüberstreuen."
+      ],
+      "hinweis": "Ungesalzene Erdnüsse nehmen. Gerieben verteilt sich der halbe Apfel gut im Quark.",
+      "tags": [
+        "schnell",
+        "vegetarisch",
+        "suess"
+      ],
+      "bild": "bilder/rezepte/erdnuss-apfel-quark.jpg",
+      "bildAutor": "nevena kukoljac",
+      "bildLizenz": "CC BY 2.0",
+      "bildQuelle": "https://commons.wikimedia.org/wiki/File:Breakfast_with_quark_and_nuts_2015.jpg"
+    },
+    {
+      "slug": "pilz-lauch-ruehrei-roggenbrot",
+      "titel": "Pilz-Lauch-Rührei auf Roggenbrot",
+      "rolle": "fruehstueck",
+      "kategorie": "Ei",
+      "zubereitung_min": 15,
+      "portionen": 1,
+      "zutaten": [
+        {
+          "key": "ei",
+          "menge": 3,
+          "einheit": "stk"
+        },
+        {
+          "key": "champignons",
+          "menge": 150,
+          "einheit": "g"
+        },
+        {
+          "key": "lauch",
+          "menge": 80,
+          "einheit": "g"
+        },
+        {
+          "key": "roggenbrot",
+          "menge": 40,
+          "einheit": "g"
+        },
+        {
+          "key": "rapsoel",
+          "menge": 3,
+          "einheit": "g"
+        },
+        {
+          "key": "koerniger_frischkaese",
+          "menge": 50,
+          "einheit": "g"
+        }
+      ],
+      "schritte": [
+        "Champignons in Scheiben, Lauch in feine Ringe schneiden und im Öl 5 Minuten braten.",
+        "Eier mit Salz und Pfeffer verquirlen, zum Gemüse geben und unter Rühren stocken lassen.",
+        "Brot mit dem Frischkäse bestreichen und das Rührei darauf anrichten."
+      ],
+      "hinweis": "Gemüse am Vorabend schneiden, dann sind es morgens 8 Minuten.",
+      "tags": [
+        "schnell",
+        "vegetarisch",
+        "herzhaft",
+        "deutsch"
+      ],
+      "bild": "bilder/rezepte/pilz-lauch-ruehrei-roggenbrot.jpg",
+      "bildAutor": "Andy Li",
+      "bildLizenz": "CC0",
+      "bildQuelle": "https://commons.wikimedia.org/wiki/File:Mushrooms_with_2_Scrambled_Eggs_On_Toast_-_Snais%27s_Cafe_2025-11-26.jpg"
+    },
+    {
+      "slug": "linsen-dal-spinat-reis",
+      "titel": "Rotes Linsen-Dal mit Spinat und Vollkornreis",
+      "rolle": "mittag",
+      "kategorie": "Eintopf",
+      "zubereitung_min": 40,
+      "portionen": 4,
+      "zutaten": [
+        {
+          "key": "linsen_rot",
+          "menge": 250,
+          "einheit": "g"
+        },
+        {
+          "key": "vollkornreis",
+          "menge": 160,
+          "einheit": "g"
+        },
+        {
+          "key": "zwiebel",
+          "menge": 2,
+          "einheit": "stk"
+        },
+        {
+          "key": "knoblauch",
+          "menge": 3,
+          "einheit": "stk"
+        },
+        {
+          "key": "ingwer",
+          "menge": 20,
+          "einheit": "g"
+        },
+        {
+          "key": "tomaten_passiert",
+          "menge": 400,
+          "einheit": "g"
+        },
+        {
+          "key": "spinat",
+          "menge": 300,
+          "einheit": "g"
+        },
+        {
+          "key": "rapsoel",
+          "menge": 30,
+          "einheit": "g"
+        },
+        {
+          "key": "naturjoghurt_15",
+          "menge": 300,
+          "einheit": "g"
+        },
+        {
+          "key": "mandeln",
+          "menge": 40,
+          "einheit": "g"
+        },
+        {
+          "key": "currypulver",
+          "menge": 2,
+          "einheit": "tl"
+        },
+        {
+          "key": "kreuzkuemmel",
+          "menge": 1,
+          "einheit": "tl"
+        }
+      ],
+      "schritte": [
+        "Reis nach Packung garen (etwa 30 Minuten), abgießen und auskühlen lassen.",
+        "Zwiebeln, Knoblauch und Ingwer fein hacken und im Öl 4 Minuten anschwitzen, Curry und Kreuzkümmel kurz mitrösten.",
+        "Gewaschene Linsen, passierte Tomaten und 700 ml Wasser zugeben und 15 Minuten köcheln, bis die Linsen zerfallen.",
+        "Spinat unterrühren, salzen. Mit je einem Klecks Joghurt und gehackten Mandeln auf dem Reis servieren."
+      ],
+      "hinweis": "Batch für vier Mahlzeiten, hält vier Tage. Reis am Vortag kochen und kalt stellen, Portion bei 40 g roh lassen.",
+      "tags": [
+        "batch",
+        "vegetarisch",
+        "orientalisch",
+        "herzhaft"
+      ],
+      "bild": "bilder/rezepte/linsen-dal-spinat-reis.jpg",
+      "bildAutor": "Likhita Suresh",
+      "bildLizenz": "CC BY-SA 4.0",
+      "bildQuelle": "https://commons.wikimedia.org/wiki/File:Humble_wholesome_Spinach_Dal_with_rice.JPG"
+    },
+    {
+      "slug": "haehnchen-gemuese-bratreis",
+      "titel": "Hähnchen-Gemüse-Bratreis mit Erdnüssen",
+      "rolle": "mittag",
+      "kategorie": "Pfanne",
+      "zubereitung_min": 25,
+      "portionen": 2,
+      "zutaten": [
+        {
+          "key": "haehnchenbrust",
+          "menge": 300,
+          "einheit": "g"
+        },
+        {
+          "key": "vollkornreis",
+          "menge": 120,
+          "einheit": "g"
+        },
+        {
+          "key": "brokkoli",
+          "menge": 300,
+          "einheit": "g"
+        },
+        {
+          "key": "paprika",
+          "menge": 1,
+          "einheit": "stk"
+        },
+        {
+          "key": "moehren",
+          "menge": 100,
+          "einheit": "g"
+        },
+        {
+          "key": "ingwer",
+          "menge": 10,
+          "einheit": "g"
+        },
+        {
+          "key": "knoblauch",
+          "menge": 2,
+          "einheit": "stk"
+        },
+        {
+          "key": "sojasauce",
+          "menge": 30,
+          "einheit": "ml"
+        },
+        {
+          "key": "rapsoel",
+          "menge": 15,
+          "einheit": "g"
+        },
+        {
+          "key": "erdnuesse",
+          "menge": 20,
+          "einheit": "g"
+        }
+      ],
+      "schritte": [
+        "Hähnchen in Streifen, Brokkoli in kleine Röschen, Paprika und Möhren in feine Stifte schneiden.",
+        "Hähnchen im heißen Öl 4 Minuten scharf anbraten und herausnehmen.",
+        "Gemüse mit Ingwer und Knoblauch 5 Minuten unter Rühren braten, den kalten Reis zugeben und 3 Minuten mitbraten.",
+        "Hähnchen und Sojasauce untermischen, mit gehackten Erdnüssen bestreuen."
+      ],
+      "hinweis": "Den Reis am Vortag kochen und kalt stellen — nur so wird Bratreis locker, und die Stärke wirkt flacher.",
+      "tags": [
+        "asiatisch",
+        "herzhaft",
+        "batch"
+      ],
+      "bild": "bilder/rezepte/haehnchen-gemuese-bratreis.jpg",
+      "bildAutor": "Roenashy",
+      "bildLizenz": "CC BY-SA 4.0",
+      "bildQuelle": "https://commons.wikimedia.org/wiki/File:Fried_rice_with_chicken_and_vegies.jpg"
+    },
+    {
+      "slug": "vollkornnudeln-thunfisch-zucchini",
+      "titel": "Vollkornnudeln mit Thunfisch-Tomatensoße, Zucchini und Feta",
+      "rolle": "mittag",
+      "kategorie": "Nudeln",
+      "zubereitung_min": 25,
+      "portionen": 2,
+      "zutaten": [
+        {
+          "key": "vollkornnudeln",
+          "menge": 140,
+          "einheit": "g"
+        },
+        {
+          "key": "thunfisch_saft",
+          "menge": 260,
+          "einheit": "g"
+        },
+        {
+          "key": "tomaten_passiert",
+          "menge": 400,
+          "einheit": "g"
+        },
+        {
+          "key": "zucchini",
+          "menge": 300,
+          "einheit": "g"
+        },
+        {
+          "key": "zwiebel",
+          "menge": 1,
+          "einheit": "stk"
+        },
+        {
+          "key": "knoblauch",
+          "menge": 2,
+          "einheit": "stk"
+        },
+        {
+          "key": "olivenoel",
+          "menge": 15,
+          "einheit": "g"
+        },
+        {
+          "key": "feta",
+          "menge": 60,
+          "einheit": "g"
+        },
+        {
+          "key": "kraeuter_tk",
+          "menge": 10,
+          "einheit": "g"
+        }
+      ],
+      "schritte": [
+        "Nudeln in Salzwasser bissfest kochen.",
+        "Zwiebel und Knoblauch würfeln, Zucchini in Halbmonde schneiden und alles im Öl 5 Minuten braten.",
+        "Passierte Tomaten und Kräuter zugeben, 8 Minuten köcheln, dann den abgetropften Thunfisch unterheben.",
+        "Nudeln untermischen und mit zerbröseltem Feta servieren."
+      ],
+      "hinweis": "Nudeln al dente — weich gekochte treiben den Blutzucker schneller. 70 g roh je Portion, nicht mehr.",
+      "tags": [
+        "mediterran",
+        "herzhaft",
+        "fisch"
+      ],
+      "bild": "bilder/rezepte/vollkornnudeln-thunfisch-zucchini.jpg",
+      "bildAutor": "Luca Nebuloni from Milan, Italy",
+      "bildLizenz": "CC BY 2.0",
+      "bildQuelle": "https://commons.wikimedia.org/wiki/File:Pasta_with_tuna_%26_vegetables_(5746832862).jpg"
+    },
+    {
+      "slug": "pellkartoffeln-kraeuterquark",
+      "titel": "Pellkartoffeln mit Kräuterquark und Gurkensalat",
+      "rolle": "mittag",
+      "kategorie": "Kartoffel",
+      "zubereitung_min": 15,
+      "portionen": 1,
+      "zutaten": [
+        {
+          "key": "kartoffeln",
+          "menge": 300,
+          "einheit": "g"
+        },
+        {
+          "key": "magerquark",
+          "menge": 250,
+          "einheit": "g"
+        },
+        {
+          "key": "kraeuter_tk",
+          "menge": 15,
+          "einheit": "g"
+        },
+        {
+          "key": "olivenoel",
+          "menge": 10,
+          "einheit": "g"
+        },
+        {
+          "key": "gurke",
+          "menge": 0.5,
+          "einheit": "stk"
+        },
+        {
+          "key": "radieschen",
+          "menge": 50,
+          "einheit": "g"
+        },
+        {
+          "key": "leinsamen",
+          "menge": 10,
+          "einheit": "g"
+        },
+        {
+          "key": "ei",
+          "menge": 1,
+          "einheit": "stk"
+        },
+        {
+          "key": "essig",
+          "menge": 10,
+          "einheit": "ml"
+        }
+      ],
+      "schritte": [
+        "Quark mit Kräutern, der Hälfte des Öls, Salz und Pfeffer glatt rühren, Leinsamen unterrühren.",
+        "Gurke und Radieschen hobeln, mit Essig, restlichem Öl, Salz und Pfeffer anmachen.",
+        "Vorgekochte Kartoffeln mit Schale halbieren und mit Quark, Salat und einem halbierten Ei servieren."
+      ],
+      "hinweis": "Kartoffeln am Vortag kochen und kalt stellen; zum Essen höchstens kurz erwärmen. Mit Batch-Kartoffeln in 15 Minuten fertig.",
+      "tags": [
+        "schnell",
+        "vegetarisch",
+        "deutsch",
+        "herzhaft"
+      ],
+      "bild": "bilder/rezepte/pellkartoffeln-kraeuterquark.jpg",
+      "bildAutor": "Dr. Bernd Gross",
+      "bildLizenz": "CC BY-SA 4.0",
+      "bildQuelle": "https://commons.wikimedia.org/wiki/File:Pellkartoffeln_mit_Quark_1.JPG"
+    },
+    {
+      "slug": "puten-chili-kidneybohnen",
+      "titel": "Puten-Chili mit Kidneybohnen und Vollkornreis",
+      "rolle": "mittag",
+      "kategorie": "Eintopf",
+      "zubereitung_min": 45,
+      "portionen": 4,
+      "zutaten": [
+        {
+          "key": "putenhack",
+          "menge": 500,
+          "einheit": "g"
+        },
+        {
+          "key": "kidneybohnen_dose",
+          "menge": 500,
+          "einheit": "g"
+        },
+        {
+          "key": "tomaten_passiert",
+          "menge": 500,
+          "einheit": "g"
+        },
+        {
+          "key": "paprika",
+          "menge": 2,
+          "einheit": "stk"
+        },
+        {
+          "key": "zwiebel",
+          "menge": 2,
+          "einheit": "stk"
+        },
+        {
+          "key": "knoblauch",
+          "menge": 3,
+          "einheit": "stk"
+        },
+        {
+          "key": "tomatenmark",
+          "menge": 30,
+          "einheit": "g"
+        },
+        {
+          "key": "rapsoel",
+          "menge": 15,
+          "einheit": "g"
+        },
+        {
+          "key": "vollkornreis",
+          "menge": 160,
+          "einheit": "g"
+        },
+        {
+          "key": "naturjoghurt_15",
+          "menge": 200,
+          "einheit": "g"
+        },
+        {
+          "key": "paprikapulver",
+          "menge": 2,
+          "einheit": "tl"
+        },
+        {
+          "key": "kreuzkuemmel",
+          "menge": 1,
+          "einheit": "tl"
+        }
+      ],
+      "schritte": [
+        "Reis nach Packung garen und abkühlen lassen.",
+        "Zwiebeln und Knoblauch würfeln, im Öl anschwitzen, Hack zugeben und krümelig braten.",
+        "Tomatenmark, Paprikapulver und Kreuzkümmel 1 Minute mitrösten, gewürfelte Paprika, passierte Tomaten und 200 ml Wasser zugeben.",
+        "Abgespülte Bohnen zufügen und 20 Minuten offen köcheln lassen. Mit Reis und je einem Klecks Joghurt servieren."
+      ],
+      "hinweis": "Batch für vier Portionen, lässt sich portionsweise einfrieren. Kein Fertig-Chili-Mix (enthält oft Zucker).",
+      "tags": [
+        "batch",
+        "herzhaft"
+      ],
+      "bild": "bilder/rezepte/puten-chili-kidneybohnen.jpg",
+      "bildAutor": "René Hourdry",
+      "bildLizenz": "CC0",
+      "bildQuelle": "https://commons.wikimedia.org/wiki/File:Chili_con_carne_50_A.jpg"
+    },
+    {
+      "slug": "kichererbsen-feta-salat-brot",
+      "titel": "Kichererbsen-Salat mit Feta, Gemüse und Brot",
+      "rolle": "mittag",
+      "kategorie": "Salat",
+      "zubereitung_min": 15,
+      "portionen": 1,
+      "zutaten": [
+        {
+          "key": "kichererbsen_dose",
+          "menge": 200,
+          "einheit": "g"
+        },
+        {
+          "key": "feta",
+          "menge": 50,
+          "einheit": "g"
+        },
+        {
+          "key": "gurke",
+          "menge": 0.5,
+          "einheit": "stk"
+        },
+        {
+          "key": "cherrytomaten",
+          "menge": 150,
+          "einheit": "g"
+        },
+        {
+          "key": "paprika",
+          "menge": 0.5,
+          "einheit": "stk"
+        },
+        {
+          "key": "zwiebel",
+          "menge": 0.25,
+          "einheit": "stk"
+        },
+        {
+          "key": "olivenoel",
+          "menge": 10,
+          "einheit": "g"
+        },
+        {
+          "key": "zitrone",
+          "menge": 0.5,
+          "einheit": "stk"
+        },
+        {
+          "key": "vollkornbrot",
+          "menge": 50,
+          "einheit": "g"
+        },
+        {
+          "key": "kreuzkuemmel",
+          "menge": 0.5,
+          "einheit": "tl"
+        }
+      ],
+      "schritte": [
+        "Kichererbsen abspülen und gut abtropfen lassen.",
+        "Gurke, Tomaten, Paprika und Zwiebel klein schneiden und mit den Kichererbsen mischen.",
+        "Mit Zitronensaft, Öl, Kreuzkümmel, Salz und Pfeffer anmachen, Feta darüberbröseln. Brot dazu."
+      ],
+      "hinweis": "Lässt sich morgens in die Dose packen — Dressing getrennt mitnehmen.",
+      "tags": [
+        "schnell",
+        "vegetarisch",
+        "ohne-kochen",
+        "orientalisch",
+        "mediterran"
+      ],
+      "bild": "bilder/rezepte/kichererbsen-feta-salat-brot.jpg",
+      "bildAutor": "FitTasteTic",
+      "bildLizenz": "CC BY-SA 2.0",
+      "bildQuelle": "https://commons.wikimedia.org/wiki/File:Colorful_healthy_Chickpea_Salad_-_49859083608.jpg"
+    },
+    {
+      "slug": "ofenlachs-kartoffeln-bohnen",
+      "titel": "Ofenlachs mit Kartoffeln und grünen Bohnen",
+      "rolle": "mittag",
+      "kategorie": "Ofen",
+      "zubereitung_min": 35,
+      "portionen": 1,
+      "zutaten": [
+        {
+          "key": "lachs",
+          "menge": 150,
+          "einheit": "g"
+        },
+        {
+          "key": "kartoffeln",
+          "menge": 250,
+          "einheit": "g"
+        },
+        {
+          "key": "gruene_bohnen",
+          "menge": 200,
+          "einheit": "g"
+        },
+        {
+          "key": "olivenoel",
+          "menge": 5,
+          "einheit": "g"
+        },
+        {
+          "key": "zitrone",
+          "menge": 0.25,
+          "einheit": "stk"
+        },
+        {
+          "key": "knoblauch",
+          "menge": 1,
+          "einheit": "stk"
+        },
+        {
+          "key": "kraeuter_tk",
+          "menge": 5,
+          "einheit": "g"
+        }
+      ],
+      "schritte": [
+        "Ofen auf 200 °C vorheizen. Kartoffeln mit Schale vierteln, mit der Hälfte des Öls und Salz aufs Blech geben, 15 Minuten backen.",
+        "Lachs mit Zitronenscheiben, Knoblauch und Kräutern belegen und zu den Kartoffeln legen, weitere 12 Minuten garen.",
+        "Bohnen in Salzwasser 8 Minuten kochen, mit dem restlichen Öl schwenken und dazu servieren."
+      ],
+      "hinweis": "Gut für den Sonntag. Lachs liefert Omega-3; die Haut kann mitgegessen werden.",
+      "tags": [
+        "fisch",
+        "wochenende",
+        "herzhaft"
+      ],
+      "bild": "bilder/rezepte/ofenlachs-kartoffeln-bohnen.jpg",
+      "bildAutor": "Aw58",
+      "bildLizenz": "CC BY-SA 4.0",
+      "bildQuelle": "https://commons.wikimedia.org/wiki/File:Pieczony_%C5%82oso%C5%9B_z_ziemniakami_i_fasolka_szparagowa_-_2024.08.20.jpg"
+    },
+    {
+      "slug": "linseneintopf-pute",
+      "titel": "Linseneintopf mit Pute, Möhren und Lauch",
+      "rolle": "mittag",
+      "kategorie": "Suppe",
+      "zubereitung_min": 40,
+      "portionen": 4,
+      "zutaten": [
+        {
+          "key": "linsen_dose",
+          "menge": 800,
+          "einheit": "g"
+        },
+        {
+          "key": "kartoffeln",
+          "menge": 400,
+          "einheit": "g"
+        },
+        {
+          "key": "moehren",
+          "menge": 300,
+          "einheit": "g"
+        },
+        {
+          "key": "lauch",
+          "menge": 300,
+          "einheit": "g"
+        },
+        {
+          "key": "zwiebel",
+          "menge": 1,
+          "einheit": "stk"
+        },
+        {
+          "key": "putenbrust",
+          "menge": 300,
+          "einheit": "g"
+        },
+        {
+          "key": "gemuesebruehe",
+          "menge": 20,
+          "einheit": "g"
+        },
+        {
+          "key": "rapsoel",
+          "menge": 40,
+          "einheit": "g"
+        },
+        {
+          "key": "essig",
+          "menge": 30,
+          "einheit": "ml"
+        },
+        {
+          "key": "senf",
+          "menge": 2,
+          "einheit": "tl"
+        },
+        {
+          "key": "vollkornbrot",
+          "menge": 160,
+          "einheit": "g"
+        }
+      ],
+      "schritte": [
+        "Zwiebel, Möhren und Kartoffeln würfeln, Lauch in Ringe schneiden, Pute in kleine Würfel.",
+        "Pute im Öl rundum anbraten, herausnehmen. Zwiebel, Möhren und Lauch im Bratfett 4 Minuten dünsten.",
+        "Kartoffeln zugeben, mit 1 l Wasser und 20 g Brühpulver aufgießen und 15 Minuten köcheln. Abgespülte Linsen und Pute zufügen, 5 Minuten ziehen lassen.",
+        "Mit Essig, Senf, Salz und Pfeffer säuerlich abschmecken. Je Portion eine Scheibe Brot dazu."
+      ],
+      "hinweis": "Batch für vier Tage. Schmeckt aufgewärmt besser; Kartoffeln im Eintopf am Vortag gekocht sind günstiger.",
+      "tags": [
+        "batch",
+        "deutsch",
+        "herzhaft"
+      ],
+      "bild": "bilder/rezepte/linseneintopf-pute.jpg",
+      "bildAutor": "Matthias Lipinski",
+      "bildLizenz": "CC0",
+      "bildQuelle": "https://commons.wikimedia.org/wiki/File:Linseneintopf.jpg"
+    },
+    {
+      "slug": "vollkorn-bolognese-pute-linsen",
+      "titel": "Vollkorn-Spaghetti mit Puten-Linsen-Bolognese",
+      "rolle": "mittag",
+      "kategorie": "Nudeln",
+      "zubereitung_min": 35,
+      "portionen": 2,
+      "zutaten": [
+        {
+          "key": "vollkornnudeln",
+          "menge": 140,
+          "einheit": "g"
+        },
+        {
+          "key": "putenhack",
+          "menge": 200,
+          "einheit": "g"
+        },
+        {
+          "key": "linsen_rot",
+          "menge": 40,
+          "einheit": "g"
+        },
+        {
+          "key": "tomaten_passiert",
+          "menge": 400,
+          "einheit": "g"
+        },
+        {
+          "key": "zwiebel",
+          "menge": 1,
+          "einheit": "stk"
+        },
+        {
+          "key": "moehren",
+          "menge": 100,
+          "einheit": "g"
+        },
+        {
+          "key": "knoblauch",
+          "menge": 2,
+          "einheit": "stk"
+        },
+        {
+          "key": "olivenoel",
+          "menge": 10,
+          "einheit": "g"
+        },
+        {
+          "key": "tomatenmark",
+          "menge": 20,
+          "einheit": "g"
+        },
+        {
+          "key": "kraeuter_tk",
+          "menge": 10,
+          "einheit": "g"
+        }
+      ],
+      "schritte": [
+        "Zwiebel, Möhre und Knoblauch fein würfeln, im Öl 4 Minuten anschwitzen.",
+        "Hack zugeben und krümelig braten, Tomatenmark 1 Minute mitrösten.",
+        "Passierte Tomaten, rote Linsen, Kräuter und 150 ml Wasser zugeben und 20 Minuten köcheln.",
+        "Nudeln bissfest kochen und mit der Soße servieren."
+      ],
+      "hinweis": "Die roten Linsen machen die Soße sämig und bringen Ballaststoffe. Nudelportion 70 g roh.",
+      "tags": [
+        "mediterran",
+        "herzhaft",
+        "batch"
+      ],
+      "bild": "bilder/rezepte/vollkorn-bolognese-pute-linsen.jpg",
+      "bildAutor": "Andy Li",
+      "bildLizenz": "CC0",
+      "bildQuelle": "https://commons.wikimedia.org/wiki/File:Spaghetti_Bolognese_-_Figaros,_Brighton_2023-10-06.jpg"
+    },
+    {
+      "slug": "salat-thunfisch-ei-brot",
+      "titel": "Großer Salat mit Thunfisch, Ei und Vollkornbrot",
+      "rolle": "abend",
+      "kategorie": "Salat",
+      "zubereitung_min": 10,
+      "portionen": 1,
+      "zutaten": [
+        {
+          "key": "kopfsalat",
+          "menge": 150,
+          "einheit": "g"
+        },
+        {
+          "key": "gurke",
+          "menge": 0.5,
+          "einheit": "stk"
+        },
+        {
+          "key": "tomate",
+          "menge": 2,
+          "einheit": "stk"
+        },
+        {
+          "key": "thunfisch_saft",
+          "menge": 130,
+          "einheit": "g"
+        },
+        {
+          "key": "ei",
+          "menge": 1,
+          "einheit": "stk"
+        },
+        {
+          "key": "olivenoel",
+          "menge": 10,
+          "einheit": "g"
+        },
+        {
+          "key": "essig",
+          "menge": 10,
+          "einheit": "ml"
+        },
+        {
+          "key": "vollkornbrot",
+          "menge": 70,
+          "einheit": "g"
+        }
+      ],
+      "schritte": [
+        "Salat waschen und zupfen, Gurke und Tomaten schneiden.",
+        "Dressing aus Öl, Essig, Salz und Pfeffer anrühren und mit dem Salat mischen.",
+        "Abgetropften Thunfisch und ein halbiertes, vorgekochtes Ei darauf, Brot dazu."
+      ],
+      "hinweis": "Thunfisch im eigenen Saft, nicht in Öl. Nie Fertigdressing.",
+      "tags": [
+        "schnell",
+        "ohne-kochen",
+        "fisch",
+        "herzhaft"
+      ],
+      "bild": "bilder/rezepte/salat-thunfisch-ei-brot.jpg",
+      "bildAutor": "Daderot",
+      "bildLizenz": "CC0",
+      "bildQuelle": "https://commons.wikimedia.org/wiki/File:Salad_of_greens,_carrots,_tuna,_and_hard-boiled_eggs,_with_dressing_of_olive_oil,_vinegar,_salt,_and_black_pepper_-_Massachusetts.jpg"
+    },
+    {
+      "slug": "haehnchen-kartoffel-brokkoli-blech",
+      "titel": "Hähnchen-Kartoffel-Blech mit Brokkoli",
+      "rolle": "abend",
+      "kategorie": "Ofen",
+      "zubereitung_min": 40,
+      "portionen": 1,
+      "zutaten": [
+        {
+          "key": "haehnchenbrust",
+          "menge": 150,
+          "einheit": "g"
+        },
+        {
+          "key": "kartoffeln",
+          "menge": 200,
+          "einheit": "g"
+        },
+        {
+          "key": "brokkoli",
+          "menge": 250,
+          "einheit": "g"
+        },
+        {
+          "key": "paprika",
+          "menge": 0.5,
+          "einheit": "stk"
+        },
+        {
+          "key": "olivenoel",
+          "menge": 10,
+          "einheit": "g"
+        },
+        {
+          "key": "knoblauch",
+          "menge": 1,
+          "einheit": "stk"
+        },
+        {
+          "key": "paprikapulver",
+          "menge": 1,
+          "einheit": "tl"
+        }
+      ],
+      "schritte": [
+        "Ofen auf 200 °C vorheizen. Kartoffeln mit Schale würfeln, mit der Hälfte des Öls, Salz und Paprikapulver mischen und 15 Minuten backen.",
+        "Hähnchen in große Würfel, Brokkoli in Röschen, Paprika in Streifen schneiden, mit Knoblauch und restlichem Öl mischen.",
+        "Alles aufs Blech geben und weitere 18 Minuten garen, bis das Hähnchen durch ist."
+      ],
+      "hinweis": "Ein Blech, wenig Abwasch. Doppelte Menge machen und am nächsten Tag kalt als Salat essen.",
+      "tags": [
+        "herzhaft",
+        "batch"
+      ],
+      "bild": "bilder/rezepte/haehnchen-kartoffel-brokkoli-blech.jpg",
+      "bildAutor": "HaJunkiyada",
+      "bildLizenz": "CC BY-SA 4.0",
+      "bildQuelle": "https://commons.wikimedia.org/wiki/File:Liat_Portal_for_Foodie_Disorder_-_Roasted_chicken_with_vegetables_and_ptitim.jpg"
+    },
+    {
+      "slug": "lachs-spinat-kartoffeln",
+      "titel": "Gebratener Lachs mit Knoblauchspinat und Kartoffeln",
+      "rolle": "abend",
+      "kategorie": "Pfanne",
+      "zubereitung_min": 20,
+      "portionen": 1,
+      "zutaten": [
+        {
+          "key": "lachs",
+          "menge": 125,
+          "einheit": "g"
+        },
+        {
+          "key": "kartoffeln",
+          "menge": 200,
+          "einheit": "g"
+        },
+        {
+          "key": "spinat",
+          "menge": 200,
+          "einheit": "g"
+        },
+        {
+          "key": "knoblauch",
+          "menge": 1,
+          "einheit": "stk"
+        },
+        {
+          "key": "zitrone",
+          "menge": 0.25,
+          "einheit": "stk"
+        },
+        {
+          "key": "olivenoel",
+          "menge": 5,
+          "einheit": "g"
+        }
+      ],
+      "schritte": [
+        "Vorgekochte Kartoffeln in Scheiben schneiden und in einer Pfanne ohne Fett anrösten, beiseitestellen.",
+        "Lachs mit der Hautseite nach unten im Öl 4 Minuten braten, wenden und 2 Minuten fertig garen.",
+        "Lachs herausnehmen, Knoblauch und Spinat in die Pfanne geben, zusammenfallen lassen und mit Zitrone, Salz und Pfeffer würzen."
+      ],
+      "hinweis": "Kartoffeln am Vortag kochen und kalt stellen. TK-Lachs über Nacht im Kühlschrank auftauen.",
+      "tags": [
+        "fisch",
+        "herzhaft"
+      ],
+      "bild": "bilder/rezepte/lachs-spinat-kartoffeln.jpg",
+      "bildAutor": "Missvain",
+      "bildLizenz": "CC BY 4.0",
+      "bildQuelle": "https://commons.wikimedia.org/wiki/File:L%27Ardoise_Bistro_-_2021-09-16_-_Sarah_Stierch_07.jpg"
+    },
+    {
+      "slug": "puten-gemuesepfanne-kichererbsen",
+      "titel": "Puten-Gemüsepfanne mit Paprika, Zucchini und Kichererbsen",
+      "rolle": "abend",
+      "kategorie": "Pfanne",
+      "zubereitung_min": 20,
+      "portionen": 1,
+      "zutaten": [
+        {
+          "key": "putenbrust",
+          "menge": 150,
+          "einheit": "g"
+        },
+        {
+          "key": "paprika",
+          "menge": 1,
+          "einheit": "stk"
+        },
+        {
+          "key": "zucchini",
+          "menge": 200,
+          "einheit": "g"
+        },
+        {
+          "key": "zwiebel",
+          "menge": 1,
+          "einheit": "stk"
+        },
+        {
+          "key": "kichererbsen_dose",
+          "menge": 120,
+          "einheit": "g"
+        },
+        {
+          "key": "olivenoel",
+          "menge": 10,
+          "einheit": "g"
+        },
+        {
+          "key": "paprikapulver",
+          "menge": 1,
+          "einheit": "tl"
+        },
+        {
+          "key": "kreuzkuemmel",
+          "menge": 0.5,
+          "einheit": "tl"
+        }
+      ],
+      "schritte": [
+        "Pute in Streifen schneiden, Paprika, Zucchini und Zwiebel in mundgerechte Stücke.",
+        "Pute im heißen Öl 4 Minuten anbraten, mit Paprikapulver würzen und herausnehmen.",
+        "Gemüse 6 Minuten braten, abgespülte Kichererbsen und Kreuzkümmel zugeben, 2 Minuten mitbraten.",
+        "Pute wieder untermischen und mit Salz und Pfeffer abschmecken."
+      ],
+      "hinweis": "Kichererbsen ersetzen hier Reis — weniger Anstieg, mehr Eiweiß.",
+      "tags": [
+        "herzhaft",
+        "orientalisch"
+      ],
+      "bild": "bilder/rezepte/puten-gemuesepfanne-kichererbsen.jpg",
+      "bildAutor": "Daderot",
+      "bildLizenz": "CC0",
+      "bildQuelle": "https://commons.wikimedia.org/wiki/File:Chicken_stir-fried_in_garlic_olive_oil_and_yuzu_kosho,_with_bell_peppers_and_cherry_tomatoes_on_mixed_greens_-_Massachusetts.jpg"
+    },
+    {
+      "slug": "garnelen-zucchini-vollkornnudeln",
+      "titel": "Knoblauch-Garnelen mit Zucchini und Vollkornnudeln",
+      "rolle": "abend",
+      "kategorie": "Nudeln",
+      "zubereitung_min": 20,
+      "portionen": 1,
+      "zutaten": [
+        {
+          "key": "garnelen",
+          "menge": 150,
+          "einheit": "g"
+        },
+        {
+          "key": "vollkornnudeln",
+          "menge": 60,
+          "einheit": "g"
+        },
+        {
+          "key": "zucchini",
+          "menge": 250,
+          "einheit": "g"
+        },
+        {
+          "key": "cherrytomaten",
+          "menge": 150,
+          "einheit": "g"
+        },
+        {
+          "key": "knoblauch",
+          "menge": 2,
+          "einheit": "stk"
+        },
+        {
+          "key": "olivenoel",
+          "menge": 15,
+          "einheit": "g"
+        },
+        {
+          "key": "zitrone",
+          "menge": 0.25,
+          "einheit": "stk"
+        },
+        {
+          "key": "kraeuter_tk",
+          "menge": 5,
+          "einheit": "g"
+        }
+      ],
+      "schritte": [
+        "Nudeln bissfest kochen. Zucchini in Halbmonde schneiden, Tomaten halbieren.",
+        "Garnelen mit Knoblauch im Öl 2 Minuten je Seite braten und herausnehmen.",
+        "Zucchini 4 Minuten braten, Tomaten 1 Minute mitschwenken.",
+        "Nudeln und Garnelen untermischen, mit Zitronensaft, Kräutern, Salz und Pfeffer abschmecken."
+      ],
+      "hinweis": "TK-Garnelen in kaltem Wasser in 10 Minuten aufgetaut. Nudelportion 60 g roh.",
+      "tags": [
+        "mediterran",
+        "fisch",
+        "herzhaft"
+      ],
+      "bild": "bilder/rezepte/garnelen-zucchini-vollkornnudeln.jpg",
+      "bildAutor": "Ralff Nestor Nacor",
+      "bildLizenz": "CC BY-SA 4.0",
+      "bildQuelle": "https://commons.wikimedia.org/wiki/File:Shrimp_Garlic_Pasta.jpg"
+    },
+    {
+      "slug": "gemuese-frittata-feta-kartoffel",
+      "titel": "Gemüse-Frittata mit Kartoffeln und Feta",
+      "rolle": "abend",
+      "kategorie": "Ei",
+      "zubereitung_min": 25,
+      "portionen": 1,
+      "zutaten": [
+        {
+          "key": "ei",
+          "menge": 3,
+          "einheit": "stk"
+        },
+        {
+          "key": "kartoffeln",
+          "menge": 150,
+          "einheit": "g"
+        },
+        {
+          "key": "zucchini",
+          "menge": 150,
+          "einheit": "g"
+        },
+        {
+          "key": "paprika",
+          "menge": 0.5,
+          "einheit": "stk"
+        },
+        {
+          "key": "feta",
+          "menge": 40,
+          "einheit": "g"
+        },
+        {
+          "key": "olivenoel",
+          "menge": 5,
+          "einheit": "g"
+        },
+        {
+          "key": "kraeuter_tk",
+          "menge": 5,
+          "einheit": "g"
+        }
+      ],
+      "schritte": [
+        "Vorgekochte Kartoffeln in Scheiben, Zucchini und Paprika in Würfel schneiden.",
+        "Alles in einer ofenfesten Pfanne im Öl 6 Minuten anbraten.",
+        "Eier mit Kräutern und Pfeffer verquirlen, darübergießen, Feta darauf verteilen.",
+        "Bei kleiner Hitze 5 Minuten stocken lassen, dann 5 Minuten unter den Backofengrill oder mit Deckel fertig garen."
+      ],
+      "hinweis": "Schmeckt auch am nächsten Tag kalt. Kartoffeln am Vortag kochen und kalt stellen.",
+      "tags": [
+        "vegetarisch",
+        "mediterran",
+        "herzhaft"
+      ],
+      "bild": "bilder/rezepte/gemuese-frittata-feta-kartoffel.jpg",
+      "bildAutor": "Kolforn",
+      "bildLizenz": "CC BY-SA 4.0",
+      "bildQuelle": "https://commons.wikimedia.org/wiki/File:-2019-10-27_Potato_%26_onion_frittata,_Cromer.JPG"
+    },
+    {
+      "slug": "hering-apfel-joghurt-kartoffeln",
+      "titel": "Hering in Apfel-Joghurt-Soße mit Pellkartoffeln",
+      "rolle": "abend",
+      "kategorie": "Fisch",
+      "zubereitung_min": 15,
+      "portionen": 1,
+      "zutaten": [
+        {
+          "key": "hering",
+          "menge": 120,
+          "einheit": "g"
+        },
+        {
+          "key": "kartoffeln",
+          "menge": 200,
+          "einheit": "g"
+        },
+        {
+          "key": "naturjoghurt_15",
+          "menge": 100,
+          "einheit": "g"
+        },
+        {
+          "key": "apfel",
+          "menge": 0.5,
+          "einheit": "stk"
+        },
+        {
+          "key": "zwiebel",
+          "menge": 0.5,
+          "einheit": "stk"
+        },
+        {
+          "key": "gurke",
+          "menge": 0.25,
+          "einheit": "stk"
+        },
+        {
+          "key": "kraeuter_tk",
+          "menge": 5,
+          "einheit": "g"
+        }
+      ],
+      "schritte": [
+        "Apfel, Zwiebel und Gurke klein würfeln.",
+        "Mit Joghurt und Kräutern verrühren, mit Salz und Pfeffer abschmecken.",
+        "Heringsfilets in mundgerechte Stücke schneiden und unterheben. Mit den Kartoffeln servieren."
+      ],
+      "hinweis": "Hausfrauen-Art ohne Sahne und Mayo. Kartoffeln vom Vortag, kalt oder lauwarm.",
+      "tags": [
+        "schnell",
+        "fisch",
+        "deutsch",
+        "herzhaft"
+      ],
+      "bild": "bilder/rezepte/hering-apfel-joghurt-kartoffeln.jpg",
+      "bildAutor": "Jessica from Hove, United Kingdom",
+      "bildLizenz": "CC BY 2.0",
+      "bildQuelle": "https://commons.wikimedia.org/wiki/File:Herring_with_sour_cream_and_onion_and_fried_potato.jpg"
+    },
+    {
+      "slug": "kichererbsen-spinat-curry",
+      "titel": "Kichererbsen-Spinat-Curry mit Skyr",
+      "rolle": "abend",
+      "kategorie": "Pfanne",
+      "zubereitung_min": 20,
+      "portionen": 1,
+      "zutaten": [
+        {
+          "key": "kichererbsen_dose",
+          "menge": 200,
+          "einheit": "g"
+        },
+        {
+          "key": "spinat",
+          "menge": 200,
+          "einheit": "g"
+        },
+        {
+          "key": "tomaten_passiert",
+          "menge": 150,
+          "einheit": "g"
+        },
+        {
+          "key": "zwiebel",
+          "menge": 1,
+          "einheit": "stk"
+        },
+        {
+          "key": "knoblauch",
+          "menge": 1,
+          "einheit": "stk"
+        },
+        {
+          "key": "ingwer",
+          "menge": 5,
+          "einheit": "g"
+        },
+        {
+          "key": "rapsoel",
+          "menge": 10,
+          "einheit": "g"
+        },
+        {
+          "key": "skyr",
+          "menge": 150,
+          "einheit": "g"
+        },
+        {
+          "key": "currypulver",
+          "menge": 1,
+          "einheit": "tl"
+        }
+      ],
+      "schritte": [
+        "Zwiebel, Knoblauch und Ingwer fein hacken und im Öl 3 Minuten anschwitzen, Curry kurz mitrösten.",
+        "Passierte Tomaten und abgespülte Kichererbsen zugeben und 8 Minuten köcheln.",
+        "Spinat unterrühren, bis er zusammenfällt, salzen.",
+        "Vom Herd nehmen und den Skyr als dicken Klecks obenauf geben."
+      ],
+      "hinweis": "Skyr nicht mitkochen. Ohne Reis — die Kichererbsen sind die Beilage.",
+      "tags": [
+        "vegetarisch",
+        "orientalisch",
+        "herzhaft"
+      ],
+      "bild": "bilder/rezepte/kichererbsen-spinat-curry.jpg",
+      "bildAutor": "Kari Sullivan from Austin, TX",
+      "bildLizenz": "CC BY 2.0",
+      "bildQuelle": "https://commons.wikimedia.org/wiki/File:Spinach-Chickpea_Curry_(3117324894).jpg"
+    },
+    {
+      "slug": "puten-krautpfanne-kartoffeln",
+      "titel": "Krautpfanne mit Putenhack und Kartoffeln",
+      "rolle": "abend",
+      "kategorie": "Pfanne",
+      "zubereitung_min": 25,
+      "portionen": 1,
+      "zutaten": [
+        {
+          "key": "putenhack",
+          "menge": 150,
+          "einheit": "g"
+        },
+        {
+          "key": "weisskohl",
+          "menge": 300,
+          "einheit": "g"
+        },
+        {
+          "key": "zwiebel",
+          "menge": 1,
+          "einheit": "stk"
+        },
+        {
+          "key": "kartoffeln",
+          "menge": 150,
+          "einheit": "g"
+        },
+        {
+          "key": "rapsoel",
+          "menge": 10,
+          "einheit": "g"
+        },
+        {
+          "key": "paprikapulver",
+          "menge": 1,
+          "einheit": "tl"
+        },
+        {
+          "key": "essig",
+          "menge": 10,
+          "einheit": "ml"
+        }
+      ],
+      "schritte": [
+        "Weißkohl in feine Streifen, Zwiebel in Würfel, vorgekochte Kartoffeln in Scheiben schneiden.",
+        "Hack im Öl krümelig braten, Zwiebel zugeben.",
+        "Kohl dazugeben und 10 Minuten unter Wenden braten, bis er weich ist, Kartoffeln 3 Minuten mitbraten.",
+        "Mit Paprikapulver, Essig, Salz und Pfeffer abschmecken."
+      ],
+      "hinweis": "Kohl bläht manche — dann einen Teil durch Zucchini ersetzen. Kartoffeln vom Vortag.",
+      "tags": [
+        "deutsch",
+        "herzhaft",
+        "batch"
+      ],
+      "bild": null,
+      "bildAutor": null,
+      "bildLizenz": null,
+      "bildQuelle": null
+    },
+    {
+      "slug": "linsensalat-feta-rucola",
+      "titel": "Linsensalat mit Feta, Rucola und Walnüssen",
+      "rolle": "abend",
+      "kategorie": "Salat",
+      "zubereitung_min": 10,
+      "portionen": 1,
+      "zutaten": [
+        {
+          "key": "linsen_dose",
+          "menge": 200,
+          "einheit": "g"
+        },
+        {
+          "key": "feta",
+          "menge": 50,
+          "einheit": "g"
+        },
+        {
+          "key": "rucola",
+          "menge": 50,
+          "einheit": "g"
+        },
+        {
+          "key": "cherrytomaten",
+          "menge": 150,
+          "einheit": "g"
+        },
+        {
+          "key": "zwiebel",
+          "menge": 0.5,
+          "einheit": "stk"
+        },
+        {
+          "key": "olivenoel",
+          "menge": 10,
+          "einheit": "g"
+        },
+        {
+          "key": "essig",
+          "menge": 10,
+          "einheit": "ml"
+        },
+        {
+          "key": "senf",
+          "menge": 1,
+          "einheit": "tl"
+        },
+        {
+          "key": "walnuesse",
+          "menge": 10,
+          "einheit": "g"
+        }
+      ],
+      "schritte": [
+        "Linsen abspülen und abtropfen lassen.",
+        "Zwiebel fein würfeln, Tomaten halbieren, Rucola grob zupfen.",
+        "Dressing aus Öl, Essig, Senf, Salz und Pfeffer rühren, alles mischen und Feta und Walnüsse darüberbröseln."
+      ],
+      "hinweis": "Fünf-Minuten-Abendessen ohne Herd. Hält in der Dose bis zum nächsten Mittag.",
+      "tags": [
+        "schnell",
+        "vegetarisch",
+        "ohne-kochen",
+        "mediterran"
+      ],
+      "bild": "bilder/rezepte/linsensalat-feta-rucola.jpg",
+      "bildAutor": "Benoît Prieur",
+      "bildLizenz": "CC0",
+      "bildQuelle": "https://commons.wikimedia.org/wiki/File:Salade_de_lentilles,_potimarron_r%C3%B4ti_et_Feta.jpg"
+    },
+    {
+      "slug": "haehnchen-curry-blumenkohl-erbsen",
+      "titel": "Hähnchen-Curry mit Blumenkohl und Erbsen",
+      "rolle": "abend",
+      "kategorie": "Pfanne",
+      "zubereitung_min": 30,
+      "portionen": 1,
+      "zutaten": [
+        {
+          "key": "haehnchenbrust",
+          "menge": 150,
+          "einheit": "g"
+        },
+        {
+          "key": "blumenkohl",
+          "menge": 250,
+          "einheit": "g"
+        },
+        {
+          "key": "erbsen_tk",
+          "menge": 80,
+          "einheit": "g"
+        },
+        {
+          "key": "zwiebel",
+          "menge": 0.5,
+          "einheit": "stk"
+        },
+        {
+          "key": "naturjoghurt_15",
+          "menge": 100,
+          "einheit": "g"
+        },
+        {
+          "key": "rapsoel",
+          "menge": 10,
+          "einheit": "g"
+        },
+        {
+          "key": "vollkornreis",
+          "menge": 40,
+          "einheit": "g"
+        },
+        {
+          "key": "currypulver",
+          "menge": 1,
+          "einheit": "tl"
+        },
+        {
+          "key": "ingwer",
+          "menge": 5,
+          "einheit": "g"
+        }
+      ],
+      "schritte": [
+        "Reis garen oder vorgekochten kalten Reis verwenden.",
+        "Hähnchen würfeln und im Öl anbraten, Zwiebel und Ingwer zugeben, Curry kurz mitrösten.",
+        "Blumenkohlröschen und 100 ml Wasser zugeben, zugedeckt 8 Minuten garen, Erbsen 2 Minuten mitgaren.",
+        "Vom Herd nehmen, Joghurt unterrühren und mit dem Reis servieren."
+      ],
+      "hinweis": "Joghurt erst am Ende einrühren, damit er nicht gerinnt. Reis am Vortag kochen, Portion 40 g roh.",
+      "tags": [
+        "asiatisch",
+        "herzhaft"
+      ],
+      "bild": "bilder/rezepte/haehnchen-curry-blumenkohl-erbsen.jpg",
+      "bildAutor": "Gaurav Dhwaj Khadka",
+      "bildLizenz": "CC BY-SA 4.0",
+      "bildQuelle": "https://commons.wikimedia.org/wiki/File:Chicken_Curry_with_Rice.jpg"
+    },
+    {
+      "slug": "forelle-kartoffeln-gurkensalat",
+      "titel": "Räucherforelle mit Kartoffeln und Gurken-Dill-Salat",
+      "rolle": "abend",
+      "kategorie": "Fisch",
+      "zubereitung_min": 12,
+      "portionen": 1,
+      "zutaten": [
+        {
+          "key": "forelle",
+          "menge": 125,
+          "einheit": "g"
+        },
+        {
+          "key": "kartoffeln",
+          "menge": 200,
+          "einheit": "g"
+        },
+        {
+          "key": "gurke",
+          "menge": 0.5,
+          "einheit": "stk"
+        },
+        {
+          "key": "naturjoghurt_15",
+          "menge": 100,
+          "einheit": "g"
+        },
+        {
+          "key": "kraeuter_tk",
+          "menge": 10,
+          "einheit": "g"
+        },
+        {
+          "key": "olivenoel",
+          "menge": 5,
+          "einheit": "g"
+        },
+        {
+          "key": "ei",
+          "menge": 1,
+          "einheit": "stk"
+        },
+        {
+          "key": "radieschen",
+          "menge": 50,
+          "einheit": "g"
+        }
+      ],
+      "schritte": [
+        "Gurke und Radieschen in dünne Scheiben hobeln.",
+        "Joghurt mit Kräutern (am besten Dill), Öl, Salz und Pfeffer verrühren und mit dem Gemüse mischen.",
+        "Forelle, kalte oder lauwarme Kartoffeln und ein halbiertes Ei dazu anrichten."
+      ],
+      "hinweis": "Kartoffeln am Vortag kochen und kalt stellen. Kein Kochen nötig, wenn Ei und Kartoffeln vorrätig sind.",
+      "tags": [
+        "schnell",
+        "fisch",
+        "deutsch",
+        "ohne-kochen"
+      ],
+      "bild": "bilder/rezepte/forelle-kartoffeln-gurkensalat.jpg",
+      "bildAutor": "Benreis",
+      "bildLizenz": "CC BY-SA 4.0",
+      "bildQuelle": "https://commons.wikimedia.org/wiki/File:Ger%C3%A4ucherte_Forelle_Blecksteinhaus.jpg"
+    },
+    {
+      "slug": "spargel-kartoffeln-ruehrei",
+      "titel": "Spargel mit Kartoffeln und Kräuter-Rührei",
+      "rolle": "abend",
+      "kategorie": "Ei",
+      "zubereitung_min": 30,
+      "portionen": 1,
+      "zutaten": [
+        {
+          "key": "spargel",
+          "menge": 400,
+          "einheit": "g"
+        },
+        {
+          "key": "kartoffeln",
+          "menge": 200,
+          "einheit": "g"
+        },
+        {
+          "key": "ei",
+          "menge": 3,
+          "einheit": "stk"
+        },
+        {
+          "key": "butter",
+          "menge": 10,
+          "einheit": "g"
+        },
+        {
+          "key": "kraeuter_tk",
+          "menge": 10,
+          "einheit": "g"
+        }
+      ],
+      "schritte": [
+        "Spargel schälen, holzige Enden abschneiden und in Salzwasser 12 bis 15 Minuten garen.",
+        "Kartoffeln kochen oder vorgekochte erwärmen.",
+        "Eier mit Kräutern verquirlen und in der Hälfte der Butter bei kleiner Hitze cremig stocken lassen.",
+        "Restliche Butter auf dem Spargel schmelzen lassen, alles zusammen anrichten."
+      ],
+      "hinweis": "Statt Sauce hollandaise — die ist reines Fett. Außerhalb der Saison grüner TK-Spargel.",
+      "tags": [
+        "vegetarisch",
+        "deutsch",
+        "herzhaft"
+      ],
+      "bild": "bilder/rezepte/spargel-kartoffeln-ruehrei.jpg",
+      "bildAutor": "Juan Emilio Prades Bel",
+      "bildLizenz": "CC BY-SA 4.0",
+      "bildQuelle": "https://commons.wikimedia.org/wiki/File:Revuelto_de_esp%C3%A1rragos.jpg"
+    },
+    {
+      "slug": "gefuellte-paprika-putenhack",
+      "titel": "Gefüllte Paprika mit Putenhack und Reis",
+      "rolle": "abend",
+      "kategorie": "Ofen",
+      "zubereitung_min": 50,
+      "portionen": 2,
+      "zutaten": [
+        {
+          "key": "paprika",
+          "menge": 4,
+          "einheit": "stk"
+        },
+        {
+          "key": "putenhack",
+          "menge": 250,
+          "einheit": "g"
+        },
+        {
+          "key": "vollkornreis",
+          "menge": 60,
+          "einheit": "g"
+        },
+        {
+          "key": "tomaten_passiert",
+          "menge": 300,
+          "einheit": "g"
+        },
+        {
+          "key": "zwiebel",
+          "menge": 1,
+          "einheit": "stk"
+        },
+        {
+          "key": "mozzarella_light",
+          "menge": 60,
+          "einheit": "g"
+        },
+        {
+          "key": "olivenoel",
+          "menge": 10,
+          "einheit": "g"
+        },
+        {
+          "key": "kraeuter_tk",
+          "menge": 5,
+          "einheit": "g"
+        },
+        {
+          "key": "paprikapulver",
+          "menge": 1,
+          "einheit": "tl"
+        }
+      ],
+      "schritte": [
+        "Reis 20 Minuten vorgaren. Ofen auf 190 °C vorheizen.",
+        "Zwiebel würfeln, mit dem Hack im Öl krümelig braten, mit Paprikapulver, Salz und Pfeffer würzen und mit dem Reis mischen.",
+        "Paprika köpfen, entkernen, füllen und in eine Auflaufform mit den passierten Tomaten und Kräutern setzen.",
+        "Mozzarella darauf legen und 25 Minuten backen."
+      ],
+      "hinweis": "Zwei Portionen — die zweite hält drei Tage im Kühlschrank.",
+      "tags": [
+        "batch",
+        "herzhaft",
+        "wochenende"
+      ],
+      "bild": "bilder/rezepte/gefuellte-paprika-putenhack.jpg",
+      "bildAutor": "MOs810",
+      "bildLizenz": "CC BY 4.0",
+      "bildQuelle": "https://commons.wikimedia.org/wiki/File:Stuffed_peppers_with_tomato_sauce_(Pozna%C5%84).jpg"
+    },
+    {
+      "slug": "bohnen-tomaten-suppe-feta",
+      "titel": "Tomatensuppe mit weißen Bohnen und Feta",
+      "rolle": "abend",
+      "kategorie": "Suppe",
+      "zubereitung_min": 20,
+      "portionen": 1,
+      "zutaten": [
+        {
+          "key": "tomaten_passiert",
+          "menge": 300,
+          "einheit": "g"
+        },
+        {
+          "key": "weisse_bohnen_dose",
+          "menge": 150,
+          "einheit": "g"
+        },
+        {
+          "key": "zwiebel",
+          "menge": 0.5,
+          "einheit": "stk"
+        },
+        {
+          "key": "knoblauch",
+          "menge": 1,
+          "einheit": "stk"
+        },
+        {
+          "key": "gemuesebruehe",
+          "menge": 4,
+          "einheit": "g"
+        },
+        {
+          "key": "olivenoel",
+          "menge": 10,
+          "einheit": "g"
+        },
+        {
+          "key": "feta",
+          "menge": 40,
+          "einheit": "g"
+        },
+        {
+          "key": "vollkornbrot",
+          "menge": 40,
+          "einheit": "g"
+        },
+        {
+          "key": "kraeuter_tk",
+          "menge": 5,
+          "einheit": "g"
+        }
+      ],
+      "schritte": [
+        "Zwiebel und Knoblauch würfeln und im Öl glasig dünsten.",
+        "Passierte Tomaten und abgespülte Bohnen zugeben, mit 200 ml Wasser und 4 g Brühpulver aufgießen und 10 Minuten köcheln.",
+        "Ein Drittel der Suppe pürieren, damit sie sämig wird, mit Kräutern, Salz und Pfeffer abschmecken.",
+        "Mit zerbröseltem Feta und einer Scheibe geröstetem Brot servieren."
+      ],
+      "hinweis": "Ohne Sahne und Zucker. Lässt sich in doppelter Menge kochen und einfrieren.",
+      "tags": [
+        "vegetarisch",
+        "mediterran",
+        "batch"
+      ],
+      "bild": "bilder/rezepte/bohnen-tomaten-suppe-feta.jpg",
+      "bildAutor": "Gillgaramond",
+      "bildLizenz": "CC BY-SA 4.0",
+      "bildQuelle": "https://commons.wikimedia.org/wiki/File:Bean_soup_with_tomatoes_and_red_peppers.jpeg"
+    },
+    {
+      "slug": "ingwer-huehnersuppe-gemuese",
+      "titel": "Ingwer-Hühnersuppe mit Gemüse und Vollkornnudeln",
+      "rolle": "abend",
+      "kategorie": "Suppe",
+      "zubereitung_min": 30,
+      "portionen": 1,
+      "zutaten": [
+        {
+          "key": "haehnchenbrust",
+          "menge": 150,
+          "einheit": "g"
+        },
+        {
+          "key": "gemuesebruehe",
+          "menge": 10,
+          "einheit": "g"
+        },
+        {
+          "key": "ingwer",
+          "menge": 10,
+          "einheit": "g"
+        },
+        {
+          "key": "knoblauch",
+          "menge": 1,
+          "einheit": "stk"
+        },
+        {
+          "key": "moehren",
+          "menge": 100,
+          "einheit": "g"
+        },
+        {
+          "key": "lauch",
+          "menge": 100,
+          "einheit": "g"
+        },
+        {
+          "key": "champignons",
+          "menge": 100,
+          "einheit": "g"
+        },
+        {
+          "key": "sojasauce",
+          "menge": 15,
+          "einheit": "ml"
+        },
+        {
+          "key": "vollkornnudeln",
+          "menge": 50,
+          "einheit": "g"
+        },
+        {
+          "key": "rapsoel",
+          "menge": 5,
+          "einheit": "g"
+        }
+      ],
+      "schritte": [
+        "Möhren in Scheiben, Lauch in Ringe, Pilze in Scheiben schneiden, Ingwer und Knoblauch fein hacken.",
+        "Gemüse mit Ingwer und Knoblauch im Öl 3 Minuten anschwitzen, mit 500 ml Wasser und 10 g Brühpulver aufgießen und aufkochen.",
+        "Hähnchen in feine Streifen schneiden und mit den Nudeln in die Suppe geben, 10 Minuten köcheln.",
+        "Mit Sojasauce und Pfeffer abschmecken."
+      ],
+      "hinweis": "Wärmt und sättigt. Brühpulver ohne Geschmacksverstärker und Zucker wählen.",
+      "tags": [
+        "asiatisch",
+        "herzhaft"
+      ],
+      "bild": "bilder/rezepte/ingwer-huehnersuppe-gemuese.jpg",
+      "bildAutor": "Peachyeung316",
+      "bildLizenz": "CC BY-SA 4.0",
+      "bildQuelle": "https://commons.wikimedia.org/wiki/File:Chicken_and_Vegetable_Noodle_Soup_from_Wu_Yeung_Chun.jpg"
+    },
+    {
+      "slug": "lachs-reis-bowl-avocado",
+      "titel": "Lachs-Reis-Bowl mit Gurke, Avocado und Möhre",
+      "rolle": "abend",
+      "kategorie": "Bowl",
+      "zubereitung_min": 25,
+      "portionen": 1,
+      "zutaten": [
+        {
+          "key": "lachs",
+          "menge": 125,
+          "einheit": "g"
+        },
+        {
+          "key": "vollkornreis",
+          "menge": 50,
+          "einheit": "g"
+        },
+        {
+          "key": "gurke",
+          "menge": 0.5,
+          "einheit": "stk"
+        },
+        {
+          "key": "avocado",
+          "menge": 0.25,
+          "einheit": "stk"
+        },
+        {
+          "key": "moehren",
+          "menge": 50,
+          "einheit": "g"
+        },
+        {
+          "key": "sojasauce",
+          "menge": 15,
+          "einheit": "ml"
+        },
+        {
+          "key": "ingwer",
+          "menge": 5,
+          "einheit": "g"
+        },
+        {
+          "key": "essig",
+          "menge": 10,
+          "einheit": "ml"
+        }
+      ],
+      "schritte": [
+        "Vorgekochten, kalten Reis in eine Schale geben.",
+        "Lachs in einer heißen Pfanne ohne Öl 3 Minuten je Seite braten und in Stücke zupfen.",
+        "Gurke und Avocado in Würfel schneiden, Möhre raspeln.",
+        "Sojasauce, Essig und geriebenen Ingwer verrühren, alles auf dem Reis anrichten und beträufeln."
+      ],
+      "hinweis": "Reis am Vortag kochen und kalt stellen — darum auch kalt servieren.",
+      "tags": [
+        "asiatisch",
+        "fisch",
+        "bowl"
+      ],
+      "bild": "bilder/rezepte/lachs-reis-bowl-avocado.jpg",
+      "bildAutor": "Thegayfrenchbullie123",
+      "bildLizenz": "CC BY-SA 4.0",
+      "bildQuelle": "https://commons.wikimedia.org/wiki/File:Poke_Bowl_at_Churutto.jpg"
+    },
+    {
+      "slug": "haehnchen-salat-joghurt-senf",
+      "titel": "Hähnchen-Salat mit Joghurt-Senf-Dressing und Knäcke",
+      "rolle": "abend",
+      "kategorie": "Salat",
+      "zubereitung_min": 15,
+      "portionen": 1,
+      "zutaten": [
+        {
+          "key": "haehnchenbrust",
+          "menge": 150,
+          "einheit": "g"
+        },
+        {
+          "key": "kopfsalat",
+          "menge": 150,
+          "einheit": "g"
+        },
+        {
+          "key": "gurke",
+          "menge": 0.5,
+          "einheit": "stk"
+        },
+        {
+          "key": "cherrytomaten",
+          "menge": 100,
+          "einheit": "g"
+        },
+        {
+          "key": "naturjoghurt_15",
+          "menge": 50,
+          "einheit": "g"
+        },
+        {
+          "key": "senf",
+          "menge": 10,
+          "einheit": "g"
+        },
+        {
+          "key": "olivenoel",
+          "menge": 10,
+          "einheit": "g"
+        },
+        {
+          "key": "vollkornknaecke",
+          "menge": 40,
+          "einheit": "g"
+        },
+        {
+          "key": "gouda_light",
+          "menge": 20,
+          "einheit": "g"
+        }
+      ],
+      "schritte": [
+        "Hähnchen salzen, pfeffern und in der Hälfte des Öls 5 bis 6 Minuten je Seite braten, dann in Streifen schneiden.",
+        "Salat zupfen, Gurke und Tomaten schneiden, Käse hobeln.",
+        "Joghurt, Senf, restliches Öl, Salz und Pfeffer zu einem Dressing verrühren und den Salat damit anmachen.",
+        "Hähnchen obenauf legen, Knäcke dazu."
+      ],
+      "hinweis": "Statt Croutons Knäcke daneben — so bleibt Weißbrot draußen.",
+      "tags": [
+        "herzhaft"
+      ],
+      "bild": "bilder/rezepte/haehnchen-salat-joghurt-senf.jpg",
+      "bildAutor": "BOSTON66",
+      "bildLizenz": "CC BY-SA 4.0",
+      "bildQuelle": "https://commons.wikimedia.org/wiki/File:Grilled_Chicken_Vegetable_Salad.jpg"
+    },
+    {
+      "slug": "ofen-aubergine-mozzarella",
+      "titel": "Ofen-Aubergine mit Tomate und Mozzarella",
+      "rolle": "abend",
+      "kategorie": "Ofen",
+      "zubereitung_min": 40,
+      "portionen": 1,
+      "zutaten": [
+        {
+          "key": "aubergine",
+          "menge": 300,
+          "einheit": "g"
+        },
+        {
+          "key": "tomaten_passiert",
+          "menge": 200,
+          "einheit": "g"
+        },
+        {
+          "key": "mozzarella_light",
+          "menge": 100,
+          "einheit": "g"
+        },
+        {
+          "key": "knoblauch",
+          "menge": 1,
+          "einheit": "stk"
+        },
+        {
+          "key": "olivenoel",
+          "menge": 10,
+          "einheit": "g"
+        },
+        {
+          "key": "kraeuter_tk",
+          "menge": 5,
+          "einheit": "g"
+        },
+        {
+          "key": "vollkornbrot",
+          "menge": 60,
+          "einheit": "g"
+        }
+      ],
+      "schritte": [
+        "Ofen auf 200 °C vorheizen. Aubergine in 1 cm dicke Scheiben schneiden, mit Öl bepinseln und 15 Minuten backen.",
+        "Passierte Tomaten mit gepresstem Knoblauch, Kräutern, Salz und Pfeffer verrühren.",
+        "Auberginen in eine Form schichten, Tomatensoße darüber, Mozzarella obenauf.",
+        "15 Minuten überbacken und mit dem Brot servieren."
+      ],
+      "hinweis": "Auberginen nicht frittieren und nicht panieren — im Ofen brauchen sie viel weniger Öl.",
+      "tags": [
+        "vegetarisch",
+        "mediterran"
+      ],
+      "bild": "bilder/rezepte/ofen-aubergine-mozzarella.jpg",
+      "bildAutor": "Flickr.com user \"Blue Lotus\"",
+      "bildLizenz": "CC BY 2.0",
+      "bildQuelle": "https://commons.wikimedia.org/wiki/File:Melanzane_alla_Parmigiana.jpg"
+    },
+    {
+      "slug": "rosenkohl-kartoffel-pute",
+      "titel": "Rosenkohl-Kartoffel-Pfanne mit Putenstreifen",
+      "rolle": "abend",
+      "kategorie": "Pfanne",
+      "zubereitung_min": 25,
+      "portionen": 1,
+      "zutaten": [
+        {
+          "key": "putenbrust",
+          "menge": 150,
+          "einheit": "g"
+        },
+        {
+          "key": "rosenkohl",
+          "menge": 250,
+          "einheit": "g"
+        },
+        {
+          "key": "kartoffeln",
+          "menge": 150,
+          "einheit": "g"
+        },
+        {
+          "key": "zwiebel",
+          "menge": 0.5,
+          "einheit": "stk"
+        },
+        {
+          "key": "rapsoel",
+          "menge": 10,
+          "einheit": "g"
+        },
+        {
+          "key": "senf",
+          "menge": 1,
+          "einheit": "tl"
+        }
+      ],
+      "schritte": [
+        "Rosenkohl putzen, halbieren und 6 Minuten in Salzwasser vorgaren.",
+        "Pute in Streifen schneiden, im Öl 4 Minuten braten und herausnehmen.",
+        "Zwiebel, vorgekochte Kartoffelwürfel und Rosenkohl im Bratfett 6 Minuten rösten.",
+        "Pute zurückgeben, Senf mit 2 EL Wasser unterrühren und mit Salz und Pfeffer abschmecken."
+      ],
+      "hinweis": "Wintergericht. Kartoffeln am Vortag kochen und kalt stellen.",
+      "tags": [
+        "deutsch",
+        "herzhaft"
+      ],
+      "bild": "bilder/rezepte/rosenkohl-kartoffel-pute.jpg",
+      "bildAutor": "Missvain",
+      "bildLizenz": "CC BY 4.0",
+      "bildQuelle": "https://commons.wikimedia.org/wiki/File:Roasted_Brussels_sprouts_-_December_2023_-_Sarah_Stierch_02.jpg"
+    },
+    {
+      "slug": "pilz-ruehrei-huettenkaese-brot",
+      "titel": "Pilz-Rührei mit Hüttenkäse und Roggenbrot",
+      "rolle": "abend",
+      "kategorie": "Ei",
+      "zubereitung_min": 12,
+      "portionen": 1,
+      "zutaten": [
+        {
+          "key": "ei",
+          "menge": 3,
+          "einheit": "stk"
+        },
+        {
+          "key": "champignons",
+          "menge": 200,
+          "einheit": "g"
+        },
+        {
+          "key": "lauch",
+          "menge": 100,
+          "einheit": "g"
+        },
+        {
+          "key": "roggenbrot",
+          "menge": 60,
+          "einheit": "g"
+        },
+        {
+          "key": "butter",
+          "menge": 5,
+          "einheit": "g"
+        },
+        {
+          "key": "huettenkaese",
+          "menge": 100,
+          "einheit": "g"
+        },
+        {
+          "key": "kraeuter_tk",
+          "menge": 5,
+          "einheit": "g"
+        }
+      ],
+      "schritte": [
+        "Pilze in Scheiben, Lauch in Ringe schneiden und in der Butter 5 Minuten braten.",
+        "Eier mit Kräutern, Salz und Pfeffer verquirlen, zugeben und langsam stocken lassen.",
+        "Hüttenkäse unterheben, sobald das Rührei fast fertig ist. Mit dem Brot essen."
+      ],
+      "hinweis": "Für Abende mit wenig Zeit — alles aus dem Kühlschrank-Vorrat.",
+      "tags": [
+        "schnell",
+        "vegetarisch",
+        "deutsch",
+        "herzhaft"
+      ],
+      "bild": "bilder/rezepte/pilz-ruehrei-huettenkaese-brot.jpg",
+      "bildAutor": "Matthewcoolboy7",
+      "bildLizenz": "CC0",
+      "bildQuelle": "https://commons.wikimedia.org/wiki/File:Truffle_mushroom_and_scrambled_egg_toast.jpg"
+    },
+    {
+      "slug": "makrele-feldsalat-apfel",
+      "titel": "Feldsalat mit Räuchermakrele, Apfel und Kartoffeln",
+      "rolle": "abend",
+      "kategorie": "Salat",
+      "zubereitung_min": 12,
+      "portionen": 1,
+      "zutaten": [
+        {
+          "key": "makrele",
+          "menge": 100,
+          "einheit": "g"
+        },
+        {
+          "key": "feldsalat",
+          "menge": 100,
+          "einheit": "g"
+        },
+        {
+          "key": "apfel",
+          "menge": 0.5,
+          "einheit": "stk"
+        },
+        {
+          "key": "kartoffeln",
+          "menge": 150,
+          "einheit": "g"
+        },
+        {
+          "key": "walnuesse",
+          "menge": 10,
+          "einheit": "g"
+        },
+        {
+          "key": "olivenoel",
+          "menge": 5,
+          "einheit": "g"
+        },
+        {
+          "key": "essig",
+          "menge": 10,
+          "einheit": "ml"
+        },
+        {
+          "key": "senf",
+          "menge": 1,
+          "einheit": "tl"
+        }
+      ],
+      "schritte": [
+        "Feldsalat gründlich waschen und trockenschleudern.",
+        "Apfel in dünne Spalten, vorgekochte Kartoffeln in Scheiben schneiden.",
+        "Dressing aus Öl, Essig, Senf, Salz und Pfeffer rühren und mit Salat, Apfel und Kartoffeln mischen.",
+        "Makrele zerzupfen und mit den Walnüssen darüber geben."
+      ],
+      "hinweis": "Makrele ist fett, aber das gute Fett — darum hier wenig Öl. Kartoffeln vom Vortag.",
+      "tags": [
+        "schnell",
+        "fisch",
+        "ohne-kochen",
+        "deutsch"
+      ],
+      "bild": null,
+      "bildAutor": null,
+      "bildLizenz": null,
+      "bildQuelle": null
+    },
+    {
+      "slug": "garnelen-gemuese-wok",
+      "titel": "Garnelen-Gemüse-Wok mit Ingwer und Vollkornreis",
+      "rolle": "abend",
+      "kategorie": "Pfanne",
+      "zubereitung_min": 20,
+      "portionen": 1,
+      "zutaten": [
+        {
+          "key": "garnelen",
+          "menge": 200,
+          "einheit": "g"
+        },
+        {
+          "key": "brokkoli",
+          "menge": 150,
+          "einheit": "g"
+        },
+        {
+          "key": "paprika",
+          "menge": 0.5,
+          "einheit": "stk"
+        },
+        {
+          "key": "weisskohl",
+          "menge": 100,
+          "einheit": "g"
+        },
+        {
+          "key": "ingwer",
+          "menge": 10,
+          "einheit": "g"
+        },
+        {
+          "key": "knoblauch",
+          "menge": 1,
+          "einheit": "stk"
+        },
+        {
+          "key": "sojasauce",
+          "menge": 15,
+          "einheit": "ml"
+        },
+        {
+          "key": "rapsoel",
+          "menge": 10,
+          "einheit": "g"
+        },
+        {
+          "key": "vollkornreis",
+          "menge": 50,
+          "einheit": "g"
+        }
+      ],
+      "schritte": [
+        "Vorgekochten Reis bereitstellen. Brokkoli in kleine Röschen, Paprika und Kohl in Streifen schneiden.",
+        "Öl im Wok stark erhitzen, Ingwer und Knoblauch 30 Sekunden anbraten.",
+        "Gemüse 4 Minuten unter Rühren braten, Garnelen zugeben und 3 Minuten mitbraten.",
+        "Mit Sojasauce ablöschen und zum Reis servieren."
+      ],
+      "hinweis": "Keine süße Chilisoße oder Teriyaki aus der Flasche — da steckt Zucker drin. Reis am Vortag kochen.",
+      "tags": [
+        "asiatisch",
+        "fisch",
+        "schnell"
+      ],
+      "bild": "bilder/rezepte/garnelen-gemuese-wok.jpg",
+      "bildAutor": "PattayaPatrol",
+      "bildLizenz": "CC BY-SA 4.0",
+      "bildQuelle": "https://commons.wikimedia.org/wiki/File:DSCF1008_A_colorful_stir-fry_of_shrimp_broccoli_cauliflower_carrots_and_mushrooms_in_a_savory_sauce.jpg"
+    },
+    {
+      "slug": "pute-kohlrabi-joghurtsosse",
+      "titel": "Putenschnitzel natur mit Kohlrabi in Joghurtsoße",
+      "rolle": "abend",
+      "kategorie": "Pfanne",
+      "zubereitung_min": 25,
+      "portionen": 1,
+      "zutaten": [
+        {
+          "key": "putenbrust",
+          "menge": 150,
+          "einheit": "g"
+        },
+        {
+          "key": "kohlrabi",
+          "menge": 300,
+          "einheit": "g"
+        },
+        {
+          "key": "kartoffeln",
+          "menge": 150,
+          "einheit": "g"
+        },
+        {
+          "key": "naturjoghurt_15",
+          "menge": 100,
+          "einheit": "g"
+        },
+        {
+          "key": "senf",
+          "menge": 1,
+          "einheit": "tl"
+        },
+        {
+          "key": "kraeuter_tk",
+          "menge": 10,
+          "einheit": "g"
+        },
+        {
+          "key": "rapsoel",
+          "menge": 10,
+          "einheit": "g"
+        }
+      ],
+      "schritte": [
+        "Kohlrabi schälen, in Stifte schneiden und in wenig Salzwasser 8 Minuten garen, abgießen.",
+        "Putenschnitzel flach drücken, salzen, pfeffern und im Öl 3 Minuten je Seite braten.",
+        "Joghurt mit Senf und Kräutern verrühren und unter den warmen (nicht kochenden) Kohlrabi heben.",
+        "Mit dem Schnitzel und den Kartoffeln servieren."
+      ],
+      "hinweis": "Schnitzel ohne Panade. Kartoffeln vom Vortag. Die Soße nicht mehr aufkochen.",
+      "tags": [
+        "deutsch",
+        "herzhaft"
+      ],
+      "bild": null,
+      "bildAutor": null,
+      "bildLizenz": null,
+      "bildQuelle": null
+    },
+    {
+      "slug": "thunfisch-bohnen-salat",
+      "titel": "Toskanischer Bohnensalat mit Thunfisch",
+      "rolle": "abend",
+      "kategorie": "Salat",
+      "zubereitung_min": 10,
+      "portionen": 1,
+      "zutaten": [
+        {
+          "key": "weisse_bohnen_dose",
+          "menge": 200,
+          "einheit": "g"
+        },
+        {
+          "key": "thunfisch_saft",
+          "menge": 130,
+          "einheit": "g"
+        },
+        {
+          "key": "zwiebel",
+          "menge": 0.5,
+          "einheit": "stk"
+        },
+        {
+          "key": "rucola",
+          "menge": 50,
+          "einheit": "g"
+        },
+        {
+          "key": "cherrytomaten",
+          "menge": 100,
+          "einheit": "g"
+        },
+        {
+          "key": "olivenoel",
+          "menge": 10,
+          "einheit": "g"
+        },
+        {
+          "key": "zitrone",
+          "menge": 0.5,
+          "einheit": "stk"
+        },
+        {
+          "key": "vollkornbrot",
+          "menge": 30,
+          "einheit": "g"
+        }
+      ],
+      "schritte": [
+        "Bohnen abspülen und abtropfen lassen, Zwiebel in feine Ringe schneiden.",
+        "Mit halbierten Tomaten, Rucola und Thunfisch mischen.",
+        "Mit Zitronensaft, Öl, Salz und Pfeffer anmachen und mit einer Scheibe Brot essen."
+      ],
+      "hinweis": "Ohne Herd in zehn Minuten. Weiße Bohnen haben einen sehr flachen Blutzuckeranstieg.",
+      "tags": [
+        "schnell",
+        "ohne-kochen",
+        "fisch",
+        "mediterran"
+      ],
+      "bild": "bilder/rezepte/thunfisch-bohnen-salat.jpg",
+      "bildAutor": "Katrin Gilger",
+      "bildLizenz": "CC BY-SA 2.0",
+      "bildQuelle": "https://commons.wikimedia.org/wiki/File:Insalata_di_Fagioli_e_Tonno_%E2%80%93_Bohnensalat_mit_Thunfisch_(7327273414).jpg"
+    },
+    {
+      "slug": "blumenkohl-brokkoli-auflauf",
+      "titel": "Blumenkohl-Brokkoli-Auflauf mit Hähnchen",
+      "rolle": "abend",
+      "kategorie": "Ofen",
+      "zubereitung_min": 45,
+      "portionen": 2,
+      "zutaten": [
+        {
+          "key": "blumenkohl",
+          "menge": 400,
+          "einheit": "g"
+        },
+        {
+          "key": "brokkoli",
+          "menge": 300,
+          "einheit": "g"
+        },
+        {
+          "key": "haehnchenbrust",
+          "menge": 250,
+          "einheit": "g"
+        },
+        {
+          "key": "ei",
+          "menge": 2,
+          "einheit": "stk"
+        },
+        {
+          "key": "milch_15",
+          "menge": 150,
+          "einheit": "ml"
+        },
+        {
+          "key": "gouda_light",
+          "menge": 60,
+          "einheit": "g"
+        },
+        {
+          "key": "kartoffeln",
+          "menge": 300,
+          "einheit": "g"
+        },
+        {
+          "key": "rapsoel",
+          "menge": 10,
+          "einheit": "g"
+        }
+      ],
+      "schritte": [
+        "Ofen auf 190 °C vorheizen. Blumenkohl und Brokkoli in Röschen teilen und 5 Minuten in Salzwasser vorgaren.",
+        "Hähnchen würfeln und im Öl rundum anbraten. Vorgekochte Kartoffeln in Scheiben schneiden.",
+        "Alles in eine Auflaufform geben. Eier mit Milch, Salz, Pfeffer und etwas Muskat verquirlen und darübergießen.",
+        "Mit geriebenem Käse bestreuen und 25 Minuten backen."
+      ],
+      "hinweis": "Statt Mehlschwitze bindet Ei mit Milch. Zweite Portion für den nächsten Abend.",
+      "tags": [
+        "batch",
+        "deutsch",
+        "herzhaft",
+        "wochenende"
+      ],
+      "bild": "bilder/rezepte/blumenkohl-brokkoli-auflauf.jpg",
+      "bildAutor": "Kim Holger Kelting",
+      "bildLizenz": "CC BY 4.0",
+      "bildQuelle": "https://commons.wikimedia.org/wiki/File:Kartoffel-Broccoli-Auflauf_20170906_193030.jpg"
+    },
+    {
+      "slug": "sauerkraut-kartoffel-pfanne-ei",
+      "titel": "Sauerkraut-Kartoffel-Pfanne mit Spiegeleiern",
+      "rolle": "abend",
+      "kategorie": "Pfanne",
+      "zubereitung_min": 20,
+      "portionen": 1,
+      "zutaten": [
+        {
+          "key": "sauerkraut",
+          "menge": 250,
+          "einheit": "g"
+        },
+        {
+          "key": "kartoffeln",
+          "menge": 200,
+          "einheit": "g"
+        },
+        {
+          "key": "zwiebel",
+          "menge": 1,
+          "einheit": "stk"
+        },
+        {
+          "key": "ei",
+          "menge": 3,
+          "einheit": "stk"
+        },
+        {
+          "key": "rapsoel",
+          "menge": 10,
+          "einheit": "g"
+        },
+        {
+          "key": "paprikapulver",
+          "menge": 1,
+          "einheit": "tl"
+        }
+      ],
+      "schritte": [
+        "Zwiebel in Streifen, vorgekochte Kartoffeln in Würfel schneiden.",
+        "Kartoffeln in zwei Dritteln des Öls 6 Minuten rösten, Zwiebel 2 Minuten mitbraten.",
+        "Abgetropftes Sauerkraut zugeben und 5 Minuten mitbraten, mit Paprikapulver und Pfeffer würzen.",
+        "Im restlichen Öl drei Spiegeleier braten und auf die Pfanne setzen."
+      ],
+      "hinweis": "Sauerkraut aus der Dose oder dem Beutel ohne Zuckerzusatz kaufen. Kartoffeln vom Vortag.",
+      "tags": [
+        "vegetarisch",
+        "deutsch",
+        "herzhaft"
+      ],
+      "bild": "bilder/rezepte/sauerkraut-kartoffel-pfanne-ei.jpg",
+      "bildAutor": "Kagor",
+      "bildLizenz": "CC BY-SA 3.0",
+      "bildQuelle": "https://commons.wikimedia.org/wiki/File:Omlette_005.jpg"
+    },
+    {
+      "slug": "apfel-walnuesse",
+      "titel": "Apfel mit Walnüssen",
+      "rolle": "snack",
+      "kategorie": "Obst",
+      "zubereitung_min": 2,
+      "portionen": 1,
+      "zutaten": [
+        {
+          "key": "apfel",
+          "menge": 0.5,
+          "einheit": "stk"
+        },
+        {
+          "key": "walnuesse",
+          "menge": 25,
+          "einheit": "g"
+        }
+      ],
+      "schritte": [
+        "Apfel in Spalten schneiden.",
+        "Mit den Walnüssen zusammen essen."
+      ],
+      "hinweis": "Die Nüsse bremsen den Fruchtzucker. Einen halben Apfel, nicht zwei.",
+      "tags": [
+        "schnell",
+        "vegetarisch",
+        "ohne-kochen",
+        "suess"
+      ],
+      "bild": null,
+      "bildAutor": null,
+      "bildLizenz": null,
+      "bildQuelle": null
+    },
+    {
+      "slug": "huettenkaese-radieschen-knaecke",
+      "titel": "Hüttenkäse mit Radieschen auf Knäcke",
+      "rolle": "snack",
+      "kategorie": "Quark",
+      "zubereitung_min": 5,
+      "portionen": 1,
+      "zutaten": [
+        {
+          "key": "huettenkaese",
+          "menge": 150,
+          "einheit": "g"
+        },
+        {
+          "key": "radieschen",
+          "menge": 80,
+          "einheit": "g"
+        },
+        {
+          "key": "vollkornknaecke",
+          "menge": 10,
+          "einheit": "g"
+        },
+        {
+          "key": "kraeuter_tk",
+          "menge": 5,
+          "einheit": "g"
+        }
+      ],
+      "schritte": [
+        "Radieschen in feine Scheiben schneiden.",
+        "Hüttenkäse mit Kräutern, Salz und Pfeffer verrühren, auf das Knäcke geben und mit Radieschen belegen."
+      ],
+      "hinweis": "Fast nur Eiweiß — gut gegen Heißhunger am Nachmittag.",
+      "tags": [
+        "schnell",
+        "vegetarisch",
+        "ohne-kochen",
+        "herzhaft"
+      ],
+      "bild": "bilder/rezepte/huettenkaese-radieschen-knaecke.jpg",
+      "bildAutor": "FASTILY",
+      "bildLizenz": "CC BY-SA 3.0",
+      "bildQuelle": "https://commons.wikimedia.org/wiki/File:Cottagecheese200px.jpg"
+    },
+    {
+      "slug": "eier-gurke-senf",
+      "titel": "Zwei Eier mit Gurke und Senf",
+      "rolle": "snack",
+      "kategorie": "Ei",
+      "zubereitung_min": 3,
+      "portionen": 1,
+      "zutaten": [
+        {
+          "key": "ei",
+          "menge": 2,
+          "einheit": "stk"
+        },
+        {
+          "key": "gurke",
+          "menge": 0.25,
+          "einheit": "stk"
+        },
+        {
+          "key": "senf",
+          "menge": 1,
+          "einheit": "tl"
+        }
+      ],
+      "schritte": [
+        "Zwei vorgekochte Eier pellen und halbieren.",
+        "Gurke in Stifte schneiden und mit Senf zum Dippen dazulegen."
+      ],
+      "hinweis": "Eier aus dem Sonntags-Vorrat. Halten gepellt zwei Tage, ungepellt vier.",
+      "tags": [
+        "schnell",
+        "vegetarisch",
+        "ohne-kochen",
+        "batch",
+        "herzhaft"
+      ],
+      "bild": "bilder/rezepte/eier-gurke-senf.jpg",
+      "bildAutor": "Ramesh NG",
+      "bildLizenz": "CC BY-SA 2.0",
+      "bildQuelle": "https://commons.wikimedia.org/wiki/File:Boiled_Egg_-_Crossection.jpg"
+    },
+    {
+      "slug": "skyr-himbeeren-mandeln",
+      "titel": "Skyr mit Himbeeren und Mandeln",
+      "rolle": "snack",
+      "kategorie": "Quark",
+      "zubereitung_min": 3,
+      "portionen": 1,
+      "zutaten": [
+        {
+          "key": "skyr",
+          "menge": 150,
+          "einheit": "g"
+        },
+        {
+          "key": "himbeeren_tk",
+          "menge": 100,
+          "einheit": "g"
+        },
+        {
+          "key": "mandeln",
+          "menge": 10,
+          "einheit": "g"
+        },
+        {
+          "key": "erythrit",
+          "menge": 3,
+          "einheit": "g"
+        }
+      ],
+      "schritte": [
+        "Himbeeren antauen lassen oder kurz in der Mikrowelle erwärmen.",
+        "Mit Skyr und Erythrit verrühren, Mandeln darüber."
+      ],
+      "hinweis": "Süß ohne Zucker. Himbeeren haben unter den Beeren mit am wenigsten Kohlenhydrate.",
+      "tags": [
+        "schnell",
+        "vegetarisch",
+        "ohne-kochen",
+        "suess"
+      ],
+      "bild": "bilder/rezepte/skyr-himbeeren-mandeln.jpg",
+      "bildAutor": "Diego",
+      "bildLizenz": "CC BY 2.0",
+      "bildQuelle": "https://commons.wikimedia.org/wiki/File:Dessert_-_Yogurt_e_Lamponi.jpg"
+    },
+    {
+      "slug": "hummus-gemuesesticks",
+      "titel": "Hausgemachter Hummus mit Gemüsesticks",
+      "rolle": "snack",
+      "kategorie": "Dip",
+      "zubereitung_min": 10,
+      "portionen": 1,
+      "zutaten": [
+        {
+          "key": "kichererbsen_dose",
+          "menge": 70,
+          "einheit": "g"
+        },
+        {
+          "key": "olivenoel",
+          "menge": 5,
+          "einheit": "g"
+        },
+        {
+          "key": "zitrone",
+          "menge": 0.25,
+          "einheit": "stk"
+        },
+        {
+          "key": "knoblauch",
+          "menge": 0.5,
+          "einheit": "stk"
+        },
+        {
+          "key": "kreuzkuemmel",
+          "menge": 0.5,
+          "einheit": "tl"
+        },
+        {
+          "key": "moehren",
+          "menge": 80,
+          "einheit": "g"
+        },
+        {
+          "key": "paprika",
+          "menge": 0.5,
+          "einheit": "stk"
+        },
+        {
+          "key": "gurke",
+          "menge": 0.25,
+          "einheit": "stk"
+        }
+      ],
+      "schritte": [
+        "Kichererbsen mit Öl, Zitronensaft, Knoblauch, Kreuzkümmel, Salz und 2 bis 3 EL Wasser cremig pürieren.",
+        "Möhre, Paprika und Gurke in Stifte schneiden und zum Dippen dazulegen."
+      ],
+      "hinweis": "In vierfacher Menge pürieren — hält vier Tage. Gekaufter Hummus hat oft viel mehr Öl.",
+      "tags": [
+        "schnell",
+        "vegetarisch",
+        "batch",
+        "orientalisch"
+      ],
+      "bild": "bilder/rezepte/hummus-gemuesesticks.jpg",
+      "bildAutor": "Vegan Feast Catering",
+      "bildLizenz": "CC BY 2.0",
+      "bildQuelle": "https://commons.wikimedia.org/wiki/File:Hummus_and_carrot_(3841125815).jpg"
+    },
+    {
+      "slug": "harzer-knaecke-gurke",
+      "titel": "Harzer auf Knäcke mit Gurke",
+      "rolle": "snack",
+      "kategorie": "Brot",
+      "zubereitung_min": 3,
+      "portionen": 1,
+      "zutaten": [
+        {
+          "key": "harzer",
+          "menge": 60,
+          "einheit": "g"
+        },
+        {
+          "key": "vollkornknaecke",
+          "menge": 20,
+          "einheit": "g"
+        },
+        {
+          "key": "gurke",
+          "menge": 0.25,
+          "einheit": "stk"
+        },
+        {
+          "key": "butter",
+          "menge": 3,
+          "einheit": "g"
+        }
+      ],
+      "schritte": [
+        "Knäcke hauchdünn mit Butter bestreichen.",
+        "Harzer in Scheiben darauflegen, pfeffern und mit Gurkenscheiben essen."
+      ],
+      "hinweis": "Viel Eiweiß bei wenig Kalorien.",
+      "tags": [
+        "schnell",
+        "vegetarisch",
+        "ohne-kochen",
+        "deutsch",
+        "herzhaft"
+      ],
+      "bild": "bilder/rezepte/harzer-knaecke-gurke.jpg",
+      "bildAutor": "Alice Wiegand",
+      "bildLizenz": "CC BY-SA 4.0",
+      "bildQuelle": "https://commons.wikimedia.org/wiki/File:Sauermilchkaese_diverse.jpg"
+    },
+    {
+      "slug": "joghurt-zimt-haselnuss",
+      "titel": "Naturjoghurt mit Zimt und Haselnüssen",
+      "rolle": "snack",
+      "kategorie": "Quark",
+      "zubereitung_min": 2,
+      "portionen": 1,
+      "zutaten": [
+        {
+          "key": "naturjoghurt_15",
+          "menge": 150,
+          "einheit": "g"
+        },
+        {
+          "key": "haselnuesse",
+          "menge": 15,
+          "einheit": "g"
+        },
+        {
+          "key": "zimt",
+          "menge": 0.5,
+          "einheit": "tl"
+        },
+        {
+          "key": "erythrit",
+          "menge": 3,
+          "einheit": "g"
+        }
+      ],
+      "schritte": [
+        "Joghurt mit Zimt und Erythrit verrühren.",
+        "Haselnüsse grob hacken und darüberstreuen."
+      ],
+      "hinweis": "Joghurt natur — kein Fruchtjoghurt.",
+      "tags": [
+        "schnell",
+        "vegetarisch",
+        "ohne-kochen",
+        "suess"
+      ],
+      "bild": null,
+      "bildAutor": null,
+      "bildLizenz": null,
+      "bildQuelle": null
+    },
+    {
+      "slug": "caprese-cherrytomaten",
+      "titel": "Mini-Caprese mit Cherrytomaten",
+      "rolle": "snack",
+      "kategorie": "Salat",
+      "zubereitung_min": 5,
+      "portionen": 1,
+      "zutaten": [
+        {
+          "key": "mozzarella_light",
+          "menge": 100,
+          "einheit": "g"
+        },
+        {
+          "key": "cherrytomaten",
+          "menge": 150,
+          "einheit": "g"
+        },
+        {
+          "key": "olivenoel",
+          "menge": 3,
+          "einheit": "g"
+        },
+        {
+          "key": "kraeuter_tk",
+          "menge": 3,
+          "einheit": "g"
+        }
+      ],
+      "schritte": [
+        "Tomaten halbieren, Mozzarella würfeln.",
+        "Mit wenigen Tropfen Öl, Kräutern (am besten Basilikum), Salz und Pfeffer mischen."
+      ],
+      "hinweis": "Ohne Balsamico-Creme — die ist gezuckert.",
+      "tags": [
+        "schnell",
+        "vegetarisch",
+        "ohne-kochen",
+        "mediterran"
+      ],
+      "bild": "bilder/rezepte/caprese-cherrytomaten.jpg",
+      "bildAutor": "Missvain",
+      "bildLizenz": "CC BY 4.0",
+      "bildQuelle": "https://commons.wikimedia.org/wiki/File:Galbani_mozzarella_and_cherry_tomato_caprese_-_Sarah_Stierch.jpg"
+    },
+    {
+      "slug": "geroestete-kichererbsen",
+      "titel": "Knusprige Ofen-Kichererbsen mit Paprika",
+      "rolle": "snack",
+      "kategorie": "Ofen",
+      "zubereitung_min": 40,
+      "portionen": 3,
+      "zutaten": [
+        {
+          "key": "kichererbsen_dose",
+          "menge": 300,
+          "einheit": "g"
+        },
+        {
+          "key": "olivenoel",
+          "menge": 10,
+          "einheit": "g"
+        },
+        {
+          "key": "paprikapulver",
+          "menge": 2,
+          "einheit": "tl"
+        },
+        {
+          "key": "kreuzkuemmel",
+          "menge": 0.5,
+          "einheit": "tl"
+        }
+      ],
+      "schritte": [
+        "Ofen auf 200 °C Umluft vorheizen. Kichererbsen abspülen und mit einem Tuch sehr gut trocken tupfen.",
+        "Mit Öl, Paprika, Kreuzkümmel und Salz mischen und auf einem Blech verteilen.",
+        "30 bis 35 Minuten rösten, dabei einmal rütteln, bis sie knusprig sind. Auskühlen lassen und in drei Portionen teilen."
+      ],
+      "hinweis": "Ersatz für Chips. Offen aufbewahren, in der Dose werden sie weich.",
+      "tags": [
+        "batch",
+        "vegetarisch",
+        "orientalisch",
+        "herzhaft"
+      ],
+      "bild": "bilder/rezepte/geroestete-kichererbsen.jpg",
+      "bildAutor": "Physicistjedi",
+      "bildLizenz": "Public domain",
+      "bildQuelle": "https://commons.wikimedia.org/wiki/File:Leblebi.jpg"
+    },
+    {
+      "slug": "thunfisch-dip-gurke",
+      "titel": "Thunfisch-Joghurt-Dip mit Gurke",
+      "rolle": "snack",
+      "kategorie": "Dip",
+      "zubereitung_min": 5,
+      "portionen": 1,
+      "zutaten": [
+        {
+          "key": "thunfisch_saft",
+          "menge": 130,
+          "einheit": "g"
+        },
+        {
+          "key": "naturjoghurt_15",
+          "menge": 50,
+          "einheit": "g"
+        },
+        {
+          "key": "gurke",
+          "menge": 0.5,
+          "einheit": "stk"
+        },
+        {
+          "key": "kraeuter_tk",
+          "menge": 5,
+          "einheit": "g"
+        },
+        {
+          "key": "zitrone",
+          "menge": 0.25,
+          "einheit": "stk"
+        }
+      ],
+      "schritte": [
+        "Thunfisch abtropfen lassen und mit Joghurt, Kräutern, Zitronensaft und Pfeffer zerdrücken.",
+        "Gurke in dicke Scheiben schneiden und den Dip darauf löffeln."
+      ],
+      "hinweis": "Fast reines Eiweiß, macht lange satt.",
+      "tags": [
+        "schnell",
+        "ohne-kochen",
+        "fisch",
+        "herzhaft"
+      ],
+      "bild": "bilder/rezepte/thunfisch-dip-gurke.jpg",
+      "bildAutor": "GAI Consultants",
+      "bildLizenz": "CC BY 2.0",
+      "bildQuelle": "https://commons.wikimedia.org/wiki/File:GAI-Indianapolis_Open_House_-_44196897592.jpg"
+    },
+    {
+      "slug": "kakao-quark-creme",
+      "titel": "Kakao-Quarkcreme mit Himbeeren",
+      "rolle": "snack",
+      "kategorie": "Quark",
+      "zubereitung_min": 3,
+      "portionen": 1,
+      "zutaten": [
+        {
+          "key": "magerquark",
+          "menge": 200,
+          "einheit": "g"
+        },
+        {
+          "key": "kakao",
+          "menge": 5,
+          "einheit": "g"
+        },
+        {
+          "key": "erythrit",
+          "menge": 8,
+          "einheit": "g"
+        },
+        {
+          "key": "himbeeren_tk",
+          "menge": 50,
+          "einheit": "g"
+        },
+        {
+          "key": "milch_15",
+          "menge": 20,
+          "einheit": "ml"
+        }
+      ],
+      "schritte": [
+        "Quark mit Kakao, Erythrit und Milch cremig rühren.",
+        "Himbeeren darauf geben."
+      ],
+      "hinweis": "Für den Abend, wenn die Lust auf Süßes kommt.",
+      "tags": [
+        "schnell",
+        "vegetarisch",
+        "ohne-kochen",
+        "suess"
+      ],
+      "bild": "bilder/rezepte/kakao-quark-creme.jpg",
+      "bildAutor": "Auctor quaerendae",
+      "bildLizenz": "CC BY-SA 4.0",
+      "bildQuelle": "https://commons.wikimedia.org/wiki/File:020260501_Chill,_cheap_%26_protein.jpg"
+    },
+    {
+      "slug": "erdnuesse-gouda-wuerfel",
+      "titel": "Erdnüsse und Gouda-Würfel",
+      "rolle": "snack",
+      "kategorie": "Käse",
+      "zubereitung_min": 2,
+      "portionen": 1,
+      "zutaten": [
+        {
+          "key": "erdnuesse",
+          "menge": 15,
+          "einheit": "g"
+        },
+        {
+          "key": "gouda_light",
+          "menge": 40,
+          "einheit": "g"
+        },
+        {
+          "key": "radieschen",
+          "menge": 50,
+          "einheit": "g"
+        }
+      ],
+      "schritte": [
+        "Käse würfeln, Radieschen halbieren.",
+        "Zusammen mit den Erdnüssen in eine kleine Dose geben."
+      ],
+      "hinweis": "Gut zum Mitnehmen. Ungesalzene Erdnüsse nehmen.",
+      "tags": [
+        "schnell",
+        "vegetarisch",
+        "ohne-kochen",
+        "herzhaft"
+      ],
+      "bild": null,
+      "bildAutor": null,
+      "bildLizenz": null,
+      "bildQuelle": null
+    },
+    {
+      "slug": "kohlrabi-frischkaese-dip",
+      "titel": "Kohlrabi-Sticks mit Kräuter-Frischkäse",
+      "rolle": "snack",
+      "kategorie": "Dip",
+      "zubereitung_min": 5,
+      "portionen": 1,
+      "zutaten": [
+        {
+          "key": "kohlrabi",
+          "menge": 150,
+          "einheit": "g"
+        },
+        {
+          "key": "koerniger_frischkaese",
+          "menge": 150,
+          "einheit": "g"
+        },
+        {
+          "key": "kraeuter_tk",
+          "menge": 5,
+          "einheit": "g"
+        },
+        {
+          "key": "knoblauch",
+          "menge": 0.5,
+          "einheit": "stk"
+        }
+      ],
+      "schritte": [
+        "Kohlrabi schälen und in Stifte schneiden.",
+        "Frischkäse mit Kräutern, gepresstem Knoblauch, Salz und Pfeffer verrühren und zum Dippen dazu stellen."
+      ],
+      "hinweis": "Kohlrabi ist knackig und fast ohne Kohlenhydrate.",
+      "tags": [
+        "schnell",
+        "vegetarisch",
+        "ohne-kochen",
+        "herzhaft"
+      ],
+      "bild": "bilder/rezepte/kohlrabi-frischkaese-dip.jpg",
+      "bildAutor": "Simon Mannweiler",
+      "bildLizenz": "CC BY-SA 4.0",
+      "bildQuelle": "https://commons.wikimedia.org/wiki/File:Rohkost_(Uchtelfangen)_2020-08-16_(01).jpg"
+    },
+    {
+      "slug": "paprika-feta-creme",
+      "titel": "Paprikastreifen mit Feta-Joghurt-Creme",
+      "rolle": "snack",
+      "kategorie": "Dip",
+      "zubereitung_min": 5,
+      "portionen": 1,
+      "zutaten": [
+        {
+          "key": "paprika",
+          "menge": 1,
+          "einheit": "stk"
+        },
+        {
+          "key": "feta",
+          "menge": 40,
+          "einheit": "g"
+        },
+        {
+          "key": "naturjoghurt_15",
+          "menge": 50,
+          "einheit": "g"
+        },
+        {
+          "key": "paprikapulver",
+          "menge": 1,
+          "einheit": "prise"
+        }
+      ],
+      "schritte": [
+        "Feta mit Joghurt und Paprikapulver mit einer Gabel zu einer Creme zerdrücken.",
+        "Paprika in Streifen schneiden und dippen."
+      ],
+      "hinweis": "Kein zusätzliches Salz — der Feta reicht.",
+      "tags": [
+        "schnell",
+        "vegetarisch",
+        "ohne-kochen",
+        "mediterran"
+      ],
+      "bild": "bilder/rezepte/paprika-feta-creme.jpg",
+      "bildAutor": "Alexander Baxevanis",
+      "bildLizenz": "CC BY 2.0",
+      "bildQuelle": "https://commons.wikimedia.org/wiki/File:Tirokafteri.jpg"
+    },
+    {
+      "slug": "avocado-ei-knaecke",
+      "titel": "Knäcke mit Avocado und Ei",
+      "rolle": "snack",
+      "kategorie": "Brot",
+      "zubereitung_min": 5,
+      "portionen": 1,
+      "zutaten": [
+        {
+          "key": "vollkornknaecke",
+          "menge": 10,
+          "einheit": "g"
+        },
+        {
+          "key": "avocado",
+          "menge": 0.25,
+          "einheit": "stk"
+        },
+        {
+          "key": "ei",
+          "menge": 1,
+          "einheit": "stk"
+        },
+        {
+          "key": "zitrone",
+          "menge": 0.1,
+          "einheit": "stk"
+        }
+      ],
+      "schritte": [
+        "Avocado mit Zitronensaft, Salz und Pfeffer zerdrücken und auf das Knäcke streichen.",
+        "Ein vorgekochtes Ei in Scheiben darauflegen."
+      ],
+      "hinweis": "Ein Viertel Avocado genügt — der Rest hält mit Kern und Zitrone zwei Tage.",
+      "tags": [
+        "schnell",
+        "vegetarisch",
+        "ohne-kochen",
+        "herzhaft"
+      ],
+      "bild": "bilder/rezepte/avocado-ei-knaecke.jpg",
+      "bildAutor": "Sannidhishetty",
+      "bildLizenz": "CC BY-SA 4.0",
+      "bildQuelle": "https://commons.wikimedia.org/wiki/File:Avocado_Toast_with_Boiled_Eggs_%26_Berry_Seed_Bowl.jpg"
+    }
+  ]
+}

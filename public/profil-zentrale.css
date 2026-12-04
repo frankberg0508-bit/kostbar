@@ -1,0 +1,155 @@
+/* Profilzentrale und ihre Unterdialoge. Farben und Größen folgen dem App-Thema. */
+.mz-dialog.profil-zentrale-fenster {
+  width: min(32rem, calc(100vw - 1rem));
+}
+.profil-zentrale-titel,
+.profil-bereich-titel {
+  margin: .15rem 0 1rem;
+  color: var(--ink, var(--fg));
+  font-size: 1.05rem;
+  font-weight: 600;
+  text-align: center;
+}
+.profil-zentrale > .p-kopf {
+  margin: 0 0 .75rem;
+  padding: 1.15rem 1rem 1rem;
+}
+.profil-zentrale .p-name { font-size: 1.15rem; }
+.profil-zentrale .p-avatar { font-weight: 500; }
+.profil-zentrale .p-werte { gap: 2rem; margin: .8rem 0 .55rem; }
+.profil-zentrale .p-werte b { font-size: 1.08rem; font-weight: 600; }
+.profil-zentrale .p-fuss { border: 0; padding: 0; margin-top: .4rem; }
+.profil-zentrale .p-bearbeiten { margin-top: .65rem; }
+.profil-kacheln {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .6rem;
+  margin-bottom: 1rem;
+}
+.profil-kachel {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: .3rem;
+  min-width: 0;
+  min-height: 6.4rem;
+  padding: .85rem;
+  border: 1px solid var(--line);
+  border-radius: 1rem;
+  background: var(--glass, var(--card));
+  color: var(--ink, var(--fg));
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+.profil-kachel:hover,
+.profil-kachel:focus-visible {
+  border-color: color-mix(in srgb, var(--accent) 55%, var(--line));
+  background: color-mix(in srgb, var(--accent) 5%, var(--glass));
+}
+.profil-kachel-symbol { color: var(--accent); font-size: 1.1rem; line-height: 1.2; }
+.profil-kachel strong { font-size: .9rem; line-height: 1.3; font-weight: 550; }
+.profil-kachel-detail { color: var(--ink-2, var(--mute)); font-size: .75rem; line-height: 1.45; }
+.profil-zentrale > .p-gruppe {
+  border: 1px solid var(--line);
+  border-radius: 1rem;
+  padding: .8rem .85rem .2rem;
+  margin-top: .75rem;
+}
+.profil-zentrale > .p-gruppe > .p-abschnitt {
+  margin: 0 0 .3rem;
+  padding: 0 0 .3rem;
+  border: 0;
+  color: var(--ink-2, var(--mute));
+  font-size: .73rem;
+  letter-spacing: .035em;
+  font-weight: 600;
+}
+.profil-zentrale .p-zeile,
+.profil-essen .p-zeile {
+  min-height: 3rem;
+  padding: .7rem 0;
+  gap: .5rem;
+  border-radius: 0;
+}
+.profil-zentrale .p-zeile + .p-zeile,
+.profil-essen .p-zeile + .p-zeile { border-top: 1px solid var(--line); }
+.profil-zentrale .p-label,
+.profil-essen .p-label { flex: 1 1 50%; font-size: .85rem; font-weight: 450; }
+.profil-zentrale .p-wert,
+.profil-essen .p-wert { flex: 1 1 40%; color: var(--ink-2, var(--mute)); font-size: .75rem; }
+.profil-zentrale .p-schalter .p-label { flex-basis: auto; }
+.profil-zentrale .p-schalter input { flex-shrink: 0; }
+.profil-zentrale .p-feld select.p-textfeld,
+.profil-bereich-fenster .p-feld select.p-textfeld {
+  flex: 0 1 47%;
+  min-width: 0;
+  min-height: 2.75rem !important;
+  height: auto !important;
+  padding: .5rem .6rem !important;
+  font-size: .8rem;
+}
+.profil-status:empty { display: none; }
+.profil-abschluss { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-top: 1rem; }
+.profil-konto-loeschen {
+  min-height: 2.75rem;
+  border: 0;
+  padding: .5rem 0;
+  background: transparent;
+  color: var(--mute);
+  font: inherit;
+  font-size: .8rem;
+  text-decoration: underline;
+  text-underline-offset: .2em;
+  cursor: pointer;
+}
+.profil-konto-loeschen:hover { color: var(--bad); }
+.profil-einrichten > span { display: block; }
+.profil-information { color: var(--ink, var(--fg)); }
+.profil-information .home-menue-info-kopf { justify-content: center; }
+.profil-information .home-menue-info-text { font-size: .9rem; }
+.profil-information .home-menue-info-liste { font-size: .82rem; }
+.profil-information a { color: var(--accent); }
+.profil-bereich-fenster :is(select, input:not([type="checkbox"]), textarea),
+.profil-zentrale-fenster select {
+  background: var(--field);
+  color: var(--ink, var(--fg));
+  border-color: var(--line-2, var(--line));
+}
+.profil-bereich-fenster label,
+.profil-zentrale-fenster label { color: var(--ink, var(--fg)); }
+.profil-bereich-fenster select option,
+.profil-zentrale-fenster select option { background: var(--pop-solid); color: var(--ink, var(--fg)); }
+.profil-bereich-fenster .p-zeile { min-height: 2.75rem; }
+@media (max-width: 23rem) {
+  .profil-kachel { padding: .7rem; }
+  .profil-kachel strong { font-size: .85rem; }
+  .profil-zentrale > .p-gruppe { padding-inline: .65rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .profil-zentrale .p-schalter input,
+  .profil-zentrale .p-schalter input::after { transition: none; }
+}
+
+.einladung-ki-limit { display: flex; align-items: center; gap: .3rem; margin: 0 !important; padding: 0; line-height: inherit; white-space: nowrap; }
+.profil-fenster .einladung-ki-limit input {
+  width: 6.5ch;
+  min-height: 0 !important;
+  height: auto !important;
+  margin: 0;
+  padding: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  color: var(--ink-2, var(--mute));
+  font: inherit;
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+  appearance: textfield;
+  -moz-appearance: textfield;
+}
+.profil-fenster .einladung-ki-limit input:focus { color: var(--ink, var(--fg)); }
+.einladung-ki-limit input::-webkit-inner-spin-button,
+.einladung-ki-limit input::-webkit-outer-spin-button { -webkit-appearance: none; margin: 0; }
+.einladung-ki-limit span { color: var(--ink-2, var(--mute)); font-size: .75rem; }

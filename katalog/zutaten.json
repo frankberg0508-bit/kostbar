@@ -1,0 +1,4599 @@
+[
+  {
+    "key": "magerquark",
+    "name": "Magerquark",
+    "abteilung": "Milchprodukte",
+    "je100g": {
+      "kcal": 68,
+      "kh": 4.1,
+      "zucker": 4.1,
+      "eiweiss": 12,
+      "fett": 0.2,
+      "ballaststoffe": 0.1
+    },
+    "packung": {
+      "menge": 250,
+      "einheit": "g",
+      "bezeichnung": "Becher 250 g"
+    },
+    "packungQuelle": "häufigste Füllmenge der OFF-Discounter-Treffer",
+    "bild": "bilder/produkte/4311501317600.jpg",
+    "quelle": "off-median:4311501317600,4337185665738,4300175128100,4061458012171,4061458014151,4311501601723,4316268645607,4316268645584,4337256501569,4337185455827",
+    "quelleDetail": "Median aus 15 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "skyr",
+    "name": "Skyr (natur)",
+    "abteilung": "Milchprodukte",
+    "je100g": {
+      "kcal": 62,
+      "kh": 4,
+      "zucker": 4,
+      "eiweiss": 11,
+      "fett": 0.2,
+      "ballaststoffe": 0
+    },
+    "packung": {
+      "menge": 500,
+      "einheit": "g",
+      "bezeichnung": "Becher 500 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/20692230.jpg",
+    "quelle": "off-median:20692230,20692285,4056489012788,4337185761638,4337256169240,4311501657751,25814866,4311501655184,20917944,20881054",
+    "quelleDetail": "Median aus 15 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "huettenkaese",
+    "name": "Hüttenkäse",
+    "abteilung": "Milchprodukte",
+    "je100g": {
+      "kcal": 92,
+      "kh": 3,
+      "zucker": 3,
+      "eiweiss": 12,
+      "fett": 4,
+      "ballaststoffe": 0.1
+    },
+    "packung": {
+      "menge": 200,
+      "einheit": "g",
+      "bezeichnung": "Becher 200 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/20002183.jpg",
+    "quelle": "off-median:20002183,7640101092547,7610100505065,7622210927408,7613356330238,7613196007451,4008664005085,9100000747583,4002671157751,4026913121607",
+    "quelleDetail": "Median aus 15 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "koerniger_frischkaese",
+    "name": "Körniger Frischkäse",
+    "abteilung": "Milchprodukte",
+    "je100g": {
+      "kcal": 97,
+      "kh": 2.8,
+      "zucker": 2.8,
+      "eiweiss": 12,
+      "fett": 4.5,
+      "ballaststoffe": 0
+    },
+    "packung": {
+      "menge": 200,
+      "einheit": "g",
+      "bezeichnung": "Becher 200 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/20089344.jpg",
+    "quelle": "off-median:20089344,4056489077459,4337256112925,4061458047692,4061458178846,4388844279667,20917975,4311501317235,4388844118263,4311596044573",
+    "quelleDetail": "Median aus 13 Open-Food-Facts-Produkten (Deutschland); ballaststoffe bls-orientiert geschätzt",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "naturjoghurt_15",
+    "name": "Naturjoghurt 1,5 %",
+    "abteilung": "Milchprodukte",
+    "je100g": {
+      "kcal": 55,
+      "kh": 4.9,
+      "zucker": 4.9,
+      "eiweiss": 4.8,
+      "fett": 1.8,
+      "ballaststoffe": 0.3
+    },
+    "dichte": 1.03,
+    "packung": {
+      "menge": 500,
+      "einheit": "g",
+      "bezeichnung": "Becher 500 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/4061458039420.jpg",
+    "quelle": "off-median:4061458039420,4061458066402,4311501317648,4311501456361,4316268515733,4388844182493,4316268424059,4337256073035,4335896023151,22588661",
+    "quelleDetail": "Median aus 15 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "feta",
+    "name": "Feta",
+    "abteilung": "Milchprodukte",
+    "je100g": {
+      "kcal": 276,
+      "kh": 0.7,
+      "zucker": 0.7,
+      "eiweiss": 16.5,
+      "fett": 23,
+      "ballaststoffe": 0
+    },
+    "packung": {
+      "menge": 200,
+      "einheit": "g",
+      "bezeichnung": "Packung 200 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/4056489478751.jpg",
+    "quelle": "off-median:4056489478751,20173722,20776800,4056489190325,4061458005548,4061458030236,4311501488188,4388844238244,4311501715482,4056489844334",
+    "quelleDetail": "Median aus 15 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "harzer",
+    "name": "Harzer Käse",
+    "abteilung": "Milchprodukte",
+    "je100g": {
+      "kcal": 121,
+      "kh": 0,
+      "zucker": 0,
+      "eiweiss": 29,
+      "fett": 0.5,
+      "ballaststoffe": 0
+    },
+    "packung": {
+      "menge": 200,
+      "einheit": "g",
+      "bezeichnung": "Rolle 200 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/4311501649701.jpg",
+    "quelle": "off-median:4311501649701,4061458075534,42012979,4311501619902,42317142,4047247012737,4047247011099,4337256090025,4337185482441,4337185482502",
+    "quelleDetail": "Median aus 15 Open-Food-Facts-Produkten (Deutschland); ballaststoffe bls-orientiert geschätzt",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "mozzarella_light",
+    "name": "Mozzarella light",
+    "abteilung": "Milchprodukte",
+    "je100g": {
+      "kcal": 160,
+      "kh": 1,
+      "zucker": 1,
+      "eiweiss": 19,
+      "fett": 9,
+      "ballaststoffe": 0
+    },
+    "packung": {
+      "menge": 125,
+      "einheit": "g",
+      "bezeichnung": "Beutel 125 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/4063367103971.jpg",
+    "quelle": "bls-orientiert",
+    "quelleDetail": "Schätzwert, an BLS/DGE-Tabellenwerten orientiert; nur 2 passende(s) OFF-Produkt(e), zu wenig für Median",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "gouda_light",
+    "name": "Gouda light (ca. 30 % F. i. Tr.)",
+    "abteilung": "Milchprodukte",
+    "je100g": {
+      "kcal": 270,
+      "kh": 0,
+      "zucker": 0,
+      "eiweiss": 30,
+      "fett": 16.5,
+      "ballaststoffe": 0
+    },
+    "packung": {
+      "menge": 200,
+      "einheit": "g",
+      "bezeichnung": "Packung Scheiben 200 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/4337185564383.jpg",
+    "quelle": "bls-orientiert",
+    "quelleDetail": "Schätzwert, an BLS/DGE-Tabellenwerten orientiert; nur 2 passende(s) OFF-Produkt(e), zu wenig für Median",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "butter",
+    "name": "Butter",
+    "abteilung": "Milchprodukte",
+    "je100g": {
+      "kcal": 744,
+      "kh": 0.7,
+      "zucker": 0.6,
+      "eiweiss": 0.6,
+      "fett": 82,
+      "ballaststoffe": 0
+    },
+    "dichte": 0.91,
+    "packung": {
+      "menge": 250,
+      "einheit": "g",
+      "bezeichnung": "Packung 250 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/4056489108375.jpg",
+    "quelle": "off-median:4056489108375,4061458229326,20017675,4056489108214,4061458010351,29007837,4316268665551,4311596460151,4388844014251,4056489013051",
+    "quelleDetail": "Median aus 15 Open-Food-Facts-Produkten (Deutschland); ballaststoffe bls-orientiert geschätzt",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "milch_15",
+    "name": "Milch 1,5 % (fettarm)",
+    "abteilung": "Milchprodukte",
+    "je100g": {
+      "kcal": 47,
+      "kh": 4.9,
+      "zucker": 4.9,
+      "eiweiss": 3.4,
+      "fett": 1.5,
+      "ballaststoffe": 0
+    },
+    "dichte": 1.03,
+    "packung": {
+      "menge": 1000,
+      "einheit": "ml",
+      "bezeichnung": "Packung 1 l"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/4056489108122.jpg",
+    "quelle": "off-median:4056489108122,20757618,4056489321347,4056489035596,4061458024204,4061458021210,4061462864803,4056489108429,4337185455476,20757595",
+    "quelleDetail": "Median aus 15 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "ei",
+    "name": "Hühnerei",
+    "abteilung": "Fleisch/Fisch/Eier",
+    "je100g": {
+      "kcal": 153,
+      "kh": 0.6,
+      "zucker": 0.5,
+      "eiweiss": 13,
+      "fett": 11,
+      "ballaststoffe": 0
+    },
+    "stueckGewicht_g": 60,
+    "packung": {
+      "menge": 10,
+      "einheit": "stk",
+      "bezeichnung": "10er-Karton"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/4311501622254.jpg",
+    "quelle": "off-median:4311501622254,4056489388388,4337185401466,4337256017978,4056489292494,4056489705581,4061458240017,4061458240000,4061458239998,4337185401121",
+    "quelleDetail": "Median aus 11 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "haehnchenbrust",
+    "name": "Hähnchenbrustfilet",
+    "abteilung": "Fleisch/Fisch/Eier",
+    "je100g": {
+      "kcal": 103,
+      "kh": 0.1,
+      "zucker": 0.2,
+      "eiweiss": 22,
+      "fett": 1.6,
+      "ballaststoffe": 0
+    },
+    "packung": {
+      "menge": 600,
+      "einheit": "g",
+      "bezeichnung": "Schale 600 g"
+    },
+    "packungQuelle": "häufigste Füllmenge der OFF-Discounter-Treffer",
+    "bild": "bilder/produkte/4311536063619.jpg",
+    "quelle": "off-median:4311536063619,4337185512964,4061458010627,4061458010634,4011752575445,4056489115946,4337185367663,4311596466016,4063367231995,4056489117407",
+    "quelleDetail": "Median aus 15 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "putenbrust",
+    "name": "Putenbrustfilet",
+    "abteilung": "Fleisch/Fisch/Eier",
+    "je100g": {
+      "kcal": 110,
+      "kh": 0,
+      "zucker": 0,
+      "eiweiss": 24,
+      "fett": 1.8,
+      "ballaststoffe": 0
+    },
+    "packung": {
+      "menge": 1000,
+      "einheit": "g",
+      "bezeichnung": "Schale 1 kg"
+    },
+    "packungQuelle": "häufigste Füllmenge der OFF-Discounter-Treffer",
+    "bild": "bilder/produkte/22131850.jpg",
+    "quelle": "off-median:22131850,4056489115939,20063641,2201962007764,4061458013741,20517144,20236502,4058204561038,230936012588,0230936012588",
+    "quelleDetail": "Median aus 15 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "putenhack",
+    "name": "Putenhackfleisch",
+    "abteilung": "Fleisch/Fisch/Eier",
+    "je100g": {
+      "kcal": 159,
+      "kh": 0.7,
+      "zucker": 0.4,
+      "eiweiss": 17,
+      "fett": 9.8,
+      "ballaststoffe": 0
+    },
+    "packung": {
+      "menge": 400,
+      "einheit": "g",
+      "bezeichnung": "Schale 400 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/4063367109041.jpg",
+    "quelle": "off-median:4063367109041,2009010035314,20236076",
+    "quelleDetail": "Median aus 3 Open-Food-Facts-Produkten (Deutschland); ballaststoffe bls-orientiert geschätzt",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "lachs",
+    "name": "Lachsfilet",
+    "abteilung": "Tiefkühl",
+    "je100g": {
+      "kcal": 202,
+      "kh": 0,
+      "zucker": 0,
+      "eiweiss": 19.9,
+      "fett": 14,
+      "ballaststoffe": 0
+    },
+    "packung": {
+      "menge": 250,
+      "einheit": "g",
+      "bezeichnung": "Packung 250 g (2 Filets)"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/4056489250418.jpg",
+    "quelle": "off-median:4056489250418,4061459145953,4056489593232,20488123,4337256153768,4311501792933,4061458024105,4056489205364,4061458113977,4056489387596",
+    "quelleDetail": "Median aus 15 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "thunfisch_saft",
+    "name": "Thunfisch im eigenen Saft",
+    "abteilung": "Konserven",
+    "je100g": {
+      "kcal": 103,
+      "kh": 0,
+      "zucker": 0,
+      "eiweiss": 24.2,
+      "fett": 0.6,
+      "ballaststoffe": 0
+    },
+    "packung": {
+      "menge": 185,
+      "einheit": "g",
+      "bezeichnung": "Dose 185 g (abgetropft ca. 130 g)"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/4337256212359.jpg",
+    "quelle": "off-median:4337256212359,8410673001136,4099200011059,4388860585926,20403027,4250073450639,3165957380012,5415087003809,4388844149854,4902950112023",
+    "quelleDetail": "Median aus 10 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "hering",
+    "name": "Hering (Matjes-/Heringsfilet)",
+    "abteilung": "Fleisch/Fisch/Eier",
+    "je100g": {
+      "kcal": 181,
+      "kh": 1.3,
+      "zucker": 1.2,
+      "eiweiss": 13,
+      "fett": 13.5,
+      "ballaststoffe": 0.6
+    },
+    "packung": {
+      "menge": 256,
+      "einheit": "g",
+      "bezeichnung": "Packung 256 g"
+    },
+    "packungQuelle": "häufigste Füllmenge der OFF-Discounter-Treffer",
+    "bild": "bilder/produkte/20826246.jpg",
+    "quelle": "off-median:20826246,4061458006095,4056489486190,4047247423762,21283277,4063367066436,4056489322269,4061458006101,4056489486206,4388860654752",
+    "quelleDetail": "Median aus 15 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "makrele",
+    "name": "Makrelenfilet (geräuchert)",
+    "abteilung": "Fleisch/Fisch/Eier",
+    "je100g": {
+      "kcal": 238,
+      "kh": 0,
+      "zucker": 0,
+      "eiweiss": 19,
+      "fett": 18,
+      "ballaststoffe": 0
+    },
+    "packung": {
+      "menge": 125,
+      "einheit": "g",
+      "bezeichnung": "Packung 125 g"
+    },
+    "packungQuelle": "häufigste Füllmenge der OFF-Discounter-Treffer",
+    "bild": "bilder/produkte/4337185933905.jpg",
+    "quelle": "off-median:4337185933905,4311501491270,4061458024969,4047247059701,4388860627718,4063367383045,4311501748022,4047247034586,4061458039277,5903895010237",
+    "quelleDetail": "Median aus 15 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "garnelen",
+    "name": "Garnelen (natur, gegart/roh)",
+    "abteilung": "Tiefkühl",
+    "je100g": {
+      "kcal": 85,
+      "kh": 0.5,
+      "zucker": 0.5,
+      "eiweiss": 17,
+      "fett": 1,
+      "ballaststoffe": 0
+    },
+    "packung": {
+      "menge": 250,
+      "einheit": "g",
+      "bezeichnung": "Beutel 250 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/4056489759270.jpg",
+    "quelle": "off-median:4056489759270,20169268,4061458024211,4061458027434,4311501499337,20609535,4061458048545,4337256292917,4311596468133,4061458034838",
+    "quelleDetail": "Median aus 15 Open-Food-Facts-Produkten (Deutschland); ballaststoffe bls-orientiert geschätzt",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "forelle",
+    "name": "Forellenfilet (geräuchert)",
+    "abteilung": "Fleisch/Fisch/Eier",
+    "je100g": {
+      "kcal": 139,
+      "kh": 0,
+      "zucker": 0,
+      "eiweiss": 22,
+      "fett": 5.6,
+      "ballaststoffe": 0
+    },
+    "packung": {
+      "menge": 125,
+      "einheit": "g",
+      "bezeichnung": "Packung 125 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/4056489147268.jpg",
+    "quelle": "off-median:4056489147268,4056489441885,4337256297929,4063367125638,4311501680650,22114099,7061318016599,4061458156615,4388860276589,4061458016599",
+    "quelleDetail": "Median aus 15 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "vollkornbrot",
+    "name": "Vollkornbrot",
+    "abteilung": "Trockenware",
+    "je100g": {
+      "kcal": 202,
+      "kh": 37.5,
+      "zucker": 3.7,
+      "eiweiss": 5.3,
+      "fett": 1.1,
+      "ballaststoffe": 9.4
+    },
+    "stueckGewicht_g": 50,
+    "packung": {
+      "menge": 500,
+      "einheit": "g",
+      "bezeichnung": "Laib/Packung 500 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/4056489026068.jpg",
+    "quelle": "off-median:4056489026068,4056489235729,4061464530324,4311501313015,4056489235712,29048052,4061459572230,4061464530348,4311501799130,4316268494281",
+    "quelleDetail": "Median aus 15 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "roggenbrot",
+    "name": "Roggenbrot (Sauerteig)",
+    "abteilung": "Trockenware",
+    "je100g": {
+      "kcal": 220,
+      "kh": 42,
+      "zucker": 2.5,
+      "eiweiss": 7,
+      "fett": 1.3,
+      "ballaststoffe": 5.2
+    },
+    "packung": {
+      "menge": 500,
+      "einheit": "g",
+      "bezeichnung": "Laib/Packung 500 g"
+    },
+    "packungQuelle": "häufigste Füllmenge der OFF-Discounter-Treffer",
+    "bild": "bilder/produkte/4056489123941.jpg",
+    "quelle": "off-median:4056489123941,4337256183154,4311501000069,4311501457627,4061458054256,4337256174084,29014163,29073146,4337185613272,4061462468179",
+    "quelleDetail": "Median aus 15 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "vollkornknaecke",
+    "name": "Vollkorn-Knäckebrot",
+    "abteilung": "Trockenware",
+    "je100g": {
+      "kcal": 344,
+      "kh": 60.4,
+      "zucker": 2.8,
+      "eiweiss": 10.8,
+      "fett": 1.7,
+      "ballaststoffe": 15.4
+    },
+    "packung": {
+      "menge": 250,
+      "einheit": "g",
+      "bezeichnung": "Packung 250 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/4056489189138.jpg",
+    "quelle": "off-median:4056489189138,4061458045810,4009176517974,4311501618257,29017058,1301485140007,7300400114745,7300400129640,7610058000704,7312080421266",
+    "quelleDetail": "Median aus 10 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "kartoffeln",
+    "name": "Kartoffeln",
+    "abteilung": "Gemüse/Obst",
+    "je100g": {
+      "kcal": 70,
+      "kh": 15,
+      "zucker": 0.8,
+      "eiweiss": 2,
+      "fett": 0.1,
+      "ballaststoffe": 2.2
+    },
+    "stueckGewicht_g": 100,
+    "packung": {
+      "menge": 2500,
+      "einheit": "g",
+      "bezeichnung": "Netz 2,5 kg"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/20242244.jpg",
+    "quelle": "off-median:20242244,20250393,4388844265066,4311527577002,4000874222702,4316268566759",
+    "quelleDetail": "Median aus 6 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "haferflocken_kernig",
+    "name": "Haferflocken (kernig)",
+    "abteilung": "Trockenware",
+    "je100g": {
+      "kcal": 372,
+      "kh": 59,
+      "zucker": 0.7,
+      "eiweiss": 13.5,
+      "fett": 7,
+      "ballaststoffe": 9.9
+    },
+    "packung": {
+      "menge": 500,
+      "einheit": "g",
+      "bezeichnung": "Packung 500 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/20283360.jpg",
+    "quelle": "off-median:20283360,4061458061506,4311501492277,4337256412872,4337185292675,4099200033969,4056489558101,21639104,4311596443314,4388844221505",
+    "quelleDetail": "Median aus 15 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "haferkleie",
+    "name": "Haferkleie",
+    "abteilung": "Trockenware",
+    "je100g": {
+      "kcal": 361,
+      "kh": 54.6,
+      "zucker": 1.3,
+      "eiweiss": 15,
+      "fett": 7.5,
+      "ballaststoffe": 11.8
+    },
+    "packung": {
+      "menge": 500,
+      "einheit": "g",
+      "bezeichnung": "Packung 500 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/4337256544740.jpg",
+    "quelle": "off-median:4337256544740,4063367435195,4066447123159,4000540002409,7617027064743,4104420014459,4000540012101,4337185698262,4005009104687,4015637007274",
+    "quelleDetail": "Median aus 15 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "linsen_rot",
+    "name": "Rote Linsen (trocken)",
+    "abteilung": "Trockenware",
+    "je100g": {
+      "kcal": 344,
+      "kh": 50,
+      "zucker": 1.2,
+      "eiweiss": 26,
+      "fett": 1.6,
+      "ballaststoffe": 11
+    },
+    "packung": {
+      "menge": 500,
+      "einheit": "g",
+      "bezeichnung": "Packung 500 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/20760113.jpg",
+    "quelle": "off-median:20760113,20092511,4311501644652,4061458064620,4337185693199,20281915,4316268591843,4337256187398,4032844050411,4337185036583",
+    "quelleDetail": "Median aus 15 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "vollkornreis",
+    "name": "Vollkornreis / Naturreis (roh)",
+    "abteilung": "Trockenware",
+    "je100g": {
+      "kcal": 354,
+      "kh": 73.1,
+      "zucker": 1,
+      "eiweiss": 7.8,
+      "fett": 2.4,
+      "ballaststoffe": 1.5
+    },
+    "packung": {
+      "menge": 500,
+      "einheit": "g",
+      "bezeichnung": "Packung 500 g"
+    },
+    "packungQuelle": "häufigste Füllmenge der OFF-Discounter-Treffer",
+    "bild": "bilder/produkte/4063367137150.jpg",
+    "quelle": "off-median:4063367137150,4311501327265,4061458052900,4104420029545,4019339206188,4019339212189,4010355319647,4019339218105,7610809039694,7613312322376",
+    "quelleDetail": "Median aus 15 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "vollkornnudeln",
+    "name": "Vollkornnudeln (roh)",
+    "abteilung": "Trockenware",
+    "je100g": {
+      "kcal": 345,
+      "kh": 67,
+      "zucker": 3.2,
+      "eiweiss": 12,
+      "fett": 2,
+      "ballaststoffe": 7
+    },
+    "packung": {
+      "menge": 500,
+      "einheit": "g",
+      "bezeichnung": "Packung 500 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/20995751.jpg",
+    "quelle": "off-median:20995751,4063367147999,4335896567532,4335896567457,4311501654002,4316268584999,4337185865404,4061458036672,4388844008632,20995744",
+    "quelleDetail": "Median aus 15 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "walnuesse",
+    "name": "Walnusskerne",
+    "abteilung": "Trockenware",
+    "je100g": {
+      "kcal": 712,
+      "kh": 5.4,
+      "zucker": 2.7,
+      "eiweiss": 16,
+      "fett": 69.1,
+      "ballaststoffe": 5.4
+    },
+    "packung": {
+      "menge": 200,
+      "einheit": "g",
+      "bezeichnung": "Beutel 200 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/20005733.jpg",
+    "quelle": "off-median:20005733,20816438,4063367355080,4311596458097,4063367353185,4063367097836,4010442403099,4311501004500,4316268636025,22117250",
+    "quelleDetail": "Median aus 15 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "mandeln",
+    "name": "Mandeln",
+    "abteilung": "Trockenware",
+    "je100g": {
+      "kcal": 619,
+      "kh": 5.4,
+      "zucker": 4.5,
+      "eiweiss": 24,
+      "fett": 53,
+      "ballaststoffe": 11.2
+    },
+    "packung": {
+      "menge": 200,
+      "einheit": "g",
+      "bezeichnung": "Beutel 200 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/20724696.jpg",
+    "quelle": "off-median:20724696,20052713,4056489440116,20003418,20233679,4337185670305,20003432,4311501367629,4337256032551,4337256434829",
+    "quelleDetail": "Median aus 15 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "haselnuesse",
+    "name": "Haselnusskerne",
+    "abteilung": "Trockenware",
+    "je100g": {
+      "kcal": 669,
+      "kh": 6,
+      "zucker": 5.3,
+      "eiweiss": 15,
+      "fett": 63,
+      "ballaststoffe": 7.7
+    },
+    "packung": {
+      "menge": 200,
+      "einheit": "g",
+      "bezeichnung": "Beutel 200 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/4056489113584.jpg",
+    "quelle": "off-median:4056489113584,20003401,4311501367605,20509552,20860943,4311501367599,4047247457514,4337185609466,4311501358467,4311501358450",
+    "quelleDetail": "Median aus 15 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "erdnuesse",
+    "name": "Erdnusskerne (geröstet)",
+    "abteilung": "Trockenware",
+    "je100g": {
+      "kcal": 618,
+      "kh": 11,
+      "zucker": 5.5,
+      "eiweiss": 24.4,
+      "fett": 51,
+      "ballaststoffe": 6.5
+    },
+    "packung": {
+      "menge": 200,
+      "einheit": "g",
+      "bezeichnung": "Beutel 200 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/20089955.jpg",
+    "quelle": "off-median:20089955,20005689,4311596421053,20054793,4311501744017,4311501399200,4056489105169,4063367097690,4311501342367,20552114",
+    "quelleDetail": "Median aus 15 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "leinsamen",
+    "name": "Leinsamen (geschrotet)",
+    "abteilung": "Trockenware",
+    "je100g": {
+      "kcal": 506,
+      "kh": 3,
+      "zucker": 1,
+      "eiweiss": 22,
+      "fett": 40,
+      "ballaststoffe": 26.5
+    },
+    "packung": {
+      "menge": 500,
+      "einheit": "g",
+      "bezeichnung": "Packung 500 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/4056489423805.jpg",
+    "quelle": "off-median:4056489423805,4061458003780,4311527638277,4311501650196,4337185072345,4058172696480,4104420016828,4066447355505,4066447355482,4305615664217",
+    "quelleDetail": "Median aus 15 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "chiasamen",
+    "name": "Chiasamen",
+    "abteilung": "Trockenware",
+    "je100g": {
+      "kcal": 457,
+      "kh": 3.5,
+      "zucker": 0.5,
+      "eiweiss": 22,
+      "fett": 33,
+      "ballaststoffe": 33
+    },
+    "packung": {
+      "menge": 300,
+      "einheit": "g",
+      "bezeichnung": "Beutel 300 g"
+    },
+    "packungQuelle": "häufigste Füllmenge der OFF-Discounter-Treffer",
+    "bild": "bilder/produkte/4311501797914.jpg",
+    "quelle": "off-median:4311501797914,4337185785429,4316268596589,4388860545500,4311501649510,4388844185067,4058172991745,4061458102384,4058172389641,9006453259638",
+    "quelleDetail": "Median aus 15 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "erythrit",
+    "name": "Erythrit",
+    "abteilung": "Trockenware",
+    "je100g": {
+      "kcal": 0,
+      "kh": 100,
+      "zucker": 0,
+      "eiweiss": 0,
+      "fett": 0,
+      "ballaststoffe": 0
+    },
+    "packung": {
+      "menge": 500,
+      "einheit": "g",
+      "bezeichnung": "Packung 500 g"
+    },
+    "packungQuelle": "häufigste Füllmenge der OFF-Discounter-Treffer",
+    "bild": "bilder/produkte/9012500000306.jpg",
+    "quelle": "off-median:9012500000306,4311501016473,4305615666945,4260127592550,90125492,4260175670996,0613014638864,4260403360903,4250554712225,4260175670606",
+    "quelleDetail": "Median aus 15 Open-Food-Facts-Produkten (Deutschland)",
+    "hinweis": "Kohlenhydrate sind Polyole (Erythrit), praktisch kalorienfrei und ohne Blutzuckeranstieg.",
+    "energieRegel": "polyol",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "linsen_dose",
+    "name": "Linsen (Dose, gegart)",
+    "abteilung": "Konserven",
+    "je100g": {
+      "kcal": 85,
+      "kh": 12,
+      "zucker": 0.5,
+      "eiweiss": 6,
+      "fett": 0.5,
+      "ballaststoffe": 4
+    },
+    "packung": {
+      "menge": 400,
+      "einheit": "g",
+      "bezeichnung": "Dose 400 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/20243418.jpg",
+    "quelle": "off-median:20243418,4056489408512,4311501662441,4311501719657,4300175162531,20622381,20941994,4388860425208,3083680652094,3083680002752",
+    "quelleDetail": "Median aus 15 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "kichererbsen_dose",
+    "name": "Kichererbsen (Dose, abgetropft)",
+    "abteilung": "Konserven",
+    "je100g": {
+      "kcal": 120,
+      "kh": 15,
+      "zucker": 0.5,
+      "eiweiss": 6.7,
+      "fett": 2.5,
+      "ballaststoffe": 5.6
+    },
+    "packung": {
+      "menge": 400,
+      "einheit": "g",
+      "bezeichnung": "Dose 400 g (abgetropft ca. 240 g)"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/20475598.jpg",
+    "quelle": "off-median:20475598,20468583,20166083,4311501744864,20027155,4388860438000,4337185758744,24923866,4316268660389,4337256179447",
+    "quelleDetail": "Median aus 15 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "kidneybohnen_dose",
+    "name": "Kidneybohnen (Dose, abgetropft)",
+    "abteilung": "Konserven",
+    "je100g": {
+      "kcal": 101,
+      "kh": 13.6,
+      "zucker": 1.5,
+      "eiweiss": 7.3,
+      "fett": 0.6,
+      "ballaststoffe": 6.2
+    },
+    "packung": {
+      "menge": 400,
+      "einheit": "g",
+      "bezeichnung": "Dose 400 g (abgetropft ca. 250 g)"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/20166090.jpg",
+    "quelle": "off-median:20166090,4056489666028,4063367156823,4311501354124,4311501719633,4316268682657,4388844020559,4337185490156,4337256086721,4337256391306",
+    "quelleDetail": "Median aus 15 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "weisse_bohnen_dose",
+    "name": "Weiße Bohnen (Dose, abgetropft)",
+    "abteilung": "Konserven",
+    "je100g": {
+      "kcal": 93,
+      "kh": 13,
+      "zucker": 0.7,
+      "eiweiss": 6.4,
+      "fett": 0.5,
+      "ballaststoffe": 6.4
+    },
+    "packung": {
+      "menge": 400,
+      "einheit": "g",
+      "bezeichnung": "Dose 400 g (abgetropft ca. 250 g)"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/20004248.jpg",
+    "quelle": "off-median:20004248,3083680001663,8720600141102,3083681003901,8001440132544,4006196081041,4006040552314,8595643809919,4066447373165,4066447088458",
+    "quelleDetail": "Median aus 13 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "sauerkraut",
+    "name": "Sauerkraut",
+    "abteilung": "Konserven",
+    "je100g": {
+      "kcal": 24,
+      "kh": 2.7,
+      "zucker": 1.3,
+      "eiweiss": 1.4,
+      "fett": 0.1,
+      "ballaststoffe": 2.5
+    },
+    "packung": {
+      "menge": 520,
+      "einheit": "g",
+      "bezeichnung": "Beutel/Dose 520 g"
+    },
+    "packungQuelle": "häufigste Füllmenge der OFF-Discounter-Treffer",
+    "bild": "bilder/produkte/4311596471157.jpg",
+    "quelle": "off-median:4311596471157,4063367163227,4311504011666,20707040,4311501706237,4388844018112,4063367209581,4311501430415,4337185233166,4388844011052",
+    "quelleDetail": "Median aus 15 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "tomaten_passiert",
+    "name": "Passierte Tomaten",
+    "abteilung": "Konserven",
+    "je100g": {
+      "kcal": 32,
+      "kh": 4.9,
+      "zucker": 4.1,
+      "eiweiss": 1.5,
+      "fett": 0.2,
+      "ballaststoffe": 1.7
+    },
+    "packung": {
+      "menge": 700,
+      "einheit": "g",
+      "bezeichnung": "Packung 700 g"
+    },
+    "packungQuelle": "häufigste Füllmenge der OFF-Discounter-Treffer",
+    "bild": "bilder/produkte/20163402.jpg",
+    "quelle": "off-median:20163402,20884260,20620615,4311596440429,4056489201847,4337185806728,4063367162817,4061459483208,4063367419768,4311501650578",
+    "quelleDetail": "Median aus 15 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "tomatenmark",
+    "name": "Tomatenmark (2-fach konzentriert)",
+    "abteilung": "Konserven",
+    "je100g": {
+      "kcal": 105,
+      "kh": 17.8,
+      "zucker": 16.6,
+      "eiweiss": 5.2,
+      "fett": 0.6,
+      "ballaststoffe": 3.2
+    },
+    "dichte": 1.05,
+    "packung": {
+      "menge": 200,
+      "einheit": "g",
+      "bezeichnung": "Tube/Dose 200 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/20004125.jpg",
+    "quelle": "off-median:20004125,4311596455454,4063367292460,4311501446232,42331537,20319335,4063367292422,4311501347560,21327087,4061459498158",
+    "quelleDetail": "Median aus 15 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "erbsen_tk",
+    "name": "Erbsen (TK)",
+    "abteilung": "Tiefkühl",
+    "je100g": {
+      "kcal": 74,
+      "kh": 10,
+      "zucker": 2.6,
+      "eiweiss": 5.2,
+      "fett": 0.5,
+      "ballaststoffe": 4.7
+    },
+    "packung": {
+      "menge": 1000,
+      "einheit": "g",
+      "bezeichnung": "Beutel 1 kg"
+    },
+    "packungQuelle": "häufigste Füllmenge der OFF-Discounter-Treffer",
+    "bild": "bilder/produkte/4311501468753.jpg",
+    "quelle": "off-median:4311501468753,4056489123439,4311501350645,4337185813894,4311501740880,4311501701652,4337185810282,4311501707791,4061458011297,4056489123422",
+    "quelleDetail": "Median aus 15 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "himbeeren_tk",
+    "name": "Himbeeren (TK)",
+    "abteilung": "Tiefkühl",
+    "je100g": {
+      "kcal": 48,
+      "kh": 7,
+      "zucker": 5.5,
+      "eiweiss": 1.3,
+      "fett": 0.4,
+      "ballaststoffe": 5.3
+    },
+    "packung": {
+      "menge": 300,
+      "einheit": "g",
+      "bezeichnung": "Beutel 300 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/4388844017801.jpg",
+    "quelle": "off-median:4388844017801,4335896035307,4337185629488,4388844078260,4056489123569,20130626,4104420229730,4104420112247,7613312228180,7613331211972",
+    "quelleDetail": "Median aus 15 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "heidelbeeren_tk",
+    "name": "Heidelbeeren (TK)",
+    "abteilung": "Tiefkühl",
+    "je100g": {
+      "kcal": 53,
+      "kh": 10,
+      "zucker": 9.6,
+      "eiweiss": 0.5,
+      "fett": 0.4,
+      "ballaststoffe": 3
+    },
+    "packung": {
+      "menge": 300,
+      "einheit": "g",
+      "bezeichnung": "Beutel 300 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/40891149.jpg",
+    "quelle": "off-median:40891149,4311501617366,4311501647929,4311501443910,4337256761048,20240165,4056489620099,29067725,4061458287470,4316268641173",
+    "quelleDetail": "Median aus 15 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "beerenmischung_tk",
+    "name": "Beerenmischung (TK)",
+    "abteilung": "Tiefkühl",
+    "je100g": {
+      "kcal": 45,
+      "kh": 6.9,
+      "zucker": 6.9,
+      "eiweiss": 0.9,
+      "fett": 0.2,
+      "ballaststoffe": 3.8
+    },
+    "packung": {
+      "menge": 750,
+      "einheit": "g",
+      "bezeichnung": "Beutel 750 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/4056489655664.jpg",
+    "quelle": "off-median:4056489655664,4311501708736,4056489470809,4311501661628,4311501738764,4388860406399,4063367111051,4337185522192,4061458050456,4337256355414",
+    "quelleDetail": "Median aus 15 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "brombeeren_tk",
+    "name": "Brombeeren (TK)",
+    "abteilung": "Tiefkühl",
+    "je100g": {
+      "kcal": 44,
+      "kh": 6.2,
+      "zucker": 6,
+      "eiweiss": 1.2,
+      "fett": 1,
+      "ballaststoffe": 3.2
+    },
+    "packung": {
+      "menge": 300,
+      "einheit": "g",
+      "bezeichnung": "Beutel 300 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/4311501496268.jpg",
+    "quelle": "bls-orientiert",
+    "quelleDetail": "Schätzwert, an BLS/DGE-Tabellenwerten orientiert; nur 2 passende(s) OFF-Produkt(e), zu wenig für Median",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "kraeuter_tk",
+    "name": "Kräutermischung (TK, z. B. 8-Kräuter)",
+    "abteilung": "Tiefkühl",
+    "je100g": {
+      "kcal": 36,
+      "kh": 3,
+      "zucker": 1.5,
+      "eiweiss": 3,
+      "fett": 0.6,
+      "ballaststoffe": 3.5
+    },
+    "dichte": 0.35,
+    "packung": {
+      "menge": 50,
+      "einheit": "g",
+      "bezeichnung": "Becher/Beutel 50 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/4031829253205.jpg",
+    "quelle": "bls-orientiert",
+    "quelleDetail": "Schätzwert, an BLS/DGE-Tabellenwerten orientiert; nur 1 passende(s) OFF-Produkt(e), zu wenig für Median",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "kopfsalat",
+    "name": "Kopfsalat",
+    "abteilung": "Gemüse/Obst",
+    "je100g": {
+      "kcal": 12,
+      "kh": 1.1,
+      "zucker": 1.1,
+      "eiweiss": 1.2,
+      "fett": 0.2,
+      "ballaststoffe": 1.4
+    },
+    "stueckGewicht_g": 300,
+    "packung": {
+      "menge": 1,
+      "einheit": "stk",
+      "bezeichnung": "Stück (ca. 300 g)"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/29076000.jpg",
+    "quelle": "bls-orientiert",
+    "quelleDetail": "Schätzwert, an BLS/DGE-Tabellenwerten orientiert; nur 1 passende(s) OFF-Produkt(e), zu wenig für Median",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "rucola",
+    "name": "Rucola",
+    "abteilung": "Gemüse/Obst",
+    "je100g": {
+      "kcal": 25,
+      "kh": 2.1,
+      "zucker": 2,
+      "eiweiss": 2.6,
+      "fett": 0.7,
+      "ballaststoffe": 1.6
+    },
+    "packung": {
+      "menge": 125,
+      "einheit": "g",
+      "bezeichnung": "Schale/Beutel 125 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": null,
+    "quelle": "bls-orientiert",
+    "quelleDetail": "Schätzwert, an BLS/DGE-Tabellenwerten orientiert",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "feldsalat",
+    "name": "Feldsalat",
+    "abteilung": "Gemüse/Obst",
+    "je100g": {
+      "kcal": 17,
+      "kh": 0.8,
+      "zucker": 0.8,
+      "eiweiss": 1.8,
+      "fett": 0.5,
+      "ballaststoffe": 1.5
+    },
+    "packung": {
+      "menge": 150,
+      "einheit": "g",
+      "bezeichnung": "Schale/Beutel 150 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/4000142016002.jpg",
+    "quelle": "off-median:4000142016002,3280220115112,4311527693122",
+    "quelleDetail": "Median aus 3 Open-Food-Facts-Produkten (Deutschland); ballaststoffe bls-orientiert geschätzt",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "spinat",
+    "name": "Spinat (Blattspinat/Babyspinat)",
+    "abteilung": "Gemüse/Obst",
+    "je100g": {
+      "kcal": 25,
+      "kh": 1.6,
+      "zucker": 0.3,
+      "eiweiss": 2.5,
+      "fett": 0.4,
+      "ballaststoffe": 2.7
+    },
+    "packung": {
+      "menge": 500,
+      "einheit": "g",
+      "bezeichnung": "Beutel 500 g"
+    },
+    "packungQuelle": "häufigste Füllmenge der OFF-Discounter-Treffer",
+    "bild": "bilder/produkte/4337185811517.jpg",
+    "quelle": "off-median:4337185811517,20115081,4311501335598,4388844273894,4311501464120,4337256041294,4311501698594,4061458011310,20063252,4388844028807",
+    "quelleDetail": "Median aus 15 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "gurke",
+    "name": "Salatgurke",
+    "abteilung": "Gemüse/Obst",
+    "je100g": {
+      "kcal": 12,
+      "kh": 1.8,
+      "zucker": 1.7,
+      "eiweiss": 0.6,
+      "fett": 0.2,
+      "ballaststoffe": 0.5
+    },
+    "stueckGewicht_g": 400,
+    "packung": {
+      "menge": 1,
+      "einheit": "stk",
+      "bezeichnung": "Stück (ca. 400 g)"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/4388840081622.jpg",
+    "quelle": "bls-orientiert",
+    "quelleDetail": "Schätzwert, an BLS/DGE-Tabellenwerten orientiert; nur 1 passende(s) OFF-Produkt(e), zu wenig für Median",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "tomate",
+    "name": "Tomate",
+    "abteilung": "Gemüse/Obst",
+    "je100g": {
+      "kcal": 18,
+      "kh": 2.6,
+      "zucker": 2.5,
+      "eiweiss": 1,
+      "fett": 0.2,
+      "ballaststoffe": 1.3
+    },
+    "stueckGewicht_g": 85,
+    "packung": {
+      "menge": 500,
+      "einheit": "g",
+      "bezeichnung": "Schale/Beutel 500 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/4061458245616.jpg",
+    "quelle": "bls-orientiert",
+    "quelleDetail": "Schätzwert, an BLS/DGE-Tabellenwerten orientiert; nur 2 passende(s) OFF-Produkt(e), zu wenig für Median",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "cherrytomaten",
+    "name": "Cherrytomaten",
+    "abteilung": "Gemüse/Obst",
+    "je100g": {
+      "kcal": 20,
+      "kh": 3,
+      "zucker": 2.1,
+      "eiweiss": 0.8,
+      "fett": 0.3,
+      "ballaststoffe": 1.1
+    },
+    "stueckGewicht_g": 15,
+    "packung": {
+      "menge": 250,
+      "einheit": "g",
+      "bezeichnung": "Schale 250 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/20242145.jpg",
+    "quelle": "off-median:20242145,8436557138934,7613269583707,6111259870048,20316488,3254560209091,8717496906182",
+    "quelleDetail": "Median aus 7 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "paprika",
+    "name": "Paprika (rot/gelb)",
+    "abteilung": "Gemüse/Obst",
+    "je100g": {
+      "kcal": 31,
+      "kh": 5.5,
+      "zucker": 5,
+      "eiweiss": 1,
+      "fett": 0.3,
+      "ballaststoffe": 2
+    },
+    "stueckGewicht_g": 160,
+    "packung": {
+      "menge": 500,
+      "einheit": "g",
+      "bezeichnung": "3er-Pack 500 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/20242152.jpg",
+    "quelle": "bls-orientiert",
+    "quelleDetail": "Schätzwert, an BLS/DGE-Tabellenwerten orientiert; nur 2 passende(s) OFF-Produkt(e), zu wenig für Median",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "radieschen",
+    "name": "Radieschen",
+    "abteilung": "Gemüse/Obst",
+    "je100g": {
+      "kcal": 14,
+      "kh": 2.1,
+      "zucker": 1.9,
+      "eiweiss": 1,
+      "fett": 0.1,
+      "ballaststoffe": 1.6
+    },
+    "packung": {
+      "menge": 150,
+      "einheit": "g",
+      "bezeichnung": "Bund 150 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": null,
+    "quelle": "bls-orientiert",
+    "quelleDetail": "Schätzwert, an BLS/DGE-Tabellenwerten orientiert",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "zucchini",
+    "name": "Zucchini",
+    "abteilung": "Gemüse/Obst",
+    "je100g": {
+      "kcal": 20,
+      "kh": 2.1,
+      "zucker": 2,
+      "eiweiss": 1.6,
+      "fett": 0.4,
+      "ballaststoffe": 1.1
+    },
+    "stueckGewicht_g": 250,
+    "packung": {
+      "menge": 500,
+      "einheit": "g",
+      "bezeichnung": "2 Stück 500 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/4316268374156.jpg",
+    "quelle": "bls-orientiert",
+    "quelleDetail": "Schätzwert, an BLS/DGE-Tabellenwerten orientiert; nur 1 passende(s) OFF-Produkt(e), zu wenig für Median",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "aubergine",
+    "name": "Aubergine",
+    "abteilung": "Gemüse/Obst",
+    "je100g": {
+      "kcal": 20,
+      "kh": 2.5,
+      "zucker": 2.3,
+      "eiweiss": 1.2,
+      "fett": 0.2,
+      "ballaststoffe": 2.8
+    },
+    "stueckGewicht_g": 300,
+    "packung": {
+      "menge": 1,
+      "einheit": "stk",
+      "bezeichnung": "Stück (ca. 300 g)"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/4337256239639.jpg",
+    "quelle": "bls-orientiert",
+    "quelleDetail": "Schätzwert, an BLS/DGE-Tabellenwerten orientiert; nur 1 passende(s) OFF-Produkt(e), zu wenig für Median",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "champignons",
+    "name": "Champignons (frisch)",
+    "abteilung": "Gemüse/Obst",
+    "je100g": {
+      "kcal": 19,
+      "kh": 1.7,
+      "zucker": 0.2,
+      "eiweiss": 2.6,
+      "fett": 0.2,
+      "ballaststoffe": 1.4
+    },
+    "packung": {
+      "menge": 250,
+      "einheit": "g",
+      "bezeichnung": "Schale 250 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/4388860614121.jpg",
+    "quelle": "off-median:4388860614121,4337256065931,20979508,20892623,20242176,20242169,20366773,4054428014145",
+    "quelleDetail": "Median aus 8 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "brokkoli",
+    "name": "Brokkoli",
+    "abteilung": "Gemüse/Obst",
+    "je100g": {
+      "kcal": 28,
+      "kh": 2.3,
+      "zucker": 1.5,
+      "eiweiss": 3.1,
+      "fett": 0.4,
+      "ballaststoffe": 3
+    },
+    "stueckGewicht_g": 500,
+    "packung": {
+      "menge": 1,
+      "einheit": "stk",
+      "bezeichnung": "Stück (ca. 500 g)"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/4311501312438.jpg",
+    "quelle": "off-median:4311501312438,4337256117470,4388858205010,4056489123392,4311501703649,22160980,4056489123385,4311501452073,4337256109505,4311501350522",
+    "quelleDetail": "Median aus 15 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "blumenkohl",
+    "name": "Blumenkohl",
+    "abteilung": "Gemüse/Obst",
+    "je100g": {
+      "kcal": 25,
+      "kh": 2.4,
+      "zucker": 1.8,
+      "eiweiss": 2.4,
+      "fett": 0.3,
+      "ballaststoffe": 2.5
+    },
+    "stueckGewicht_g": 700,
+    "packung": {
+      "menge": 1,
+      "einheit": "stk",
+      "bezeichnung": "Kopf (ca. 700 g)"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/4388844234505.jpg",
+    "quelle": "off-median:4388844234505,4337185813856,4388860076929,4311501447826,4311501448380,4056489123347,4388860262988,5411361018675,7613331588777,4061458024778",
+    "quelleDetail": "Median aus 14 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "gruene_bohnen",
+    "name": "Grüne Bohnen (TK)",
+    "abteilung": "Tiefkühl",
+    "je100g": {
+      "kcal": 27,
+      "kh": 3.1,
+      "zucker": 0.7,
+      "eiweiss": 1.8,
+      "fett": 0.2,
+      "ballaststoffe": 2.8
+    },
+    "packung": {
+      "menge": 1000,
+      "einheit": "g",
+      "bezeichnung": "Beutel 1 kg"
+    },
+    "packungQuelle": "häufigste Füllmenge der OFF-Discounter-Treffer",
+    "bild": "bilder/produkte/4337256195027.jpg",
+    "quelle": "off-median:4337256195027,4311501617632,4388844017733,20891671,4056489123408,4311501447949,4311501601778,4337185490118,4337185508226,4300175162296",
+    "quelleDetail": "Median aus 15 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "rosenkohl",
+    "name": "Rosenkohl (TK)",
+    "abteilung": "Tiefkühl",
+    "je100g": {
+      "kcal": 42,
+      "kh": 3.5,
+      "zucker": 2.6,
+      "eiweiss": 3.2,
+      "fett": 0.4,
+      "ballaststoffe": 4.3
+    },
+    "packung": {
+      "menge": 1000,
+      "einheit": "g",
+      "bezeichnung": "Beutel 1 kg"
+    },
+    "packungQuelle": "häufigste Füllmenge der OFF-Discounter-Treffer",
+    "bild": "bilder/produkte/4337256191630.jpg",
+    "quelle": "off-median:4337256191630,4311501349519,4388860606508,4311501447055,4311501391709,4337256126656,4388860262308,4063367214110,7613269273912,9000143145423",
+    "quelleDetail": "Median aus 15 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "moehren",
+    "name": "Möhren",
+    "abteilung": "Gemüse/Obst",
+    "je100g": {
+      "kcal": 33,
+      "kh": 6,
+      "zucker": 4.3,
+      "eiweiss": 0.8,
+      "fett": 0.2,
+      "ballaststoffe": 2.6
+    },
+    "stueckGewicht_g": 80,
+    "packung": {
+      "menge": 1000,
+      "einheit": "g",
+      "bezeichnung": "Beutel 1 kg"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/4311527724833.jpg",
+    "quelle": "off-median:4311527724833,20239763,20342753,20271947,7610632995594,7613331290175,4250073455603,4300175067935,4015587000288,7613413019298",
+    "quelleDetail": "Median aus 11 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "spargel",
+    "name": "Spargel (weiß/grün)",
+    "abteilung": "Gemüse/Obst",
+    "je100g": {
+      "kcal": 19,
+      "kh": 2,
+      "zucker": 1.9,
+      "eiweiss": 1.9,
+      "fett": 0.1,
+      "ballaststoffe": 1.5
+    },
+    "packung": {
+      "menge": 500,
+      "einheit": "g",
+      "bezeichnung": "Bund 500 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/20595296.jpg",
+    "quelle": "bls-orientiert",
+    "quelleDetail": "Schätzwert, an BLS/DGE-Tabellenwerten orientiert; nur 2 passende(s) OFF-Produkt(e), zu wenig für Median",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "kohlrabi",
+    "name": "Kohlrabi",
+    "abteilung": "Gemüse/Obst",
+    "je100g": {
+      "kcal": 26,
+      "kh": 3.7,
+      "zucker": 3.5,
+      "eiweiss": 1.9,
+      "fett": 0.1,
+      "ballaststoffe": 1.4
+    },
+    "stueckGewicht_g": 300,
+    "packung": {
+      "menge": 1,
+      "einheit": "stk",
+      "bezeichnung": "Stück (ca. 300 g)"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": null,
+    "quelle": "bls-orientiert",
+    "quelleDetail": "Schätzwert, an BLS/DGE-Tabellenwerten orientiert",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "lauch",
+    "name": "Lauch (Porree)",
+    "abteilung": "Gemüse/Obst",
+    "je100g": {
+      "kcal": 27,
+      "kh": 3,
+      "zucker": 2.3,
+      "eiweiss": 1.6,
+      "fett": 0.4,
+      "ballaststoffe": 2.3
+    },
+    "stueckGewicht_g": 250,
+    "packung": {
+      "menge": 1,
+      "einheit": "stk",
+      "bezeichnung": "Stange (ca. 250 g)"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/4311501351062.jpg",
+    "quelle": "off-median:4311501351062,4063367086892,5411361250501,4306188022824",
+    "quelleDetail": "Median aus 4 Open-Food-Facts-Produkten (Deutschland); ballaststoffe bls-orientiert geschätzt",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "weisskohl",
+    "name": "Weißkohl",
+    "abteilung": "Gemüse/Obst",
+    "je100g": {
+      "kcal": 28,
+      "kh": 4.2,
+      "zucker": 4,
+      "eiweiss": 1.4,
+      "fett": 0.2,
+      "ballaststoffe": 3
+    },
+    "stueckGewicht_g": 1000,
+    "packung": {
+      "menge": 1,
+      "einheit": "stk",
+      "bezeichnung": "Kopf (ca. 1 kg)"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/7617027632782.jpg",
+    "quelle": "bls-orientiert",
+    "quelleDetail": "Schätzwert, an BLS/DGE-Tabellenwerten orientiert; nur 1 passende(s) OFF-Produkt(e), zu wenig für Median",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "zwiebel",
+    "name": "Zwiebel",
+    "abteilung": "Gemüse/Obst",
+    "je100g": {
+      "kcal": 30,
+      "kh": 4.9,
+      "zucker": 4.2,
+      "eiweiss": 1.2,
+      "fett": 0.3,
+      "ballaststoffe": 1.8
+    },
+    "stueckGewicht_g": 80,
+    "packung": {
+      "menge": 1000,
+      "einheit": "g",
+      "bezeichnung": "Netz 1 kg"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/4182260144475.jpg",
+    "quelle": "bls-orientiert",
+    "quelleDetail": "Schätzwert, an BLS/DGE-Tabellenwerten orientiert; nur 1 passende(s) OFF-Produkt(e), zu wenig für Median",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "knoblauch",
+    "name": "Knoblauch",
+    "abteilung": "Gemüse/Obst",
+    "je100g": {
+      "kcal": 142,
+      "kh": 28.4,
+      "zucker": 1.5,
+      "eiweiss": 6.1,
+      "fett": 0.1,
+      "ballaststoffe": 1.8
+    },
+    "stueckGewicht_g": 4,
+    "packung": {
+      "menge": 150,
+      "einheit": "g",
+      "bezeichnung": "Netz 150 g (3 Knollen)"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/20194987.jpg",
+    "quelle": "bls-orientiert",
+    "quelleDetail": "Schätzwert, an BLS/DGE-Tabellenwerten orientiert; nur 1 passende(s) OFF-Produkt(e), zu wenig für Median",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "ingwer",
+    "name": "Ingwer (frisch)",
+    "abteilung": "Gemüse/Obst",
+    "je100g": {
+      "kcal": 68,
+      "kh": 12.7,
+      "zucker": 1.7,
+      "eiweiss": 1.8,
+      "fett": 0.8,
+      "ballaststoffe": 2
+    },
+    "stueckGewicht_g": 100,
+    "dichte": 0.5,
+    "packung": {
+      "menge": 100,
+      "einheit": "g",
+      "bezeichnung": "Stück 100 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/4061461807252.jpg",
+    "quelle": "bls-orientiert",
+    "quelleDetail": "Schätzwert, an BLS/DGE-Tabellenwerten orientiert; nur 1 passende(s) OFF-Produkt(e), zu wenig für Median",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "erdbeeren",
+    "name": "Erdbeeren",
+    "abteilung": "Gemüse/Obst",
+    "je100g": {
+      "kcal": 35,
+      "kh": 5.8,
+      "zucker": 5.6,
+      "eiweiss": 0.7,
+      "fett": 0.4,
+      "ballaststoffe": 1.6
+    },
+    "packung": {
+      "menge": 300,
+      "einheit": "g",
+      "bezeichnung": "Schale 300 g"
+    },
+    "packungQuelle": "häufigste Füllmenge der OFF-Discounter-Treffer",
+    "bild": "bilder/produkte/20535179.jpg",
+    "quelle": "off-median:20535179,4337185511943,20241964,4056489123545,4337185510878,4311501717493,4311501615157,4088600192864,4311501722978,4311501346020",
+    "quelleDetail": "Median aus 15 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "apfel",
+    "name": "Apfel",
+    "abteilung": "Gemüse/Obst",
+    "je100g": {
+      "kcal": 52,
+      "kh": 11.3,
+      "zucker": 10.8,
+      "eiweiss": 0.5,
+      "fett": 0.5,
+      "ballaststoffe": 1.9
+    },
+    "stueckGewicht_g": 150,
+    "packung": {
+      "menge": 1000,
+      "einheit": "g",
+      "bezeichnung": "Beutel 1 kg"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/20245726.jpg",
+    "quelle": "off-median:20245726,4063367003950,3700476611607,4388858206567",
+    "quelleDetail": "Median aus 4 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "zitrone",
+    "name": "Zitrone",
+    "abteilung": "Gemüse/Obst",
+    "je100g": {
+      "kcal": 35,
+      "kh": 3.2,
+      "zucker": 2.5,
+      "eiweiss": 0.7,
+      "fett": 0.6,
+      "ballaststoffe": 1.3
+    },
+    "stueckGewicht_g": 120,
+    "packung": {
+      "menge": 500,
+      "einheit": "g",
+      "bezeichnung": "Netz 500 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": null,
+    "quelle": "bls-orientiert",
+    "quelleDetail": "Schätzwert, an BLS/DGE-Tabellenwerten orientiert",
+    "energieRegel": "saeure",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "avocado",
+    "name": "Avocado",
+    "abteilung": "Gemüse/Obst",
+    "je100g": {
+      "kcal": 166,
+      "kh": 8.8,
+      "zucker": 0.6,
+      "eiweiss": 2,
+      "fett": 15.2,
+      "ballaststoffe": 6.8
+    },
+    "stueckGewicht_g": 150,
+    "packung": {
+      "menge": 1,
+      "einheit": "stk",
+      "bezeichnung": "Stück"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/20229030.jpg",
+    "quelle": "off-median:20229030,4311532004555,20896904,5411361062227",
+    "quelleDetail": "Median aus 4 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "olivenoel",
+    "name": "Olivenöl (nativ extra)",
+    "abteilung": "Öle/Gewürze",
+    "je100g": {
+      "kcal": 900,
+      "kh": 0,
+      "zucker": 0,
+      "eiweiss": 0,
+      "fett": 100,
+      "ballaststoffe": 0
+    },
+    "dichte": 0.92,
+    "packung": {
+      "menge": 750,
+      "einheit": "ml",
+      "bezeichnung": "Flasche 750 ml"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/20179649.jpg",
+    "quelle": "bls-orientiert",
+    "quelleDetail": "Schätzwert, an BLS/DGE-Tabellenwerten orientiert; bewusst nicht aus OFF übernommen (OFF-Angaben bei Ölen meist je 100 ml statt je 100 g)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "rapsoel",
+    "name": "Rapsöl",
+    "abteilung": "Öle/Gewürze",
+    "je100g": {
+      "kcal": 900,
+      "kh": 0,
+      "zucker": 0,
+      "eiweiss": 0,
+      "fett": 100,
+      "ballaststoffe": 0
+    },
+    "dichte": 0.92,
+    "packung": {
+      "menge": 500,
+      "einheit": "ml",
+      "bezeichnung": "Flasche 500 ml"
+    },
+    "packungQuelle": "häufigste Füllmenge der OFF-Discounter-Treffer",
+    "bild": "bilder/produkte/4056489135623.jpg",
+    "quelle": "bls-orientiert",
+    "quelleDetail": "Schätzwert, an BLS/DGE-Tabellenwerten orientiert; bewusst nicht aus OFF übernommen (OFF-Angaben bei Ölen meist je 100 ml statt je 100 g)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "gemuesebruehe",
+    "name": "Gemüsebrühe (Pulver/Instant)",
+    "abteilung": "Öle/Gewürze",
+    "je100g": {
+      "kcal": 193,
+      "kh": 35.5,
+      "zucker": 5.4,
+      "eiweiss": 8.1,
+      "fett": 1.4,
+      "ballaststoffe": 2
+    },
+    "packung": {
+      "menge": 150,
+      "einheit": "g",
+      "bezeichnung": "Glas/Dose 150 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/4388860729016.jpg",
+    "quelle": "off-median:4388860729016,4260348157125,7610491033628,7624841798761,4009831022027,4024297155249",
+    "quelleDetail": "Median aus 6 Open-Food-Facts-Produkten (Deutschland); ballaststoffe bls-orientiert geschätzt",
+    "hinweis": "Werte je 100 g Pulver (nicht zubereitet); 1 TL ≈ 5 g für ca. 250 ml Brühe.",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "senf",
+    "name": "Senf (mittelscharf)",
+    "abteilung": "Öle/Gewürze",
+    "je100g": {
+      "kcal": 118,
+      "kh": 2.7,
+      "zucker": 1.9,
+      "eiweiss": 6.6,
+      "fett": 7.4,
+      "ballaststoffe": 3.3
+    },
+    "dichte": 1.05,
+    "packung": {
+      "menge": 250,
+      "einheit": "ml",
+      "bezeichnung": "Tube/Glas 250 ml"
+    },
+    "packungQuelle": "häufigste Füllmenge der OFF-Discounter-Treffer",
+    "bild": "bilder/produkte/20072032.jpg",
+    "quelle": "off-median:20072032,4311596454402,4061458028370,4061458028332,4061458028356,4047247156691,4056489128007,4337185419119,8720182556738,3250546610271",
+    "quelleDetail": "Median aus 15 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "essig",
+    "name": "Essig (Branntwein-/Wein-/Apfelessig)",
+    "abteilung": "Öle/Gewürze",
+    "je100g": {
+      "kcal": 17,
+      "kh": 0.5,
+      "zucker": 0.5,
+      "eiweiss": 0.2,
+      "fett": 0.1,
+      "ballaststoffe": 0.5
+    },
+    "dichte": 1.01,
+    "packung": {
+      "menge": 1000,
+      "einheit": "ml",
+      "bezeichnung": "Flasche 1 l"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/4337185595035.jpg",
+    "quelle": "off-median:4337185595035,4099200067292,4388840103997,4388844153936,4056489145004,4388860689594,4311596423804,4388840103720,4316268414050,4300175566827",
+    "quelleDetail": "Median aus 15 Open-Food-Facts-Produkten (Deutschland)",
+    "energieRegel": "saeure",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "sojasauce",
+    "name": "Sojasauce",
+    "abteilung": "Öle/Gewürze",
+    "je100g": {
+      "kcal": 68,
+      "kh": 6,
+      "zucker": 2.4,
+      "eiweiss": 8.3,
+      "fett": 0.2,
+      "ballaststoffe": 0.9
+    },
+    "dichte": 1.15,
+    "packung": {
+      "menge": 250,
+      "einheit": "ml",
+      "bezeichnung": "Flasche 250 ml"
+    },
+    "packungQuelle": "häufigste Füllmenge der OFF-Discounter-Treffer",
+    "bild": "bilder/produkte/20521493.jpg",
+    "quelle": "off-median:20521493,4337256057240,4061458011167,4061462916588,4388860403640,4337256374095,4061458228565,8715035240308,4104420031722,4066447328851",
+    "quelleDetail": "Median aus 15 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "zimt",
+    "name": "Zimt (gemahlen)",
+    "abteilung": "Öle/Gewürze",
+    "je100g": {
+      "kcal": 247,
+      "kh": 27.5,
+      "zucker": 2.2,
+      "eiweiss": 4,
+      "fett": 1.2,
+      "ballaststoffe": 53
+    },
+    "packung": {
+      "menge": 50,
+      "einheit": "g",
+      "bezeichnung": "Streuer 50 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/4002674046151.jpg",
+    "quelle": "bls-orientiert",
+    "quelleDetail": "Schätzwert, an BLS/DGE-Tabellenwerten orientiert; nur 1 passende(s) OFF-Produkt(e), zu wenig für Median",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "kreuzkuemmel",
+    "name": "Kreuzkümmel (gemahlen)",
+    "abteilung": "Öle/Gewürze",
+    "je100g": {
+      "kcal": 375,
+      "kh": 34,
+      "zucker": 2.3,
+      "eiweiss": 18,
+      "fett": 22,
+      "ballaststoffe": 11
+    },
+    "packung": {
+      "menge": 40,
+      "einheit": "g",
+      "bezeichnung": "Streuer 40 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/4002674041910.jpg",
+    "quelle": "bls-orientiert",
+    "quelleDetail": "Schätzwert, an BLS/DGE-Tabellenwerten orientiert; nur 1 passende(s) OFF-Produkt(e), zu wenig für Median",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "kakao",
+    "name": "Backkakao (stark entölt, ungesüßt)",
+    "abteilung": "Trockenware",
+    "je100g": {
+      "kcal": 383,
+      "kh": 12,
+      "zucker": 0.6,
+      "eiweiss": 20,
+      "fett": 21,
+      "ballaststoffe": 29.1
+    },
+    "packung": {
+      "menge": 250,
+      "einheit": "g",
+      "bezeichnung": "Packung 250 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/4311501742228.jpg",
+    "quelle": "off-median:4311501742228,4316268696913,20068110,4056489007975,4056489061267,4056489333784,4311505001659,3664346307710,4001743754539,9010158016809",
+    "quelleDetail": "Median aus 15 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "paprikapulver",
+    "name": "Paprikapulver (edelsüß)",
+    "abteilung": "Öle/Gewürze",
+    "je100g": {
+      "kcal": 320,
+      "kh": 20,
+      "zucker": 10,
+      "eiweiss": 14,
+      "fett": 13,
+      "ballaststoffe": 35
+    },
+    "packung": {
+      "menge": 50,
+      "einheit": "g",
+      "bezeichnung": "Streuer 50 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": null,
+    "quelle": "bls-orientiert",
+    "quelleDetail": "Schätzwert, an BLS/DGE-Tabellenwerten orientiert",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "currypulver",
+    "name": "Currypulver",
+    "abteilung": "Öle/Gewürze",
+    "je100g": {
+      "kcal": 349,
+      "kh": 43.4,
+      "zucker": 12.8,
+      "eiweiss": 13.2,
+      "fett": 12.9,
+      "ballaststoffe": 14.8
+    },
+    "packung": {
+      "menge": 45,
+      "einheit": "g",
+      "bezeichnung": "Streuer 45 g"
+    },
+    "packungQuelle": "häufigste Füllmenge der OFF-Discounter-Treffer",
+    "bild": "bilder/produkte/4056489113737.jpg",
+    "quelle": "off-median:4056489113737,4099200414966,22151117,4047247149457,5017689002602,4027900612047,5017689002732,9004145008762,9001414040119,9001414015094",
+    "quelleDetail": "Median aus 12 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "rinderhack",
+    "name": "Rinderhackfleisch (mager)",
+    "abteilung": "Fleisch/Fisch/Eier",
+    "je100g": {
+      "kcal": 159,
+      "kh": 0.5,
+      "zucker": 0.1,
+      "eiweiss": 20.3,
+      "fett": 8.5,
+      "ballaststoffe": 0
+    },
+    "packung": {
+      "menge": 400,
+      "einheit": "g",
+      "bezeichnung": "Schale 400 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/4313249214975.jpg",
+    "quelle": "off-median:4313249214975,20622145,4061458009546,4099200406268",
+    "quelleDetail": "Median aus 4 Open-Food-Facts-Produkten (Deutschland); ballaststoffe bls-orientiert geschätzt",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "rind_mager",
+    "name": "Rindfleisch mager (Hüfte/Gulasch)",
+    "abteilung": "Fleisch/Fisch/Eier",
+    "je100g": {
+      "kcal": 125,
+      "kh": 0,
+      "zucker": 0,
+      "eiweiss": 21.5,
+      "fett": 4.3,
+      "ballaststoffe": 0
+    },
+    "packung": {
+      "menge": 500,
+      "einheit": "g",
+      "bezeichnung": "Schale 500 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/4056489983965.jpg",
+    "quelle": "bls-orientiert",
+    "quelleDetail": "Schätzwert, an BLS/DGE-Tabellenwerten orientiert; nur 2 passende(s) OFF-Produkt(e), zu wenig für Median",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "kochschinken",
+    "name": "Kochschinken (mager)",
+    "abteilung": "Fleisch/Fisch/Eier",
+    "je100g": {
+      "kcal": 108,
+      "kh": 1,
+      "zucker": 0.9,
+      "eiweiss": 20,
+      "fett": 3,
+      "ballaststoffe": 0
+    },
+    "packung": {
+      "menge": 200,
+      "einheit": "g",
+      "bezeichnung": "Packung Scheiben 200 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/4311501662014.jpg",
+    "quelle": "off-median:4311501662014,4388840063376,20012595,4061458015998,20941802,4056489572350,4061458220644,4311501496480,4063367225079,4056489182610",
+    "quelleDetail": "Median aus 15 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "schinkenwuerfel",
+    "name": "Schinkenwürfel (mager, statt Speck)",
+    "abteilung": "Fleisch/Fisch/Eier",
+    "je100g": {
+      "kcal": 127,
+      "kh": 1,
+      "zucker": 1,
+      "eiweiss": 23,
+      "fett": 2,
+      "ballaststoffe": 0
+    },
+    "packung": {
+      "menge": 150,
+      "einheit": "g",
+      "bezeichnung": "Packung 150 g"
+    },
+    "packungQuelle": "häufigste Füllmenge der OFF-Discounter-Treffer",
+    "bild": "bilder/produkte/4311501365359.jpg",
+    "quelle": "off-median:4311501365359,4056489608738,4056489697657,4031829234785,4316268447836,4316268641548,4316268405775,4250426217070,4335619135482",
+    "quelleDetail": "Median aus 9 Open-Food-Facts-Produkten (Deutschland); ballaststoffe bls-orientiert geschätzt",
+    "hinweis": "Magerer Ersatz für Speck/Bacon/Pancetta in kleinen Mengen (zum Würzen); Werte je 100 g.",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "haehnchenschenkel",
+    "name": "Hähnchenschenkel (Fleisch ohne Haut)",
+    "abteilung": "Fleisch/Fisch/Eier",
+    "je100g": {
+      "kcal": 171,
+      "kh": 0.2,
+      "zucker": 0.1,
+      "eiweiss": 17,
+      "fett": 12,
+      "ballaststoffe": 0
+    },
+    "stueckGewicht_g": 100,
+    "packung": {
+      "menge": 1100,
+      "einheit": "g",
+      "bezeichnung": "Schale 1,1 kg"
+    },
+    "packungQuelle": "häufigste Füllmenge der OFF-Discounter-Treffer",
+    "bild": "bilder/produkte/20063566.jpg",
+    "quelle": "off-median:20063566,4006374962278,29031825,4061462765308,2814365006182,4337185616143,4002823000034,4316268504485,4316268662703,4047247366090",
+    "quelleDetail": "Median aus 15 Open-Food-Facts-Produkten (Deutschland)",
+    "hinweis": "Werte je 100 g Schenkelfleisch ohne Haut und Knochen; 1 Stück ≈ 100 g essbarer Anteil (Oberkeule).",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "weissfisch",
+    "name": "Weißfischfilet (Seelachs/Kabeljau, natur)",
+    "abteilung": "Tiefkühl",
+    "je100g": {
+      "kcal": 76,
+      "kh": 0,
+      "zucker": 0,
+      "eiweiss": 18,
+      "fett": 0.7,
+      "ballaststoffe": 0.1
+    },
+    "stueckGewicht_g": 125,
+    "packung": {
+      "menge": 400,
+      "einheit": "g",
+      "bezeichnung": "Packung 400 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/20402969.jpg",
+    "quelle": "off-median:20402969,22152350,4311501477540,22148360,4056489115779,20316396,0015873005922,4250073453524,4260225050600,7613356767126",
+    "quelleDetail": "Median aus 13 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "lamm_mager",
+    "name": "Lammfleisch mager (Keule/Hüfte)",
+    "abteilung": "Fleisch/Fisch/Eier",
+    "je100g": {
+      "kcal": 125,
+      "kh": 0.5,
+      "zucker": 0.5,
+      "eiweiss": 19,
+      "fett": 5.2,
+      "ballaststoffe": 0
+    },
+    "packung": {
+      "menge": 400,
+      "einheit": "g",
+      "bezeichnung": "Schale 400 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/4061458135030.jpg",
+    "quelle": "off-median:4061458135030,4061458040969,4061458250726",
+    "quelleDetail": "Median aus 3 Open-Food-Facts-Produkten (Deutschland); ballaststoffe bls-orientiert geschätzt",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "knollensellerie",
+    "name": "Knollensellerie",
+    "abteilung": "Gemüse/Obst",
+    "je100g": {
+      "kcal": 18,
+      "kh": 2.3,
+      "zucker": 2,
+      "eiweiss": 1.6,
+      "fett": 0.3,
+      "ballaststoffe": 4.2
+    },
+    "stueckGewicht_g": 600,
+    "packung": {
+      "menge": 1,
+      "einheit": "stk",
+      "bezeichnung": "Knolle (ca. 600 g)"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/4008867000658.jpg",
+    "quelle": "bls-orientiert",
+    "quelleDetail": "Schätzwert, an BLS/DGE-Tabellenwerten orientiert; nur 2 passende(s) OFF-Produkt(e), zu wenig für Median",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "staudensellerie",
+    "name": "Staudensellerie",
+    "abteilung": "Gemüse/Obst",
+    "je100g": {
+      "kcal": 15,
+      "kh": 2.2,
+      "zucker": 2,
+      "eiweiss": 1.2,
+      "fett": 0.2,
+      "ballaststoffe": 1.6
+    },
+    "stueckGewicht_g": 40,
+    "packung": {
+      "menge": 500,
+      "einheit": "g",
+      "bezeichnung": "Staude 500 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/4388840087143.jpg",
+    "quelle": "bls-orientiert",
+    "quelleDetail": "Schätzwert, an BLS/DGE-Tabellenwerten orientiert; nur 1 passende(s) OFF-Produkt(e), zu wenig für Median",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "suppengruen",
+    "name": "Suppengrün (Möhre, Sellerie, Lauch, Petersilie)",
+    "abteilung": "Gemüse/Obst",
+    "je100g": {
+      "kcal": 36,
+      "kh": 4.5,
+      "zucker": 3.3,
+      "eiweiss": 2,
+      "fett": 0.4,
+      "ballaststoffe": 3.1
+    },
+    "packung": {
+      "menge": 1000,
+      "einheit": "g",
+      "bezeichnung": "Bund 1 kg"
+    },
+    "packungQuelle": "häufigste Füllmenge der OFF-Discounter-Treffer",
+    "bild": "bilder/produkte/4311501335253.jpg",
+    "quelle": "off-median:4311501335253,4311596475872,4311501677568,4337185809088,21850219,4311501662298,4388860035810,4337256089241,4388844130036,4008366014712",
+    "quelleDetail": "Median aus 14 Open-Food-Facts-Produkten (Deutschland)",
+    "hinweis": "1 Bund ≈ 400 g.",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "fenchel",
+    "name": "Fenchel (Knolle)",
+    "abteilung": "Gemüse/Obst",
+    "je100g": {
+      "kcal": 24,
+      "kh": 2.8,
+      "zucker": 2.5,
+      "eiweiss": 2.4,
+      "fett": 0.3,
+      "ballaststoffe": 3.3
+    },
+    "stueckGewicht_g": 250,
+    "packung": {
+      "menge": 500,
+      "einheit": "g",
+      "bezeichnung": "Schale 500 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": null,
+    "quelle": "bls-orientiert",
+    "quelleDetail": "Schätzwert, an BLS/DGE-Tabellenwerten orientiert",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "rote_bete",
+    "name": "Rote Bete (vorgegart)",
+    "abteilung": "Gemüse/Obst",
+    "je100g": {
+      "kcal": 42,
+      "kh": 8,
+      "zucker": 7.5,
+      "eiweiss": 1.5,
+      "fett": 0.1,
+      "ballaststoffe": 2.3
+    },
+    "stueckGewicht_g": 100,
+    "packung": {
+      "menge": 500,
+      "einheit": "g",
+      "bezeichnung": "Vakuumpackung 500 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/20247942.jpg",
+    "quelle": "bls-orientiert",
+    "quelleDetail": "Schätzwert, an BLS/DGE-Tabellenwerten orientiert; nur 1 passende(s) OFF-Produkt(e), zu wenig für Median",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "lauchzwiebeln",
+    "name": "Lauchzwiebeln (Frühlingszwiebeln)",
+    "abteilung": "Gemüse/Obst",
+    "je100g": {
+      "kcal": 27,
+      "kh": 3.9,
+      "zucker": 2.5,
+      "eiweiss": 1.6,
+      "fett": 0.4,
+      "ballaststoffe": 2.2
+    },
+    "stueckGewicht_g": 15,
+    "packung": {
+      "menge": 120,
+      "einheit": "g",
+      "bezeichnung": "Bund 120 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": null,
+    "quelle": "bls-orientiert",
+    "quelleDetail": "Schätzwert, an BLS/DGE-Tabellenwerten orientiert",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "petersilie",
+    "name": "Petersilie (frisch)",
+    "abteilung": "Gemüse/Obst",
+    "je100g": {
+      "kcal": 38,
+      "kh": 3.6,
+      "zucker": 1.1,
+      "eiweiss": 3,
+      "fett": 0.5,
+      "ballaststoffe": 4.1
+    },
+    "packung": {
+      "menge": 30,
+      "einheit": "g",
+      "bezeichnung": "Bund 30 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/4388844006553.jpg",
+    "quelle": "off-median:4388844006553,4337256412155,4335896045252,3060731006976,4250241201544,29071111,4099200040004",
+    "quelleDetail": "Median aus 7 Open-Food-Facts-Produkten (Deutschland)",
+    "hinweis": "1 Bund ≈ 30 g.",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "chili",
+    "name": "Chilischote (frisch)",
+    "abteilung": "Gemüse/Obst",
+    "je100g": {
+      "kcal": 40,
+      "kh": 7.3,
+      "zucker": 5.3,
+      "eiweiss": 1.9,
+      "fett": 0.4,
+      "ballaststoffe": 1.5
+    },
+    "stueckGewicht_g": 10,
+    "packung": {
+      "menge": 50,
+      "einheit": "g",
+      "bezeichnung": "Schale 50 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/0811517007136.jpg",
+    "quelle": "bls-orientiert",
+    "quelleDetail": "Schätzwert, an BLS/DGE-Tabellenwerten orientiert; nur 1 passende(s) OFF-Produkt(e), zu wenig für Median",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "tomaten_dose",
+    "name": "Tomaten stückig (Dose)",
+    "abteilung": "Konserven",
+    "je100g": {
+      "kcal": 25,
+      "kh": 3.9,
+      "zucker": 2.9,
+      "eiweiss": 1.2,
+      "fett": 0.2,
+      "ballaststoffe": 1.1
+    },
+    "packung": {
+      "menge": 400,
+      "einheit": "g",
+      "bezeichnung": "Dose 400 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/20198107.jpg",
+    "quelle": "off-median:20198107,40879345,20004132,8000320010118,8005110172106,80042556,8000320010026,8005110060007,8005110170300,8000320414855",
+    "quelleDetail": "Median aus 15 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "tomatensaft",
+    "name": "Tomatensaft",
+    "abteilung": "Getränke",
+    "je100g": {
+      "kcal": 18,
+      "kh": 2.9,
+      "zucker": 2.9,
+      "eiweiss": 0.8,
+      "fett": 0.1,
+      "ballaststoffe": 0.8
+    },
+    "dichte": 1.04,
+    "packung": {
+      "menge": 1000,
+      "einheit": "ml",
+      "bezeichnung": "Flasche 1 l"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/4335896760971.jpg",
+    "quelle": "off-median:4335896760971,4311596455126,4337256491709,4388844010079,20141882,4337256015189,4311501657126,4316268521109,4311501634011,4316268611299",
+    "quelleDetail": "Median aus 15 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "kokosmilch",
+    "name": "Kokosmilch light (ca. 7 % Fett)",
+    "abteilung": "Konserven",
+    "je100g": {
+      "kcal": 78,
+      "kh": 2,
+      "zucker": 1.5,
+      "eiweiss": 0.7,
+      "fett": 7.5,
+      "ballaststoffe": 0
+    },
+    "dichte": 1,
+    "packung": {
+      "menge": 400,
+      "einheit": "ml",
+      "bezeichnung": "Dose 400 ml"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/5021047105195.jpg",
+    "quelle": "bls-orientiert",
+    "quelleDetail": "Schätzwert, an BLS/DGE-Tabellenwerten orientiert; nur 1 passende(s) OFF-Produkt(e), zu wenig für Median",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "kapern",
+    "name": "Kapern (Glas, abgetropft)",
+    "abteilung": "Konserven",
+    "je100g": {
+      "kcal": 30,
+      "kh": 2.7,
+      "zucker": 0.1,
+      "eiweiss": 2.3,
+      "fett": 0.6,
+      "ballaststoffe": 3
+    },
+    "packung": {
+      "menge": 60,
+      "einheit": "g",
+      "bezeichnung": "Glas 60 g (abgetropft ca. 60 g)"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/20004323.jpg",
+    "quelle": "off-median:20004323,4337256131551,4388844104600,4337256047951,4056489558668,3076820010373,42400035,7613269203117,9100000976549,4002239310703",
+    "quelleDetail": "Median aus 15 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "oliven",
+    "name": "Oliven (grün/schwarz, abgetropft)",
+    "abteilung": "Konserven",
+    "je100g": {
+      "kcal": 156,
+      "kh": 0,
+      "zucker": 0,
+      "eiweiss": 1.1,
+      "fett": 16,
+      "ballaststoffe": 3
+    },
+    "stueckGewicht_g": 4,
+    "packung": {
+      "menge": 150,
+      "einheit": "g",
+      "bezeichnung": "Glas 150 g (abgetropft ca. 150 g)"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/20443375.jpg",
+    "quelle": "off-median:20443375,20878979,20124700,4088600506340,20033330,20443382,20118174,4337256269513,4337185455728,20035938",
+    "quelleDetail": "Median aus 15 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "saure_sahne",
+    "name": "Saure Sahne (10 %)",
+    "abteilung": "Milchprodukte",
+    "je100g": {
+      "kcal": 118,
+      "kh": 3.5,
+      "zucker": 3.5,
+      "eiweiss": 3.1,
+      "fett": 10,
+      "ballaststoffe": 0
+    },
+    "dichte": 1.02,
+    "packung": {
+      "menge": 200,
+      "einheit": "g",
+      "bezeichnung": "Becher 200 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/4337256369312.jpg",
+    "quelle": "off-median:4337256369312,4388840100781,4316268569644,4388844006935,4311501495407,29065431,21401626,4063367243332,4311501316658,4316268595520",
+    "quelleDetail": "Median aus 15 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "schmand",
+    "name": "Schmand (24 %)",
+    "abteilung": "Milchprodukte",
+    "je100g": {
+      "kcal": 241,
+      "kh": 3.4,
+      "zucker": 3.4,
+      "eiweiss": 2.9,
+      "fett": 24,
+      "ballaststoffe": 0
+    },
+    "packung": {
+      "menge": 200,
+      "einheit": "g",
+      "bezeichnung": "Becher 200 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/4337256377492.jpg",
+    "quelle": "off-median:4337256377492,4337256439954,4063367010415,4063367370489,4337185472619,4061458089920,4388844018549,4056489109501,4311501626290,4388844082212",
+    "quelleDetail": "Median aus 15 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "kochsahne_15",
+    "name": "Kochsahne 15 % (statt Schlagsahne)",
+    "abteilung": "Milchprodukte",
+    "je100g": {
+      "kcal": 158,
+      "kh": 4.1,
+      "zucker": 3.7,
+      "eiweiss": 2.1,
+      "fett": 15,
+      "ballaststoffe": 0
+    },
+    "dichte": 1,
+    "packung": {
+      "menge": 200,
+      "einheit": "g",
+      "bezeichnung": "Becher 200 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/4061463934659.jpg",
+    "quelle": "off-median:4061463934659,4061458213738,4337256475259,4311501044179,8719200040595,4062800014911,4000400122773,4099200097541,4016241020130,4000400139672",
+    "quelleDetail": "Median aus 15 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "parmesan",
+    "name": "Parmesan (Parmigiano Reggiano/Grana Padano)",
+    "abteilung": "Milchprodukte",
+    "je100g": {
+      "kcal": 402,
+      "kh": 0,
+      "zucker": 0,
+      "eiweiss": 32,
+      "fett": 30,
+      "ballaststoffe": 0
+    },
+    "packung": {
+      "menge": 150,
+      "einheit": "g",
+      "bezeichnung": "Stück 150 g"
+    },
+    "packungQuelle": "häufigste Füllmenge der OFF-Discounter-Treffer",
+    "bild": "bilder/produkte/4047241131212.jpg",
+    "quelle": "off-median:4047241131212,20702267,4311501714249,4311501496633,4061461793890,4337185458927,4311501498057,4056489632290,4388844183117,4056489533979",
+    "quelleDetail": "Median aus 15 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "rinderbruehe",
+    "name": "Rinderbrühe (Pulver/Instant)",
+    "abteilung": "Öle/Gewürze",
+    "je100g": {
+      "kcal": 198,
+      "kh": 38,
+      "zucker": 13,
+      "eiweiss": 6.3,
+      "fett": 3.2,
+      "ballaststoffe": 0.7
+    },
+    "packung": {
+      "menge": 150,
+      "einheit": "g",
+      "bezeichnung": "Glas/Dose 150 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/3560071182830.jpg",
+    "quelle": "off-median:3560071182830,9100000994406,7624841798792",
+    "quelleDetail": "Median aus 3 Open-Food-Facts-Produkten (Deutschland)",
+    "hinweis": "Werte je 100 g Pulver (nicht zubereitet); 1 TL ≈ 5 g für ca. 250 ml Brühe.",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "zucker",
+    "name": "Zucker",
+    "abteilung": "Trockenware",
+    "je100g": {
+      "kcal": 400,
+      "kh": 100,
+      "zucker": 100,
+      "eiweiss": 0,
+      "fett": 0,
+      "ballaststoffe": 0
+    },
+    "packung": {
+      "menge": 1000,
+      "einheit": "g",
+      "bezeichnung": "Packung 1 kg"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/4063367096532.jpg",
+    "quelle": "off-median:4063367096532,4300175163330,22954572,4388840216574,23119017,25784619,4388840217595,7610302300604,7613413735600,7624841601368",
+    "quelleDetail": "Median aus 15 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "honig",
+    "name": "Honig",
+    "abteilung": "Trockenware",
+    "je100g": {
+      "kcal": 318,
+      "kh": 79,
+      "zucker": 75,
+      "eiweiss": 0.4,
+      "fett": 0.1,
+      "ballaststoffe": 0
+    },
+    "dichte": 1.42,
+    "packung": {
+      "menge": 500,
+      "einheit": "g",
+      "bezeichnung": "Glas 500 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/20171742.jpg",
+    "quelle": "off-median:20171742,4063367181962,4061458005272,4316268611787,4311596429806,4250300700216,4061458072465,4337256372138,4311596429769,21405518",
+    "quelleDetail": "Median aus 15 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "weizenmehl",
+    "name": "Weizenmehl (Type 405/550)",
+    "abteilung": "Trockenware",
+    "je100g": {
+      "kcal": 343,
+      "kh": 72,
+      "zucker": 0.7,
+      "eiweiss": 10.6,
+      "fett": 1,
+      "ballaststoffe": 3.8
+    },
+    "packung": {
+      "menge": 1000,
+      "einheit": "g",
+      "bezeichnung": "Packung 1 kg"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/20003142.jpg",
+    "quelle": "off-median:20003142,4311596421947,4337185396649,20114985,4061458040846,4056489232902,4311501333778,4337256114837,4388840215485,4316268624237",
+    "quelleDetail": "Median aus 15 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "speisestaerke",
+    "name": "Speisestärke (Mais/Kartoffel)",
+    "abteilung": "Trockenware",
+    "je100g": {
+      "kcal": 353,
+      "kh": 86,
+      "zucker": 0.5,
+      "eiweiss": 0.5,
+      "fett": 0.5,
+      "ballaststoffe": 1
+    },
+    "packung": {
+      "menge": 400,
+      "einheit": "g",
+      "bezeichnung": "Packung 400 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/20012182.jpg",
+    "quelle": "off-median:20012182,4061458040198,4388860265873,4300175165488,4337185453007,4006363113971,4311501732304,4337256558273,4311501732274,7611100053891",
+    "quelleDetail": "Median aus 15 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "sahne_30",
+    "name": "Schlagsahne (30 %)",
+    "abteilung": "Milchprodukte",
+    "je100g": {
+      "kcal": 292,
+      "kh": 3.2,
+      "zucker": 3.2,
+      "eiweiss": 2.4,
+      "fett": 30,
+      "ballaststoffe": 0
+    },
+    "dichte": 1,
+    "packung": {
+      "menge": 200,
+      "einheit": "g",
+      "bezeichnung": "Becher 200 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/4337256433815.jpg",
+    "quelle": "off-median:4337256433815,4337185452444,4061458032834,4056489109471,4388844006928,4061458032452,4311501490426,20917302,4388840216727,4311501689318",
+    "quelleDetail": "Median aus 15 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "zartbitterschokolade",
+    "name": "Zartbitterschokolade (≥ 70 % Kakao)",
+    "abteilung": "Trockenware",
+    "je100g": {
+      "kcal": 586,
+      "kh": 24,
+      "zucker": 17.5,
+      "eiweiss": 9.4,
+      "fett": 47.2,
+      "ballaststoffe": 11.6
+    },
+    "packung": {
+      "menge": 100,
+      "einheit": "g",
+      "bezeichnung": "Tafel 100 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/20095291.jpg",
+    "quelle": "off-median:20095291,40896243,20995553,4061458021593,4061459605853,4388844216297,4311501701133,4099200027272,4337256032193,4388844023192",
+    "quelleDetail": "Median aus 15 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "vanille",
+    "name": "Vanille (Mark/gemahlen, Kleinstmenge)",
+    "abteilung": "Öle/Gewürze",
+    "je100g": {
+      "kcal": 392,
+      "kh": 97,
+      "zucker": 96,
+      "eiweiss": 0,
+      "fett": 0.1,
+      "ballaststoffe": 1.3
+    },
+    "stueckGewicht_g": 3,
+    "packung": {
+      "menge": 5,
+      "einheit": "g",
+      "bezeichnung": "Döschen 5 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/4388860416152.jpg",
+    "quelle": "off-median:4388860416152,4058172487439,5705830009029,5900437012278,4061458089838",
+    "quelleDetail": "Median aus 5 Open-Food-Facts-Produkten (Deutschland)",
+    "hinweis": "Kleinstmenge; 1 Schote ≈ 3 g, 1 TL Extrakt/gemahlen ≈ 4 g.",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "eigelb",
+    "name": "Eigelb",
+    "abteilung": "Fleisch/Fisch/Eier",
+    "je100g": {
+      "kcal": 352,
+      "kh": 0.3,
+      "zucker": 0.3,
+      "eiweiss": 16.1,
+      "fett": 31.9,
+      "ballaststoffe": 0
+    },
+    "stueckGewicht_g": 18,
+    "packung": {
+      "menge": 10,
+      "einheit": "stk",
+      "bezeichnung": "10er-Karton Eier"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": null,
+    "quelle": "bls-orientiert",
+    "quelleDetail": "Schätzwert, an BLS/DGE-Tabellenwerten orientiert",
+    "hinweis": "1 Eigelb ≈ 18 g (aus einem Ei Größe M).",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "eiklar",
+    "name": "Eiklar (Eiweiß)",
+    "abteilung": "Fleisch/Fisch/Eier",
+    "je100g": {
+      "kcal": 48,
+      "kh": 0.7,
+      "zucker": 0.7,
+      "eiweiss": 10.9,
+      "fett": 0.2,
+      "ballaststoffe": 0
+    },
+    "stueckGewicht_g": 33,
+    "packung": {
+      "menge": 500,
+      "einheit": "g",
+      "bezeichnung": "Flasche 500 g (flüssig, pasteurisiert)"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/7613404181263.jpg",
+    "quelle": "bls-orientiert",
+    "quelleDetail": "Schätzwert, an BLS/DGE-Tabellenwerten orientiert; nur 2 passende(s) OFF-Produkt(e), zu wenig für Median",
+    "hinweis": "1 Eiklar ≈ 33 g (aus einem Ei Größe M).",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "kuerbis",
+    "name": "Kürbis (Hokkaido)",
+    "abteilung": "Gemüse/Obst",
+    "je100g": {
+      "kcal": 28,
+      "kh": 4.6,
+      "zucker": 3.9,
+      "eiweiss": 1,
+      "fett": 0.1,
+      "ballaststoffe": 2.1
+    },
+    "stueckGewicht_g": 1500,
+    "packung": {
+      "menge": 1000,
+      "einheit": "g",
+      "bezeichnung": "Stück ca. 1,5 kg 1 kg 1 kg 1 kg"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/4388844153455.jpg",
+    "quelle": "off-median:4388844153455,9381840153455,4058172438257,29041091,4104420084063,3083681080735",
+    "quelleDetail": "Median aus 6 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "mais",
+    "name": "Mais (Dose)",
+    "abteilung": "Gemüse/Obst",
+    "je100g": {
+      "kcal": 80,
+      "kh": 11.5,
+      "zucker": 5.2,
+      "eiweiss": 2.9,
+      "fett": 1.7,
+      "ballaststoffe": 3.2
+    },
+    "packung": {
+      "menge": 340,
+      "einheit": "g",
+      "bezeichnung": "Dose 285 g 340 g 340 g 340 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/4056489349167.jpg",
+    "quelle": "off-median:4056489349167,4063367283864,4311501435229,20153229,4388844271630,4250036707077,3083681102499,4104420034365,3083681117271,4061458013185",
+    "quelleDetail": "Median aus 15 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "sprossen",
+    "name": "Sprossen (Mungobohne)",
+    "abteilung": "Gemüse/Obst",
+    "je100g": {
+      "kcal": 29,
+      "kh": 2.6,
+      "zucker": 2.3,
+      "eiweiss": 2.2,
+      "fett": 0.5,
+      "ballaststoffe": 3.5
+    },
+    "packung": {
+      "menge": 180,
+      "einheit": "g",
+      "bezeichnung": "Packung 200 g 180 g 180 g 180 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/20103590.jpg",
+    "quelle": "off-median:20103590,4337256087919,4337256067591,4061458006873,4063367308604,4311501001745,4388844043336,4388860684537,4002359206306,7613312246788",
+    "quelleDetail": "Median aus 15 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "saure_gurke",
+    "name": "Essiggurke",
+    "abteilung": "Gemüse/Obst",
+    "je100g": {
+      "kcal": 31,
+      "kh": 5.2,
+      "zucker": 5.2,
+      "eiweiss": 0.5,
+      "fett": 0.2,
+      "ballaststoffe": 0.5
+    },
+    "stueckGewicht_g": 60,
+    "packung": {
+      "menge": 670,
+      "einheit": "g",
+      "bezeichnung": "Glas 670 g 670 g 670 g 670 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/20004330.jpg",
+    "quelle": "off-median:20004330,20004354,4316268564564,4337185510502,4063367002854,4063367387661,20186289,4063367144837,4311596446155,4063367144721",
+    "quelleDetail": "Median aus 15 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "dinkelmehl",
+    "name": "Dinkelmehl",
+    "abteilung": "Trockenware",
+    "je100g": {
+      "kcal": 351,
+      "kh": 68.9,
+      "zucker": 1,
+      "eiweiss": 12,
+      "fett": 1.3,
+      "ballaststoffe": 5.2
+    },
+    "packung": {
+      "menge": 1000,
+      "einheit": "g",
+      "bezeichnung": "Packung 1 kg 1 kg 1 kg 1 kg"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/20840075.jpg",
+    "quelle": "off-median:20840075,20272364,4311501475775,20621148,4337256027809,4388844241275,4316268624251,4056489573210,4311501443248,4056489013235",
+    "quelleDetail": "Median aus 15 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "bulgur",
+    "name": "Bulgur",
+    "abteilung": "Trockenware",
+    "je100g": {
+      "kcal": 348,
+      "kh": 67,
+      "zucker": 0.8,
+      "eiweiss": 12,
+      "fett": 1.7,
+      "ballaststoffe": 8.8
+    },
+    "packung": {
+      "menge": 500,
+      "einheit": "g",
+      "bezeichnung": "Packung 500 g 500 g 500 g 500 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/4311501642450.jpg",
+    "quelle": "off-median:4311501642450,4337256177474,4337185856730,20829865,4047247087513,4104420174696,4058172389863,8691440101000,3600900010696,8690804000010",
+    "quelleDetail": "Median aus 15 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "hirse",
+    "name": "Hirse",
+    "abteilung": "Trockenware",
+    "je100g": {
+      "kcal": 360,
+      "kh": 69,
+      "zucker": 1.5,
+      "eiweiss": 11,
+      "fett": 3.9,
+      "ballaststoffe": 3.8
+    },
+    "packung": {
+      "menge": 500,
+      "einheit": "g",
+      "bezeichnung": "Packung 500 g 500 g 500 g 500 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/4335896760216.jpg",
+    "quelle": "off-median:4335896760216,4337256128087,4337256179812,4066447175790,4058172389924,4305615666839,9120014370010,4010355536952,7610200044488,9100000776958",
+    "quelleDetail": "Median aus 15 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "sonnenblumenkerne",
+    "name": "Sonnenblumenkerne",
+    "abteilung": "Trockenware",
+    "je100g": {
+      "kcal": 624,
+      "kh": 5.8,
+      "zucker": 2.7,
+      "eiweiss": 23.8,
+      "fett": 54,
+      "ballaststoffe": 7.3
+    },
+    "packung": {
+      "menge": 400,
+      "einheit": "g",
+      "bezeichnung": "Packung 200 g 400 g 400 g 400 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/4311501657256.jpg",
+    "quelle": "off-median:4311501657256,4311501646816,4337185887970,4056489656470,20168407,4337256361996,4316268538503,4063367353208,4337256018203,7610200328076",
+    "quelleDetail": "Median aus 15 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "frischkaese_light",
+    "name": "Frischkäse light",
+    "abteilung": "Milchprodukte",
+    "je100g": {
+      "kcal": 105,
+      "kh": 6,
+      "zucker": 5,
+      "eiweiss": 8,
+      "fett": 5.5,
+      "ballaststoffe": 0
+    },
+    "packung": {
+      "menge": 200,
+      "einheit": "g",
+      "bezeichnung": "Becher 200 g 200 g 200 g 200 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/4019300005307.jpg",
+    "quelle": "bls-orientiert",
+    "quelleDetail": "Schätzwert, an BLS/DGE-Tabellenwerten orientiert; nur 1 passende(s) OFF-Produkt(e), zu wenig für Median",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "schweineschnitzel",
+    "name": "Schweineschnitzel (mager)",
+    "abteilung": "Fleisch/Fisch/Eier",
+    "je100g": {
+      "kcal": 120,
+      "kh": 0,
+      "zucker": 0,
+      "eiweiss": 22,
+      "fett": 3.5,
+      "ballaststoffe": 0
+    },
+    "packung": {
+      "menge": 400,
+      "einheit": "g",
+      "bezeichnung": "Packung 400 g 400 g 400 g 400 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/8718114823461.jpg",
+    "quelle": "bls-orientiert",
+    "quelleDetail": "Schätzwert, an BLS/DGE-Tabellenwerten orientiert; nur 1 passende(s) OFF-Produkt(e), zu wenig für Median",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "sojaschnetzel",
+    "name": "Sojaschnetzel (getrocknet)",
+    "abteilung": "Trockenware",
+    "je100g": {
+      "kcal": 349,
+      "kh": 15,
+      "zucker": 8.9,
+      "eiweiss": 49,
+      "fett": 7.4,
+      "ballaststoffe": 16
+    },
+    "packung": {
+      "menge": 200,
+      "einheit": "g",
+      "bezeichnung": "Packung 200 g 200 g 200 g 200 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/4311501765647.jpg",
+    "quelle": "off-median:4311501765647,4058172788055,4305615985886,4019339471326,4066447602760",
+    "quelleDetail": "Median aus 5 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "hefe",
+    "name": "Hefe",
+    "abteilung": "Trockenware",
+    "je100g": {
+      "kcal": 105,
+      "kh": 12,
+      "zucker": 0,
+      "eiweiss": 12,
+      "fett": 1.9,
+      "ballaststoffe": 20
+    },
+    "packung": {
+      "menge": 42,
+      "einheit": "g",
+      "bezeichnung": "Würfel 42 g 42 g 42 g 42 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/4004019060822.jpg",
+    "quelle": "bls-orientiert",
+    "quelleDetail": "Schätzwert, an BLS/DGE-Tabellenwerten orientiert; nur 1 passende(s) OFF-Produkt(e), zu wenig für Median",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "backpulver",
+    "name": "Backpulver",
+    "abteilung": "Trockenware",
+    "je100g": {
+      "kcal": 87,
+      "kh": 21.5,
+      "zucker": 0,
+      "eiweiss": 0.1,
+      "fett": 0,
+      "ballaststoffe": 0
+    },
+    "packung": {
+      "menge": 45,
+      "einheit": "g",
+      "bezeichnung": "Packung 45 g 45 g 45 g 45 g (3 Päckchen)"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/43115440.jpg",
+    "quelle": "off-median:43115440,4337256576079,4311501675977,20003333,20306236,20118907,7613413472550,4000521103019,4337256190732,90444500",
+    "quelleDetail": "Median aus 11 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "rotkohl",
+    "name": "Rotkohl",
+    "abteilung": "Gemüse/Obst",
+    "je100g": {
+      "kcal": 44,
+      "kh": 8.4,
+      "zucker": 8.3,
+      "eiweiss": 1.2,
+      "fett": 0.5,
+      "ballaststoffe": 2
+    },
+    "stueckGewicht_g": 1000,
+    "packung": {
+      "menge": 1000,
+      "einheit": "g",
+      "bezeichnung": "Kopf ca. 1 kg 1 kg 1 kg"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/4063367157271.jpg",
+    "quelle": "off-median:4063367157271,40122991,4260360271373,8720600091100,4104420033986,4008100273665,4008100173460,40081953,4012712002346,40804774",
+    "quelleDetail": "Median aus 15 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "suesskartoffel",
+    "name": "Süßkartoffel",
+    "abteilung": "Gemüse/Obst",
+    "je100g": {
+      "kcal": 86,
+      "kh": 20.1,
+      "zucker": 4.2,
+      "eiweiss": 1.6,
+      "fett": 0.1,
+      "ballaststoffe": 3
+    },
+    "stueckGewicht_g": 200,
+    "packung": {
+      "menge": 1000,
+      "einheit": "g",
+      "bezeichnung": "Netz 1 kg 1 kg 1 kg"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": null,
+    "quelle": "bls-orientiert",
+    "quelleDetail": "Schätzwert, an BLS/DGE-Tabellenwerten orientiert",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "pastinake",
+    "name": "Pastinake",
+    "abteilung": "Gemüse/Obst",
+    "je100g": {
+      "kcal": 75,
+      "kh": 18,
+      "zucker": 4.8,
+      "eiweiss": 1.2,
+      "fett": 0.3,
+      "ballaststoffe": 4.9
+    },
+    "stueckGewicht_g": 150,
+    "packung": {
+      "menge": 500,
+      "einheit": "g",
+      "bezeichnung": "Bund 500 g 500 g 500 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": null,
+    "quelle": "bls-orientiert",
+    "quelleDetail": "Schätzwert, an BLS/DGE-Tabellenwerten orientiert",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "austernpilze",
+    "name": "Austernpilze",
+    "abteilung": "Gemüse/Obst",
+    "je100g": {
+      "kcal": 33,
+      "kh": 6.1,
+      "zucker": 1.1,
+      "eiweiss": 3.3,
+      "fett": 0.4,
+      "ballaststoffe": 2.3
+    },
+    "packung": {
+      "menge": 250,
+      "einheit": "g",
+      "bezeichnung": "Packung 250 g 250 g 250 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": null,
+    "quelle": "bls-orientiert",
+    "quelleDetail": "Schätzwert, an BLS/DGE-Tabellenwerten orientiert",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "shiitake",
+    "name": "Shiitake",
+    "abteilung": "Gemüse/Obst",
+    "je100g": {
+      "kcal": 34,
+      "kh": 6.8,
+      "zucker": 2.4,
+      "eiweiss": 2.2,
+      "fett": 0.5,
+      "ballaststoffe": 2.5
+    },
+    "packung": {
+      "menge": 200,
+      "einheit": "g",
+      "bezeichnung": "Packung 200 g 200 g 200 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": null,
+    "quelle": "bls-orientiert",
+    "quelleDetail": "Schätzwert, an BLS/DGE-Tabellenwerten orientiert",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "bambus",
+    "name": "Bambussprossen",
+    "abteilung": "Gemüse/Obst",
+    "je100g": {
+      "kcal": 14,
+      "kh": 0.8,
+      "zucker": 0.6,
+      "eiweiss": 1.3,
+      "fett": 0.3,
+      "ballaststoffe": 1.9
+    },
+    "packung": {
+      "menge": 180,
+      "einheit": "g",
+      "bezeichnung": "Glas 200 g 180 g 180 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/4063367308826.jpg",
+    "quelle": "off-median:4063367308826,20103606,4311501351604,4337256067591,4061458006873,4063367308772,4061459842548,42300748,4020943130370,7610200011954",
+    "quelleDetail": "Median aus 15 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "okra",
+    "name": "Okra",
+    "abteilung": "Gemüse/Obst",
+    "je100g": {
+      "kcal": 33,
+      "kh": 7.5,
+      "zucker": 1.5,
+      "eiweiss": 1.9,
+      "fett": 0.2,
+      "ballaststoffe": 3.2
+    },
+    "packung": {
+      "menge": 500,
+      "einheit": "g",
+      "bezeichnung": "Packung 500 g 500 g 500 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": null,
+    "quelle": "bls-orientiert",
+    "quelleDetail": "Schätzwert, an BLS/DGE-Tabellenwerten orientiert",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "vollkornmehl",
+    "name": "Vollkornmehl (Weizen)",
+    "abteilung": "Trockenware",
+    "je100g": {
+      "kcal": 326,
+      "kh": 60.7,
+      "zucker": 0.7,
+      "eiweiss": 11,
+      "fett": 2.4,
+      "ballaststoffe": 10
+    },
+    "packung": {
+      "menge": 1000,
+      "einheit": "g",
+      "bezeichnung": "Packung 1 kg 1 kg 1 kg"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/4311501333808.jpg",
+    "quelle": "off-median:4311501333808,4061458011709,4388860415322,4388844241138,7610800017806,4270001279231,4270001279262,9100000090702,4058172329098,4000950101426",
+    "quelleDetail": "Median aus 15 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "roggenmehl",
+    "name": "Roggenmehl",
+    "abteilung": "Trockenware",
+    "je100g": {
+      "kcal": 329,
+      "kh": 67.9,
+      "zucker": 1.3,
+      "eiweiss": 8.2,
+      "fett": 1.3,
+      "ballaststoffe": 8.6
+    },
+    "packung": {
+      "menge": 1000,
+      "einheit": "g",
+      "bezeichnung": "Packung 1 kg 1 kg 1 kg"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/4311501333747.jpg",
+    "quelle": "off-median:4311501333747,4335896759760,4300175486309,4337256439510,4015637824024,4058172329036,4066447104417,4000406073147,4000462813053,4008791000069",
+    "quelleDetail": "Median aus 15 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "buchweizenmehl",
+    "name": "Buchweizenmehl",
+    "abteilung": "Trockenware",
+    "je100g": {
+      "kcal": 346,
+      "kh": 71,
+      "zucker": 0.4,
+      "eiweiss": 10.5,
+      "fett": 2.3,
+      "ballaststoffe": 3.7
+    },
+    "packung": {
+      "menge": 500,
+      "einheit": "g",
+      "bezeichnung": "Packung 500 g 500 g 500 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/4066447104431.jpg",
+    "quelle": "off-median:4066447104431,4104420246003,4058172329098,4006363104344,4015637822907,4104420142268,4104420226722,9100000442518,4000950100740,4305615677705",
+    "quelleDetail": "Median aus 14 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "maisgriess",
+    "name": "Maisgrieß/Polenta",
+    "abteilung": "Trockenware",
+    "je100g": {
+      "kcal": 344,
+      "kh": 74,
+      "zucker": 0.6,
+      "eiweiss": 7.7,
+      "fett": 1,
+      "ballaststoffe": 4
+    },
+    "packung": {
+      "menge": 500,
+      "einheit": "g",
+      "bezeichnung": "Packung 500 g 500 g 500 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/20122485.jpg",
+    "quelle": "off-median:20122485,4388860172225,4099200416038,7610100010316,4104420016569,4058172329111,7613269317258,4305615666822,4066447104806,4019339308103",
+    "quelleDetail": "Median aus 15 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "couscous",
+    "name": "Couscous (Vollkorn)",
+    "abteilung": "Trockenware",
+    "je100g": {
+      "kcal": 351,
+      "kh": 69.1,
+      "zucker": 2.3,
+      "eiweiss": 12,
+      "fett": 1.8,
+      "ballaststoffe": 3.5
+    },
+    "packung": {
+      "menge": 500,
+      "einheit": "g",
+      "bezeichnung": "Packung 500 g 500 g 500 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/4311501642467.jpg",
+    "quelle": "off-median:4311501642467,20223427,20899240,20757755,4388844146860,4099200014814,4337185072765,4337256182584,20770372,4337256526425",
+    "quelleDetail": "Median aus 15 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "quinoa",
+    "name": "Quinoa",
+    "abteilung": "Trockenware",
+    "je100g": {
+      "kcal": 359,
+      "kh": 62,
+      "zucker": 2.2,
+      "eiweiss": 13,
+      "fett": 5,
+      "ballaststoffe": 6.9
+    },
+    "packung": {
+      "menge": 400,
+      "einheit": "g",
+      "bezeichnung": "Packung 500 g 400 g 400 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/20137694.jpg",
+    "quelle": "off-median:20137694,4337256419116,4388844273290,3038359004445,4104420215313,4058172307065,7611654616825,7613312043158,4056489571230,4066447071580",
+    "quelleDetail": "Median aus 15 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "graupen",
+    "name": "Graupen/Gerste",
+    "abteilung": "Trockenware",
+    "je100g": {
+      "kcal": 347,
+      "kh": 71,
+      "zucker": 2.2,
+      "eiweiss": 9.9,
+      "fett": 1.4,
+      "ballaststoffe": 5
+    },
+    "packung": {
+      "menge": 500,
+      "einheit": "g",
+      "bezeichnung": "Packung 500 g 500 g 500 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/4008713712612.jpg",
+    "quelle": "off-median:4008713712612,4104420022287,4058172629266,4008713700534,4008258536018,4019339133101,4032549002296,7610849706846,7610200011473,4013847175028",
+    "quelleDetail": "Median aus 13 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "kichererbsen_trocken",
+    "name": "Kichererbsen (getrocknet)",
+    "abteilung": "Trockenware",
+    "je100g": {
+      "kcal": 360,
+      "kh": 50,
+      "zucker": 2.9,
+      "eiweiss": 19.5,
+      "fett": 6,
+      "ballaststoffe": 12.9
+    },
+    "packung": {
+      "menge": 500,
+      "einheit": "g",
+      "bezeichnung": "Packung 500 g 500 g 500 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/4061458064613.jpg",
+    "quelle": "off-median:4061458064613,4012200328705,4104420022683,8690804000072,7610809035559,4104420184220,4012200328903,4104420223974,4000286217099",
+    "quelleDetail": "Median aus 9 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "weisse_bohnen_trocken",
+    "name": "Weiße Bohnen (getrocknet)",
+    "abteilung": "Trockenware",
+    "je100g": {
+      "kcal": 333,
+      "kh": 60,
+      "zucker": 2.1,
+      "eiweiss": 23.4,
+      "fett": 0.8,
+      "ballaststoffe": 24.9
+    },
+    "packung": {
+      "menge": 500,
+      "einheit": "g",
+      "bezeichnung": "Packung 500 g 500 g 500 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/20057244.jpg",
+    "quelle": "bls-orientiert",
+    "quelleDetail": "Schätzwert, an BLS/DGE-Tabellenwerten orientiert; nur 1 passende(s) OFF-Produkt(e), zu wenig für Median",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "cashew",
+    "name": "Cashewkerne",
+    "abteilung": "Trockenware",
+    "je100g": {
+      "kcal": 602,
+      "kh": 22,
+      "zucker": 6.2,
+      "eiweiss": 20.5,
+      "fett": 47.6,
+      "ballaststoffe": 3.8
+    },
+    "packung": {
+      "menge": 200,
+      "einheit": "g",
+      "bezeichnung": "Packung 200 g 200 g 200 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/20267605.jpg",
+    "quelle": "off-median:20267605,40893532,4311501627150,4337185934858,4063367097676,4063367185397,4061462257018,4311501447512,4316268546560,4337185815270",
+    "quelleDetail": "Median aus 15 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "pistazie",
+    "name": "Pistazien",
+    "abteilung": "Trockenware",
+    "je100g": {
+      "kcal": 606,
+      "kh": 10.3,
+      "zucker": 6,
+      "eiweiss": 24,
+      "fett": 50,
+      "ballaststoffe": 9.9
+    },
+    "packung": {
+      "menge": 250,
+      "einheit": "g",
+      "bezeichnung": "Packung 200 g 250 g 250 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/20005719.jpg",
+    "quelle": "off-median:20005719,4311501628669,4063367366185,4337185603020,4056489805250,4337256571135,4063367143212,4063367395253,4063367097737,20133207",
+    "quelleDetail": "Median aus 15 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "kuerrbiskerne",
+    "name": "Kürbiskerne",
+    "abteilung": "Trockenware",
+    "je100g": {
+      "kcal": 590,
+      "kh": 2,
+      "zucker": 1.4,
+      "eiweiss": 36,
+      "fett": 47,
+      "ballaststoffe": 6.5
+    },
+    "packung": {
+      "menge": 200,
+      "einheit": "g",
+      "bezeichnung": "Packung 200 g 200 g 200 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/20707170.jpg",
+    "quelle": "off-median:20707170,4056489379195,4063367335051,4337185460203,4337185107429,4311501650271,4337185811920,4061458004558,4061461505202,4311501710227",
+    "quelleDetail": "Median aus 15 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "pinienkerne",
+    "name": "Pinienkerne",
+    "abteilung": "Trockenware",
+    "je100g": {
+      "kcal": 690,
+      "kh": 8.2,
+      "zucker": 3.4,
+      "eiweiss": 18,
+      "fett": 63,
+      "ballaststoffe": 3.9
+    },
+    "packung": {
+      "menge": 50,
+      "einheit": "g",
+      "bezeichnung": "Packung 100 g 50 g 50 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/4063367121357.jpg",
+    "quelle": "off-median:4063367121357,4311501627174,4337185460227,20168391,4388840219483,4061458020893,4388860614220,4337185107405,4061459458725,9100000825274",
+    "quelleDetail": "Median aus 15 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "sesam",
+    "name": "Sesam",
+    "abteilung": "Trockenware",
+    "je100g": {
+      "kcal": 596,
+      "kh": 6,
+      "zucker": 0.5,
+      "eiweiss": 21,
+      "fett": 53,
+      "ballaststoffe": 11.1
+    },
+    "packung": {
+      "menge": 100,
+      "einheit": "g",
+      "bezeichnung": "Packung 100 g 100 g 100 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/4066447148220.jpg",
+    "quelle": "off-median:4066447148220,4104420146426,4104420225015,4104420016903,5060194790465,4008258507025,9100000761497,4000417105004,5060194790472",
+    "quelleDetail": "Median aus 9 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "mohn",
+    "name": "Mohn",
+    "abteilung": "Trockenware",
+    "je100g": {
+      "kcal": 518,
+      "kh": 4.2,
+      "zucker": 0.5,
+      "eiweiss": 20.2,
+      "fett": 42,
+      "ballaststoffe": 20.8
+    },
+    "packung": {
+      "menge": 100,
+      "einheit": "g",
+      "bezeichnung": "Packung 100 g 100 g 100 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/4337256427777.jpg",
+    "quelle": "off-median:4337256427777,4022381032872,4250096908407,4260110085052,4010955364566,4048093241098,9006403011408,4019339427064,4008088000505,8594019389857",
+    "quelleDetail": "Median aus 15 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "tahin",
+    "name": "Tahin (Sesammus)",
+    "abteilung": "Trockenware",
+    "je100g": {
+      "kcal": 654,
+      "kh": 4.7,
+      "zucker": 0.7,
+      "eiweiss": 25.3,
+      "fett": 57,
+      "ballaststoffe": 8
+    },
+    "packung": {
+      "menge": 250,
+      "einheit": "g",
+      "bezeichnung": "Glas 250 g 250 g 250 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/4056489541813.jpg",
+    "quelle": "off-median:4056489541813,4063367154614,20840006,4311501671191,20110970,5411788037792,5281117012536,4104420177673,4058172513954,4305615820071",
+    "quelleDetail": "Median aus 15 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "pekannuss",
+    "name": "Pekannüsse",
+    "abteilung": "Trockenware",
+    "je100g": {
+      "kcal": 729,
+      "kh": 4.5,
+      "zucker": 3.3,
+      "eiweiss": 11,
+      "fett": 72,
+      "ballaststoffe": 9.7
+    },
+    "packung": {
+      "menge": 200,
+      "einheit": "g",
+      "bezeichnung": "Packung 200 g 200 g 200 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/4056489682677.jpg",
+    "quelle": "off-median:4056489682677,20202408,4063367117893,4337256403436,4099200122731,4260654786408,5400606990500,4044019150192,4008088200141,4058172930676",
+    "quelleDetail": "Median aus 14 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "ricotta",
+    "name": "Ricotta",
+    "abteilung": "Milchprodukte",
+    "je100g": {
+      "kcal": 150,
+      "kh": 4.2,
+      "zucker": 3.6,
+      "eiweiss": 9,
+      "fett": 11.5,
+      "ballaststoffe": 0
+    },
+    "packung": {
+      "menge": 250,
+      "einheit": "g",
+      "bezeichnung": "Becher 250 g 250 g 250 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/4311501747605.jpg",
+    "quelle": "off-median:4311501747605,4311501619810,4056489796404,8076809521543,8002710333111,8000430194012,4000915101126,9100000809939,8052879380242,8000407022119",
+    "quelleDetail": "Median aus 12 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "buttermilch",
+    "name": "Buttermilch",
+    "abteilung": "Milchprodukte",
+    "je100g": {
+      "kcal": 37,
+      "kh": 4,
+      "zucker": 4,
+      "eiweiss": 3.3,
+      "fett": 0.6,
+      "ballaststoffe": 0
+    },
+    "dichte": 1.03,
+    "packung": {
+      "menge": 500,
+      "einheit": "ml",
+      "bezeichnung": "Packung 500 ml 500 ml 500 ml"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/20990312.jpg",
+    "quelle": "off-median:20990312,4388860205985,4311596460359,4061458213714,4056489108351,4061458020114,22119155,4337256268783,4311501315729,4311501716755",
+    "quelleDetail": "Median aus 15 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "schweinefilet",
+    "name": "Schweinefilet (mager)",
+    "abteilung": "Fleisch/Fisch/Eier",
+    "je100g": {
+      "kcal": 105,
+      "kh": 0,
+      "zucker": 0,
+      "eiweiss": 22,
+      "fett": 2,
+      "ballaststoffe": 0
+    },
+    "packung": {
+      "menge": 400,
+      "einheit": "g",
+      "bezeichnung": "Packung 400 g 400 g 400 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/4388844104822.jpg",
+    "quelle": "bls-orientiert",
+    "quelleDetail": "Schätzwert, an BLS/DGE-Tabellenwerten orientiert; nur 1 passende(s) OFF-Produkt(e), zu wenig für Median",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "tofu",
+    "name": "Tofu (natur)",
+    "abteilung": "Fleisch/Fisch/Eier",
+    "je100g": {
+      "kcal": 137,
+      "kh": 0.8,
+      "zucker": 0.5,
+      "eiweiss": 15,
+      "fett": 8,
+      "ballaststoffe": 1
+    },
+    "packung": {
+      "menge": 400,
+      "einheit": "g",
+      "bezeichnung": "Packung 400 g 400 g 400 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/4056489442356.jpg",
+    "quelle": "off-median:4056489442356,4335896750729,4056489067566,4056489616191,4311501451076,4335896750163,4061458069816,4056489616214,4337256244794,4316268520997",
+    "quelleDetail": "Median aus 15 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "raeuchertofu",
+    "name": "Räuchertofu",
+    "abteilung": "Fleisch/Fisch/Eier",
+    "je100g": {
+      "kcal": 180,
+      "kh": 1.4,
+      "zucker": 0.6,
+      "eiweiss": 18,
+      "fett": 10,
+      "ballaststoffe": 1.1
+    },
+    "packung": {
+      "menge": 350,
+      "einheit": "g",
+      "bezeichnung": "Packung 200 g 350 g 350 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/26032832.jpg",
+    "quelle": "off-median:26032832,4061458219266,4056489488774,7061358819266,4311501704288,4337256109215,4335896750200,4337256250122,4056489616207,4388860031119",
+    "quelleDetail": "Median aus 15 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "sardine",
+    "name": "Sardinen (Dose)",
+    "abteilung": "Fleisch/Fisch/Eier",
+    "je100g": {
+      "kcal": 215,
+      "kh": 0.2,
+      "zucker": 0.2,
+      "eiweiss": 24,
+      "fett": 13,
+      "ballaststoffe": 0
+    },
+    "packung": {
+      "menge": 125,
+      "einheit": "g",
+      "bezeichnung": "Dose 125 g 125 g 125 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/4311596459360.jpg",
+    "quelle": "off-median:4311596459360,20301484,4099200011028,4337256101769,4311501761748,4337185456411,4388860432053,4099200011042,4337256083676,4099200011066",
+    "quelleDetail": "Median aus 15 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "kokosraspeln",
+    "name": "Kokosraspeln",
+    "abteilung": "Trockenware",
+    "je100g": {
+      "kcal": 652,
+      "kh": 7.7,
+      "zucker": 6.7,
+      "eiweiss": 6.7,
+      "fett": 61.7,
+      "ballaststoffe": 17.4
+    },
+    "packung": {
+      "menge": 200,
+      "einheit": "g",
+      "bezeichnung": "Packung 200 g 200 g 200 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/4056489104254.jpg",
+    "quelle": "off-median:4056489104254,4388840215348,4305615677743,4260335836620,4337256428286,9001466201049,9100000158327,9001466201087",
+    "quelleDetail": "Median aus 8 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "huhn_ganz",
+    "name": "Hähnchen (ganz)",
+    "abteilung": "Fleisch/Fisch/Eier",
+    "je100g": {
+      "kcal": 196,
+      "kh": 1.9,
+      "zucker": 0,
+      "eiweiss": 15,
+      "fett": 14,
+      "ballaststoffe": 0
+    },
+    "stueckGewicht_g": 700,
+    "essbarAnteil": 0.55,
+    "packung": {
+      "menge": 1300,
+      "einheit": "g",
+      "bezeichnung": "ganzes Hähnchen ca. 1,3 kg 1,3 kg"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/4008366008704.jpg",
+    "quelle": "off-median:4008366008704,4008560032291,8718114824758",
+    "quelleDetail": "Median aus 3 Open-Food-Facts-Produkten (Deutschland); zucker, ballaststoffe bls-orientiert geschätzt",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "muscheln",
+    "name": "Muscheln (ohne Schale gerechnet)",
+    "abteilung": "Tiefkühl",
+    "je100g": {
+      "kcal": 113,
+      "kh": 4.1,
+      "zucker": 0.5,
+      "eiweiss": 16.5,
+      "fett": 3.1,
+      "ballaststoffe": 0
+    },
+    "essbarAnteil": 0.4,
+    "packung": {
+      "menge": 1000,
+      "einheit": "g",
+      "bezeichnung": "Sack 1 kg 1 kg (mit Schale)"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/4067600001024.jpg",
+    "quelle": "off-median:4067600001024,4067600001017,29015917,4061458076876,4018344193001,4102670550000,4250073450929,4102670550703,4067600002205,9001458041431",
+    "quelleDetail": "Median aus 12 Open-Food-Facts-Produkten (Deutschland); ballaststoffe bls-orientiert geschätzt",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "tintenfisch",
+    "name": "Tintenfisch (Ring/Tuben)",
+    "abteilung": "Tiefkühl",
+    "je100g": {
+      "kcal": 88,
+      "kh": 3,
+      "zucker": 0,
+      "eiweiss": 14,
+      "fett": 1,
+      "ballaststoffe": 0
+    },
+    "packung": {
+      "menge": 500,
+      "einheit": "g",
+      "bezeichnung": "Packung 500 g 500 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/4056489702573.jpg",
+    "quelle": "off-median:4056489702573,5200251090804,4061459147995",
+    "quelleDetail": "Median aus 3 Open-Food-Facts-Produkten (Deutschland); ballaststoffe bls-orientiert geschätzt",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "gemuesemischung",
+    "name": "Gemüsemischung (TK)",
+    "abteilung": "Tiefkühl",
+    "je100g": {
+      "kcal": 39,
+      "kh": 4.1,
+      "zucker": 3.1,
+      "eiweiss": 2.1,
+      "fett": 0.5,
+      "ballaststoffe": 2.8
+    },
+    "packung": {
+      "menge": 750,
+      "einheit": "g",
+      "bezeichnung": "Beutel 750 g 750 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/20046958.jpg",
+    "quelle": "off-median:20046958,4337185814051,4056489123279,20141622,4061458011273,4063367097614,22113641,4104420112186,4008366883448,7613269273899",
+    "quelleDetail": "Median aus 15 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "erdnussbutter",
+    "name": "Erdnussbutter (ohne Zuckerzusatz)",
+    "abteilung": "Trockenware",
+    "je100g": {
+      "kcal": 618,
+      "kh": 15,
+      "zucker": 9.3,
+      "eiweiss": 25.9,
+      "fett": 49.6,
+      "ballaststoffe": 7.6
+    },
+    "packung": {
+      "menge": 350,
+      "einheit": "g",
+      "bezeichnung": "Glas 500 g 350 g"
+    },
+    "packungQuelle": "häufigste Füllmenge der OFF-Discounter-Treffer",
+    "bild": "bilder/produkte/4063367321276.jpg",
+    "quelle": "off-median:4063367321276,4311501672464,4311501685013,4311501685006,4063367321269,4388844213098,4311501016770,4063367154584,0037600106412,4056489259640",
+    "quelleDetail": "Median aus 15 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "sojamilch",
+    "name": "Sojamilch (ungesüßt)",
+    "abteilung": "Getränke",
+    "je100g": {
+      "kcal": 41,
+      "kh": 2.5,
+      "zucker": 2.3,
+      "eiweiss": 3.1,
+      "fett": 1.9,
+      "ballaststoffe": 0.5
+    },
+    "dichte": 1.03,
+    "packung": {
+      "menge": 1000,
+      "einheit": "ml",
+      "bezeichnung": "Tetra Pak 1 l 1 l"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/4056489466581.jpg",
+    "quelle": "off-median:4056489466581,4316268631037,4311501694121,4056489695370,20749880,4388844014923,4337256261210,4311501318423,4316268502511,23808409",
+    "quelleDetail": "Median aus 15 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "miso",
+    "name": "Miso (Sojabohnenpaste)",
+    "abteilung": "Konserven",
+    "je100g": {
+      "kcal": 168,
+      "kh": 18.1,
+      "zucker": 12.5,
+      "eiweiss": 11.1,
+      "fett": 5.3,
+      "ballaststoffe": 1.3
+    },
+    "packung": {
+      "menge": 200,
+      "einheit": "g",
+      "bezeichnung": "Becher 250 g 200 g"
+    },
+    "packungQuelle": "häufigste Füllmenge der OFF-Discounter-Treffer",
+    "bild": "bilder/produkte/4056489329237.jpg",
+    "quelle": "off-median:4056489329237,4056489329220,4056489918868,4061462026485,4061462026447,5060366570093,4902663012733,4901614501753,4316734081144,4902663008958",
+    "quelleDetail": "Median aus 15 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "pesto",
+    "name": "Pesto (Basilikum)",
+    "abteilung": "Konserven",
+    "je100g": {
+      "kcal": 417,
+      "kh": 6.8,
+      "zucker": 3.2,
+      "eiweiss": 5,
+      "fett": 42,
+      "ballaststoffe": 0.7
+    },
+    "packung": {
+      "menge": 190,
+      "einheit": "g",
+      "bezeichnung": "Glas 190 g 190 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/20469900.jpg",
+    "quelle": "off-median:20469900,4061458073318,4061463664495,20425555,4056489202974,4311501692912,4311501692851,4337256473699,4337256165860,4337256124300",
+    "quelleDetail": "Median aus 15 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "currypaste",
+    "name": "Currypaste (Thai)",
+    "abteilung": "Konserven",
+    "je100g": {
+      "kcal": 118,
+      "kh": 14.6,
+      "zucker": 6.3,
+      "eiweiss": 3.5,
+      "fett": 4.2,
+      "ballaststoffe": 4.1
+    },
+    "packung": {
+      "menge": 195,
+      "einheit": "g",
+      "bezeichnung": "Glas 200 g 195 g"
+    },
+    "packungQuelle": "häufigste Füllmenge der OFF-Discounter-Treffer",
+    "bild": "bilder/produkte/4056489550426.jpg",
+    "quelle": "off-median:4056489550426,4056489367130,42399964,4061458033084,4099200423982,4337256154819,4056489367147,4311501467695,4056489291169,4056489554721",
+    "quelleDetail": "Median aus 15 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "harissa",
+    "name": "Harissa (Chilipaste)",
+    "abteilung": "Konserven",
+    "je100g": {
+      "kcal": 171,
+      "kh": 9.9,
+      "zucker": 3.3,
+      "eiweiss": 4.4,
+      "fett": 11.5,
+      "ballaststoffe": 2.3
+    },
+    "packung": {
+      "menge": 200,
+      "einheit": "g",
+      "bezeichnung": "Glas 200 g 200 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/4337256717885.jpg",
+    "quelle": "off-median:4337256717885,6194049100013,4013200387945,4058172815065,4013200381202,8713734030169,5711953106743,4039057412876",
+    "quelleDetail": "Median aus 8 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "salsa",
+    "name": "Salsa (Tomaten-Chili-Sauce)",
+    "abteilung": "Konserven",
+    "je100g": {
+      "kcal": 45,
+      "kh": 8.7,
+      "zucker": 4.5,
+      "eiweiss": 1.2,
+      "fett": 0.5,
+      "ballaststoffe": 1.5
+    },
+    "packung": {
+      "menge": 300,
+      "einheit": "g",
+      "bezeichnung": "Glas 300 g 300 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": "bilder/produkte/4337185914249.jpg",
+    "quelle": "off-median:4337185914249,4337185914300,4311501492574,4337256164542,20108618,0046000283272,8018759000037,7613032747350,8410076421043,0046000283289",
+    "quelleDetail": "Median aus 15 Open-Food-Facts-Produkten (Deutschland)",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "orange",
+    "name": "Orange",
+    "abteilung": "Gemüse/Obst",
+    "je100g": {
+      "kcal": 47,
+      "kh": 11.8,
+      "zucker": 9.4,
+      "eiweiss": 0.9,
+      "fett": 0.1,
+      "ballaststoffe": 2.4
+    },
+    "stueckGewicht_g": 150,
+    "packung": {
+      "menge": 1000,
+      "einheit": "g",
+      "bezeichnung": "Netz 1 kg"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": null,
+    "quelle": "bls-orientiert",
+    "quelleDetail": "Schätzwert, an BLS/DGE-Tabellenwerten orientiert",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "mandarine",
+    "name": "Mandarine",
+    "abteilung": "Gemüse/Obst",
+    "je100g": {
+      "kcal": 53,
+      "kh": 13.3,
+      "zucker": 10.6,
+      "eiweiss": 0.8,
+      "fett": 0.3,
+      "ballaststoffe": 1.8
+    },
+    "stueckGewicht_g": 70,
+    "packung": {
+      "menge": 500,
+      "einheit": "g",
+      "bezeichnung": "Netz 500 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": null,
+    "quelle": "bls-orientiert",
+    "quelleDetail": "Schätzwert, an BLS/DGE-Tabellenwerten orientiert",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "pfirsich",
+    "name": "Pfirsich",
+    "abteilung": "Gemüse/Obst",
+    "je100g": {
+      "kcal": 39,
+      "kh": 9.5,
+      "zucker": 8.4,
+      "eiweiss": 0.9,
+      "fett": 0.3,
+      "ballaststoffe": 1.5
+    },
+    "stueckGewicht_g": 150,
+    "packung": {
+      "menge": 500,
+      "einheit": "g",
+      "bezeichnung": "Schale 500 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": null,
+    "quelle": "bls-orientiert",
+    "quelleDetail": "Schätzwert, an BLS/DGE-Tabellenwerten orientiert",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "aprikose",
+    "name": "Aprikose",
+    "abteilung": "Gemüse/Obst",
+    "je100g": {
+      "kcal": 48,
+      "kh": 11.1,
+      "zucker": 9.2,
+      "eiweiss": 1.4,
+      "fett": 0.4,
+      "ballaststoffe": 2
+    },
+    "stueckGewicht_g": 45,
+    "packung": {
+      "menge": 500,
+      "einheit": "g",
+      "bezeichnung": "Schale 500 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": null,
+    "quelle": "bls-orientiert",
+    "quelleDetail": "Schätzwert, an BLS/DGE-Tabellenwerten orientiert",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "pflaume",
+    "name": "Pflaume/Zwetschge",
+    "abteilung": "Gemüse/Obst",
+    "je100g": {
+      "kcal": 46,
+      "kh": 11.4,
+      "zucker": 9.9,
+      "eiweiss": 0.7,
+      "fett": 0.3,
+      "ballaststoffe": 1.4
+    },
+    "stueckGewicht_g": 70,
+    "packung": {
+      "menge": 500,
+      "einheit": "g",
+      "bezeichnung": "Schale 500 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": null,
+    "quelle": "bls-orientiert",
+    "quelleDetail": "Schätzwert, an BLS/DGE-Tabellenwerten orientiert",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "kirsche",
+    "name": "Kirsche",
+    "abteilung": "Gemüse/Obst",
+    "je100g": {
+      "kcal": 63,
+      "kh": 16,
+      "zucker": 12.8,
+      "eiweiss": 1.1,
+      "fett": 0.2,
+      "ballaststoffe": 2.1
+    },
+    "stueckGewicht_g": 8,
+    "packung": {
+      "menge": 500,
+      "einheit": "g",
+      "bezeichnung": "Schale 500 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": null,
+    "quelle": "bls-orientiert",
+    "quelleDetail": "Schätzwert, an BLS/DGE-Tabellenwerten orientiert",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "ananas",
+    "name": "Ananas",
+    "abteilung": "Gemüse/Obst",
+    "je100g": {
+      "kcal": 50,
+      "kh": 13.1,
+      "zucker": 9.9,
+      "eiweiss": 0.5,
+      "fett": 0.1,
+      "ballaststoffe": 1.4
+    },
+    "stueckGewicht_g": 1000,
+    "packung": {
+      "menge": 500,
+      "einheit": "g",
+      "bezeichnung": "Dose 500 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": null,
+    "quelle": "bls-orientiert",
+    "quelleDetail": "Schätzwert, an BLS/DGE-Tabellenwerten orientiert",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "birne",
+    "name": "Birne",
+    "abteilung": "Gemüse/Obst",
+    "je100g": {
+      "kcal": 57,
+      "kh": 15.2,
+      "zucker": 9.8,
+      "eiweiss": 0.4,
+      "fett": 0.1,
+      "ballaststoffe": 3.1
+    },
+    "stueckGewicht_g": 180,
+    "packung": {
+      "menge": 1000,
+      "einheit": "g",
+      "bezeichnung": "Netz 1 kg"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": null,
+    "quelle": "bls-orientiert",
+    "quelleDetail": "Schätzwert, an BLS/DGE-Tabellenwerten orientiert",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "rhabarber",
+    "name": "Rhabarber",
+    "abteilung": "Gemüse/Obst",
+    "je100g": {
+      "kcal": 21,
+      "kh": 4.5,
+      "zucker": 1.1,
+      "eiweiss": 0.9,
+      "fett": 0.2,
+      "ballaststoffe": 1.8
+    },
+    "packung": {
+      "menge": 500,
+      "einheit": "g",
+      "bezeichnung": "Bund 500 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": null,
+    "quelle": "bls-orientiert",
+    "quelleDetail": "Schätzwert, an BLS/DGE-Tabellenwerten orientiert",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "preiselbeeren",
+    "name": "Preiselbeeren",
+    "abteilung": "Gemüse/Obst",
+    "je100g": {
+      "kcal": 46,
+      "kh": 12.2,
+      "zucker": 4,
+      "eiweiss": 0.4,
+      "fett": 0.1,
+      "ballaststoffe": 4.3
+    },
+    "packung": {
+      "menge": 300,
+      "einheit": "g",
+      "bezeichnung": "Glas 300 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": null,
+    "quelle": "bls-orientiert",
+    "quelleDetail": "Schätzwert, an BLS/DGE-Tabellenwerten orientiert",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "limette",
+    "name": "Limette",
+    "abteilung": "Gemüse/Obst",
+    "je100g": {
+      "kcal": 30,
+      "kh": 10.5,
+      "zucker": 1.7,
+      "eiweiss": 0.7,
+      "fett": 0.2,
+      "ballaststoffe": 2.8
+    },
+    "stueckGewicht_g": 60,
+    "packung": {
+      "menge": 500,
+      "einheit": "g",
+      "bezeichnung": "Netz 500 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": null,
+    "quelle": "bls-orientiert",
+    "quelleDetail": "Schätzwert, an BLS/DGE-Tabellenwerten orientiert",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "kiwi",
+    "name": "Kiwi",
+    "abteilung": "Gemüse/Obst",
+    "je100g": {
+      "kcal": 61,
+      "kh": 14.7,
+      "zucker": 9,
+      "eiweiss": 1.1,
+      "fett": 0.5,
+      "ballaststoffe": 3
+    },
+    "stueckGewicht_g": 80,
+    "packung": {
+      "menge": 500,
+      "einheit": "g",
+      "bezeichnung": "Schale 500 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": null,
+    "quelle": "bls-orientiert",
+    "quelleDetail": "Schätzwert, an BLS/DGE-Tabellenwerten orientiert",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "honigmelone",
+    "name": "Honigmelone",
+    "abteilung": "Gemüse/Obst",
+    "je100g": {
+      "kcal": 34,
+      "kh": 8.2,
+      "zucker": 7.9,
+      "eiweiss": 0.8,
+      "fett": 0.2,
+      "ballaststoffe": 0.9
+    },
+    "stueckGewicht_g": 1000,
+    "packung": {
+      "menge": 1000,
+      "einheit": "g",
+      "bezeichnung": "Stück ca. 1 kg"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": null,
+    "quelle": "bls-orientiert",
+    "quelleDetail": "Schätzwert, an BLS/DGE-Tabellenwerten orientiert",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "steckruebe",
+    "name": "Steckrübe",
+    "abteilung": "Gemüse/Obst",
+    "je100g": {
+      "kcal": 32,
+      "kh": 7,
+      "zucker": 4.5,
+      "eiweiss": 1.2,
+      "fett": 0.2,
+      "ballaststoffe": 2
+    },
+    "stueckGewicht_g": 800,
+    "packung": {
+      "menge": 1000,
+      "einheit": "g",
+      "bezeichnung": "Stück ca. 800 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": null,
+    "quelle": "bls-orientiert",
+    "quelleDetail": "Schätzwert, an BLS/DGE-Tabellenwerten orientiert",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "artischocke",
+    "name": "Artischocke",
+    "abteilung": "Gemüse/Obst",
+    "je100g": {
+      "kcal": 47,
+      "kh": 10.5,
+      "zucker": 1,
+      "eiweiss": 3.3,
+      "fett": 0.2,
+      "ballaststoffe": 5.4
+    },
+    "stueckGewicht_g": 300,
+    "packung": {
+      "menge": 500,
+      "einheit": "g",
+      "bezeichnung": "Stück ca. 300 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": null,
+    "quelle": "bls-orientiert",
+    "quelleDetail": "Schätzwert, an BLS/DGE-Tabellenwerten orientiert",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "pak_choi",
+    "name": "Pak Choi",
+    "abteilung": "Gemüse/Obst",
+    "je100g": {
+      "kcal": 13,
+      "kh": 2.2,
+      "zucker": 1.2,
+      "eiweiss": 1.5,
+      "fett": 0.2,
+      "ballaststoffe": 1
+    },
+    "stueckGewicht_g": 300,
+    "packung": {
+      "menge": 500,
+      "einheit": "g",
+      "bezeichnung": "Bund 500 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": null,
+    "quelle": "bls-orientiert",
+    "quelleDetail": "Schätzwert, an BLS/DGE-Tabellenwerten orientiert",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "chinakohl",
+    "name": "Chinakohl",
+    "abteilung": "Gemüse/Obst",
+    "je100g": {
+      "kcal": 16,
+      "kh": 3.2,
+      "zucker": 1.2,
+      "eiweiss": 1.2,
+      "fett": 0.2,
+      "ballaststoffe": 1.2
+    },
+    "stueckGewicht_g": 1000,
+    "packung": {
+      "menge": 1000,
+      "einheit": "g",
+      "bezeichnung": "Kopf ca. 1 kg"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": null,
+    "quelle": "bls-orientiert",
+    "quelleDetail": "Schätzwert, an BLS/DGE-Tabellenwerten orientiert",
+    "stand": "2026-11-18"
+  },
+  {
+    "key": "mangold",
+    "name": "Mangold",
+    "abteilung": "Gemüse/Obst",
+    "je100g": {
+      "kcal": 19,
+      "kh": 3.7,
+      "zucker": 1.1,
+      "eiweiss": 1.8,
+      "fett": 0.2,
+      "ballaststoffe": 1.6
+    },
+    "packung": {
+      "menge": 500,
+      "einheit": "g",
+      "bezeichnung": "Bund 500 g"
+    },
+    "packungQuelle": "haushaltsübliche Größe (Schätzung)",
+    "bild": null,
+    "quelle": "bls-orientiert",
+    "quelleDetail": "Schätzwert, an BLS/DGE-Tabellenwerten orientiert",
+    "stand": "2026-11-18"
+  }
+]

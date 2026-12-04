@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spritze — Entwurf</title>
+<link rel="stylesheet" href="/mockups/spritze.css">
+</head>
+<body>
+  <h1>Spritze — Widget und Fenster</h1>
+  <p class="lead">Oben drei Kachel-Varianten, darunter zwei Fassungen beim Antippen. Beispielwerte: GLP-1 0,5 mg wöchentlich, alternativ Insulin 12 IE täglich.</p>
+
+  <p class="label">Kacheln</p>
+  <div class="reihe">
+    <div>
+      <p class="label">A — schlank</p>
+      <div class="kachel">
+        <div class="kopf"><span class="sym">💉</span><h2>Spritze</h2></div>
+        <div class="wert">0,5<small>mg</small></div>
+        <p class="zusatz">Semaglutid · <b>Do, 21.11.</b></p>
+      </div>
+    </div>
+
+    <div>
+      <p class="label">B — mit nächster Dosis</p>
+      <div class="kachel">
+        <div class="kopf"><span class="sym">💉</span><h2>Spritze</h2></div>
+        <div class="wert">0,5<small>mg</small></div>
+        <p class="zusatz">nächste Dosis in <b class="gut">3 Tagen</b></p>
+        <div class="balken"><i style="width:57%"></i></div>
+        <p class="zusatz">Woche 4 von 7 seit Start</p>
+      </div>
+    </div>
+
+    <div>
+      <p class="label">C — Verlauf</p>
+      <div class="kachel">
+        <div class="kopf"><span class="sym">💉</span><h2>Spritze</h2></div>
+        <div class="wert">12<small>IE</small></div>
+        <ul class="mini">
+          <li><span>21.11.</span><strong>0,5 mg</strong></li>
+          <li><span>14.11.</span><strong>0,5 mg</strong></li>
+          <li><span>07.11.</span><strong>0,25 mg</strong></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <p class="label label-abstand">Beim Antippen — vier Varianten</p>
+  <div class="reihe zwei">
+
+    <div>
+      <p class="label">1 — Formular oben, Liste unten</p>
+      <div class="fenster">
+        <h2>Spritze</h2>
+        <p class="sub">Letzte Dosis: 0,5 mg am 21.11.2026</p>
+
+        <div class="zwei-spalten">
+          <div class="feld"><label>Präparat</label>
+            <select><option>Semaglutid (GLP-1)</option><option>Tirzepatid (GLP-1)</option><option>Insulin</option></select></div>
+          <div class="feld"><label>Rhythmus</label>
+            <select><option>wöchentlich</option><option>täglich</option></select></div>
+        </div>
+        <div class="zwei-spalten">
+          <div class="feld"><label>Dosis</label><input type="text" value="0,5"></div>
+          <div class="feld"><label>Einheit</label><select><option>mg</option><option>IE</option></select></div>
+        </div>
+        <div class="feld"><label>Datum</label><input type="date" value="2026-11-21"></div>
+
+        <ul class="liste">
+          <li><span class="datum">21.11.</span><span class="was">Semaglutid</span><span class="dosis">0,5 mg</span><span class="weg">✕</span></li>
+          <li><span class="datum">14.11.</span><span class="was">Semaglutid</span><span class="dosis">0,5 mg</span><span class="weg">✕</span></li>
+          <li class="neu">+ Eintrag</li>
+        </ul>
+        <div class="aktionen"><button class="btn sek">Schließen</button><button class="btn">Speichern</button></div>
+      </div>
+    </div>
+
+    <div>
+      <p class="label">2 — Kopf mittig, große Karte</p>
+      <div class="fenster kopf-mitte">
+        <span class="sym gross" aria-hidden="true">💉</span>
+        <h2>Spritze</h2>
+        <p class="sub">0,5 mg · nächste Dosis in 3 Tagen</p>
+        <div class="balken"><i class="gruen" style="width:57%"></i></div>
+        <p class="zusatz">Semaglutid · wöchentlich · seit 21.11.</p>
+
+        <div class="zwei-spalten" style="margin-top:14px">
+          <div class="feld"><label>Dosis</label><input type="text" value="0,5"></div>
+          <div class="feld"><label>Datum</label><input type="date" value="2026-11-21"></div>
+        </div>
+
+        <ul class="liste">
+          <li><span class="datum">21.11.</span><span class="was">Semaglutid</span><span class="dosis">0,5 mg</span><span class="weg">✕</span></li>
+          <li><span class="datum">14.11.</span><span class="was">Semaglutid</span><span class="dosis">0,5 mg</span><span class="weg">✕</span></li>
+          <li class="neu">+ Eintrag</li>
+        </ul>
+        <div class="aktionen"><button class="btn sek">Schließen</button><button class="btn">Speichern</button></div>
+      </div>
+    </div>
+
+    <div>
+      <p class="label">3 — Reiter: Eintragen und Verlauf</p>
+      <div class="fenster">
+        <div class="reiter">
+          <button class="an">Eintragen</button>
+          <button>Verlauf</button>
+          <span class="reiter-aus"></span>
+        </div>
+        <div class="zwei-spalten">
+          <div class="feld"><label>Präparat</label>
+            <select><option>Semaglutid (GLP-1)</option><option>Insulin</option></select></div>
+          <div class="feld"><label>Rhythmus</label>
+            <select><option>wöchentlich</option><option>täglich</option></select></div>
+        </div>
+        <div class="zwei-spalten">
+          <div class="feld"><label>Dosis</label><input type="text" value="0,5"></div>
+          <div class="feld"><label>Einheit</label><select><option>mg</option><option>IE</option></select></div>
+        </div>
+        <div class="feld"><label>Datum</label><input type="date" value="2026-11-21"></div>
+        <div class="feld"><label>Kommentar (optional)</label><input type="text" placeholder="z. B. Bauch links"></div>
+        <div class="aktionen"><button class="btn sek">Schließen</button><button class="btn">Speichern</button></div>
+      </div>
+    </div>
+
+    <div>
+      <p class="label">4 — Einstellungen als Zeilen</p>
+      <div class="fenster">
+        <h2>Spritze</h2>
+        <p class="sub">Voreinstellung gilt für alle Einträge</p>
+
+        <div class="zeile"><span>Präparat</span><strong>Semaglutid</strong><em>›</em></div>
+        <div class="zeile"><span>Rhythmus</span><strong>wöchentlich</strong><em>›</em></div>
+        <div class="zeile"><span>Letzte Dosis</span><strong>0,5 mg · 21.11.</strong><em>›</em></div>
+
+        <p class="label" style="margin-top:16px">Einträge</p>
+        <ul class="liste">
+          <li><span class="datum">21.11.</span><span class="was">Semaglutid</span><span class="dosis">0,5 mg</span><span class="weg">✕</span></li>
+          <li><span class="datum">14.11.</span><span class="was">Semaglutid</span><span class="dosis">0,5 mg</span><span class="weg">✕</span></li>
+          <li class="neu">+ Eintrag</li>
+        </ul>
+        <div class="aktionen"><button class="btn sek">Schließen</button><button class="btn">Speichern</button></div>
+      </div>
+    </div>
+
+  </div>
+</body>
+</html>

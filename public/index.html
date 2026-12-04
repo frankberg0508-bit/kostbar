@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0f1013">
+<meta name="color-scheme" content="dark">
+<meta name="description" content="Kostbar – dein Ernährungs- und Gesundheitstagebuch: Mahlzeiten, Kalorien, Makros, Wasser, Gewicht, Blutzucker und Aktivität übersichtlich an einem Ort.">
+<meta property="og:title" content="Kostbar">
+<meta property="og:description" content="Ernährungs- und Gesundheitstagebuch für Mahlzeiten, Kalorien, Makros, Wasser, Gewicht, Blutzucker und Aktivität.">
+<meta property="og:image" content="https://beispiel.de/icon-512.png?v=kostbar-134">
+<meta property="og:type" content="website">
+<link rel="manifest" href="/manifest.webmanifest?v=kostbar-134">
+<link rel="icon" href="/icon-192.png?v=kostbar-134" type="image/png">
+<link rel="apple-touch-icon" href="/icon-192.png?v=kostbar-134">
+<style id="kostbar-startstil">
+#kostbar-start {
+  position: fixed;
+  inset: 0;
+  z-index: 2147483647;
+  display: grid;
+  place-items: center;
+  background: #0f1013;
+  color: #ececf0;
+  font: 500 1rem/1.4 system-ui, sans-serif;
+  transition: opacity 220ms ease;
+}
+#kostbar-start[data-fertig] { opacity: 0; pointer-events: none; }
+.kostbar-start-inhalt {
+  display: grid;
+  justify-items: center;
+  gap: 1.15rem;
+  opacity: 0;
+  animation: kostbar-start-sichtbar 140ms ease 240ms forwards;
+}
+.kostbar-start-marke {
+  position: relative;
+  width: 7rem;
+  height: 7rem;
+  display: grid;
+  place-items: center;
+}
+.kostbar-start-marke::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border: 2px solid #2b403c;
+  border-radius: 50%;
+  border-top-color: #64e5b3;
+  border-right-color: #64e5b3;
+  animation: kostbar-start-drehen 1050ms linear infinite;
+}
+.kostbar-start-marke img {
+  display: block;
+  width: 4.65rem;
+  height: 4.65rem;
+  border-radius: 1.1rem;
+  animation: kostbar-start-puls 1700ms ease-in-out infinite;
+}
+.kostbar-start-inhalt p { margin: 0; color: #a9abb4; }
+@keyframes kostbar-start-sichtbar { to { opacity: 1; } }
+@keyframes kostbar-start-drehen { to { transform: rotate(1turn); } }
+@keyframes kostbar-start-puls { 0%, 100% { transform: scale(.96); } 50% { transform: scale(1.04); } }
+@media (prefers-reduced-motion: reduce) {
+  #kostbar-start { transition: none; }
+  .kostbar-start-inhalt { animation-duration: 1ms; }
+  .kostbar-start-marke::before, .kostbar-start-marke img { animation: none; }
+}
+</style>
+<script id="kostbar-startskript">
+(() => {
+  const stil = 'link[data-kostbar-start-stil]';
+  const stilFertig = event => {
+    if (event.target.matches?.(stil)) event.target.media = 'all';
+  };
+  document.addEventListener('load', stilFertig, true);
+  document.addEventListener('error', event => {
+    stilFertig(event);
+    if (event.target.id === 'kostbar-app-skript') {
+      document.getElementById('main').textContent = 'Kostbar konnte nicht geladen werden.';
+      window.kostbarStartFertig();
+    }
+  }, true);
+
+  window.kostbarStartFertig = async () => {
+    const start = document.getElementById('kostbar-start');
+    if (!start || start.hasAttribute('data-fertig')) return;
+    await Promise.all([...document.querySelectorAll(stil)].map(link => {
+      if (link.media === 'all') return;
+      return new Promise(resolve => {
+        link.addEventListener('load', resolve, { once: true });
+        link.addEventListener('error', resolve, { once: true });
+      });
+    }));
+    await new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve)));
+    if (start.hasAttribute('data-fertig')) return;
+    if (Number(getComputedStyle(start.firstElementChild).opacity) === 0 ||
+        matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      start.remove();
+      return;
+    }
+    start.setAttribute('data-fertig', '');
+    start.setAttribute('aria-hidden', 'true');
+    start.addEventListener('transitionend', () => start.remove(), { once: true });
+  };
+})();
+</script>
+<link rel="stylesheet" href="/kospa/style.css?v=kostbar-134" media="print" data-kostbar-start-stil>
+<link rel="stylesheet" href="/components/kopfzeile/styles.css?v=kostbar-134" media="print" data-kostbar-start-stil>
+<link rel="stylesheet" href="/components/karte/styles.css?v=kostbar-134" media="print" data-kostbar-start-stil>
+<link rel="stylesheet" href="/kospa/nutrition-view.css?v=kostbar-134" media="print" data-kostbar-start-stil>
+<link rel="stylesheet" href="/components/markdown/styles.css?v=kostbar-134" media="print" data-kostbar-start-stil>
+<link rel="stylesheet" href="/kospa/swipe-view.css?v=kostbar-134" media="print" data-kostbar-start-stil>
+<link rel="stylesheet" href="/kospa/photo-capture.css?v=kostbar-134" media="print" data-kostbar-start-stil>
+<link rel="stylesheet" href="/recht.css?v=kostbar-134" media="print" data-kostbar-start-stil>
+<link rel="stylesheet" href="/kospa/heute.css?v=kostbar-134" media="print" data-kostbar-start-stil>
+<link rel="stylesheet" href="/kospa/orb.css?v=kostbar-134" media="print" data-kostbar-start-stil>
+<link rel="stylesheet" href="/kospa/wizard.css?v=kostbar-134" media="print" data-kostbar-start-stil>
+<link rel="stylesheet" href="/components/tab-leiste/styles.css?v=kostbar-134" media="print" data-kostbar-start-stil>
+<link rel="stylesheet" href="/kospa/darstellung.css?v=kostbar-134" media="print" data-kostbar-start-stil>
+<link rel="stylesheet" href="/dialog-viewport.css?v=kostbar-134" media="print" data-kostbar-start-stil>
+<link rel="stylesheet" href="/profil-zentrale.css?v=kostbar-134" media="print" data-kostbar-start-stil>
+<title>Kostbar</title>
+</head>
+<body class="heute-theme">
+<!-- kostbar-start-anfang -->
+<div id="kostbar-start" role="status" aria-live="polite">
+  <div class="kostbar-start-inhalt">
+    <div class="kostbar-start-marke" aria-hidden="true"><img src="icon-192.png" width="75" height="75" alt=""></div>
+    <p>lädt…</p>
+  </div>
+</div>
+<!-- kostbar-start-ende -->
+<header>
+  <div class="mark" aria-label="Kostbar – Ernährung und Planung">
+    <img class="logo" src="/logo.svg" alt="" width="52" height="52">
+    <div class="mark-copy"><h1>Kostbar</h1><span class="sub">Planen, essen, verstehen</span></div>
+  </div>
+</header>
+<main id="main"></main>
+<p id="offline-status" class="meta" role="status" hidden></p>
+<nav data-component="tab-leiste" aria-label="Hauptmenü"></nav>
+<script src="/android/bootstrap.js"></script>
+<script src="/dialog-viewport.js?v=kostbar-134"></script>
+<script type="module" src="/wizard.js?v=kostbar-134"></script>
+<script src="/impressum.js" defer></script>
+<script src="/recht.js?v=kostbar-134" defer></script>
+<script id="kostbar-app-skript" type="module" src="/app.js?v=kostbar-134"></script>
+</body>
+</html>

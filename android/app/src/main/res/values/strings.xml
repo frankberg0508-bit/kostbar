@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Kostbar</string>
+    <string name="title_activity_main">Kostbar</string>
+    <string name="package_name">de.kostbar.app</string>
+    <string name="custom_url_scheme">de.kostbar.app</string>
+    <string name="widget_name">Kostbar Tagesbilanz</string>
+    <string name="widget_description">Tagesbilanz mit Kalorienring und Wasser-Schnelleintrag</string>
+    <string name="widget_wasser">WASSER</string>
+    <string name="widget_bitte_app">Bitte App öffnen</string>
+    <string name="widget_protein">Eiweiß</string>
+    <string name="widget_fiber">Ballaststoffe</string>
+    <string name="widget_fat">Fett</string>
+    <string name="widget_carbs">Kohlenhydrate</string>
+    <string name="widget_salt">Salz</string>
+    <string name="widget_wasser_label">Wasser</string>
+    <string name="widget_zone_plus">250 Milliliter Wasser hinzufügen</string>
+    <string name="widget_zone_minus">250 Milliliter Wasser abziehen</string>
+    <string name="widget_zone_mitte">Kostbar öffnen</string>
+    <string name="widget_name_kompakt">Kostbar kompakt</string>
+</resources>

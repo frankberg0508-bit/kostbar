@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anima — Einstellungen (Mockup)</title>
+<link rel="stylesheet" href="einstellungen.css">
+</head>
+<body>
+<div class="backdrop"></div>
+<section class="modal" role="dialog" aria-label="Einstellungen">
+  <header class="head">
+    <div>
+      <h1>Einstellungen</h1>
+      <p>Agenten, Stimme, Darstellung, Chat und Gruppen</p>
+    </div>
+    <button class="close" type="button" aria-label="Schließen">✕</button>
+  </header>
+
+  <nav class="tabs" role="tablist" aria-label="Unterbereiche">
+    <button class="tab" role="tab" aria-selected="true"  data-tab="models">Modelle &amp; Agent</button>
+    <button class="tab" role="tab" data-tab="voice">Sprache &amp; Stimme</button>
+    <button class="tab" role="tab" data-tab="look">Darstellung &amp; Figur</button>
+    <button class="tab" role="tab" data-tab="chat">Chat &amp; Design</button>
+    <button class="tab" role="tab" data-tab="groups">Multi-Chat &amp; Gruppen</button>
+    <button class="tab" role="tab" data-tab="all">Alle</button>
+  </nav>
+
+  <div class="body">
+
+    <div class="page is-active" data-page="models">
+      <div class="card">
+        <div class="card-head"><div class="icon">🤖</div><div><strong>Aktiver Agent &amp; Kasten</strong><small>Schnellauswahl für das aktuelle Gespräch</small></div></div>
+        <div class="field"><label for="a1">Agent</label>
+          <select id="a1"><option>Jonny</option><option>claudi</option><option>Kostbar</option><option>Open Web</option></select></div>
+        <div class="row"><button class="btn wide">🛠 Agenten anlegen &amp; verwalten → Entwicklung</button></div>
+        <div class="field"><label for="a2">Kästchen (enge Schleife)</label>
+          <select id="a2" disabled><option>Codex · OpenAI / GPT-Abo</option><option>Claude Code · Anthropic-Abo &amp; Ollama Cloud</option><option>Pi · Ollama Cloud &amp; Lokal – noch nicht eingerichtet</option><option>Antigravity · agy CLI &amp; Gemini – noch nicht eingerichtet</option></select></div>
+        <p class="hint">Das Kästchen wird bei der Anlage eines Agenten festgelegt.</p>
+        <div class="field"><label for="a3">Modell</label>
+          <select id="a3"><option>gpt-6.1-sol</option><option>deepseek-v4.1-flash:1017</option><option>gemma4:31b</option><option>claude-opus</option></select></div>
+      </div>
+
+      <div class="card">
+        <div class="card-head"><div class="icon">🧩</div><div><strong>Werkzeuge</strong><small>Was der Agent in diesem Gespräch darf</small></div></div>
+        <div class="grid2">
+          <div class="field"><label for="a4">Werkzeugprofil</label>
+            <select id="a4"><option>Standard</option><option>Vollzugriff</option><option>Nur Lesen</option></select></div>
+          <div class="field"><label for="a5">Werkbank</label>
+            <select id="a5"><option>Rechts</option><option>Links</option><option>Aus</option></select></div>
+        </div>
+        <div class="row"><button class="btn">✎ Kästchen &amp; Werkzeuge</button><button class="btn prim">＋ Neuer Agent</button></div>
+      </div>
+
+      <div class="card">
+        <div class="card-head"><div class="icon">🗑</div><div><strong>Gefahrenzone</strong><small>Entfernt den gewählten Agenten</small></div></div>
+        <div class="row"><button class="btn danger wide">Gewählten Agent entfernen</button></div>
+      </div>
+    </div>
+
+    <div class="page" data-page="voice">
+      <div class="card">
+        <div class="card-head"><div class="icon">🎙</div><div><strong>Stimme</strong><small>Spracheingabe und Sprachausgabe</small></div></div>
+        <div class="grid2">
+          <div class="field"><label for="v1">Stimme</label>
+            <select id="v1"><option>Standard</option><option>Warm</option><option>Ruhig</option><option>Klar</option></select></div>
+          <div class="field"><label for="v2">Tempo</label>
+            <select id="v2"><option>Normal</option><option>Langsam</option><option>Schnell</option></select></div>
+        </div>
+        <div class="switch"><div><span>Sprachausgabe</span><small>Antworten vorlesen</small></div><button class="tgl" aria-pressed="true"></button></div>
+        <div class="switch"><div><span>Wort-für-Wort</span><small>Text erscheint beim Sprechen</small></div><button class="tgl" aria-pressed="false"></button></div>
+        <div class="switch"><div><span>Mikrofon nur auf einem Gerät</span><small>Verhindert gleichzeitiges Zuhören</small></div><button class="tgl" aria-pressed="true"></button></div>
+      </div>
+    </div>
+
+    <div class="page" data-page="look">
+      <div class="card">
+        <div class="card-head"><div class="icon">🧍</div><div><strong>Figur</strong><small>Optik und Gelesen-Feedback</small></div></div>
+        <div class="field"><label for="l1">Geschlecht</label>
+          <select id="l1"><option>Männlich · Blau</option><option>Weiblich · Rosa</option></select></div>
+        <div class="field"><label for="l2">Avatar</label>
+          <select id="l2"><option>Jonny (Hologramm)</option><option>Joy</option><option>Roboter</option></select></div>
+        <div class="field"><label for="l3">Animation</label>
+          <select id="l3"><option>Dezent</option><option>Lebhaft</option><option>Ruhig</option></select></div>
+      </div>
+    </div>
+
+    <div class="page" data-page="chat">
+      <div class="card">
+        <div class="card-head"><div class="icon">💬</div><div><strong>Chat &amp; Design</strong><small>Aussehen und Verhalten der Unterhaltung</small></div></div>
+        <div class="grid2">
+          <div class="field"><label for="c1">Design</label>
+            <select id="c1"><option>Dunkel · Anima</option><option>Dunkel · Kontrast</option><option>Hell</option></select></div>
+          <div class="field"><label for="c2">Schriftgröße</label>
+            <select id="c2"><option>Normal</option><option>Groß</option><option>Klein</option></select></div>
+        </div>
+        <div class="switch"><div><span>Zeitstempel anzeigen</span></div><button class="tgl" aria-pressed="false"></button></div>
+        <div class="switch"><div><span>Tool-Schritte einblenden</span><small>Zeigt, was der Agent gerade tut</small></div><button class="tgl" aria-pressed="true"></button></div>
+        <div class="switch"><div><span>Verdichtungshinweis</span><small>Meldet, wenn der Verlauf zusammengefasst wird</small></div><button class="tgl" aria-pressed="true"></button></div>
+      </div>
+    </div>
+
+    <div class="page" data-page="groups">
+      <div class="card">
+        <div class="card-head"><div class="icon">👥</div><div><strong>Multi-Chat &amp; Gruppen</strong><small>Mehrere Agenten in einem Gespräch</small></div></div>
+        <div class="field"><label for="g1">Standard für neue Chats</label>
+          <select id="g1"><option>Einzelchat</option><option>Gruppe</option></select></div>
+        <div class="field"><label for="g2">Rundenlimit</label>
+          <select id="g2"><option>3 Runden</option><option>5 Runden</option><option>Unbegrenzt</option></select></div>
+        <div class="switch"><div><span>Agenten sehen sich gegenseitig</span><small>Sonst antwortet nur der aktive Agent</small></div><button class="tgl" aria-pressed="true"></button></div>
+        <div class="row"><button class="btn prim wide">＋ Gruppe anlegen</button></div>
+      </div>
+    </div>
+
+    <div class="page" data-page="all">
+      <div class="card"><div class="card-head"><div class="icon">📋</div><div><strong>Alle Einstellungen</strong><small>Flache Liste, gruppiert nach Bereich</small></div></div>
+        <div class="field"><label for="x1">Agent</label><select id="x1"><option>Jonny</option><option>claudi</option></select></div>
+        <div class="field"><label for="x2">Stimme</label><select id="x2"><option>Standard</option><option>Warm</option></select></div>
+        <div class="field"><label for="x3">Design</label><select id="x3"><option>Dunkel · Anima</option><option>Hell</option></select></div>
+        <div class="field"><label for="x4">Gruppen-Standard</label><select id="x4"><option>Einzelchat</option><option>Gruppe</option></select></div>
+      </div>
+    </div>
+
+  </div>
+
+  <footer class="foot">
+    <button class="btn">Zurücksetzen</button>
+    <button class="btn prim">Speichern</button>
+  </footer>
+</section>
+
+<script src="einstellungen.js"></script>
+</body>
+</html>

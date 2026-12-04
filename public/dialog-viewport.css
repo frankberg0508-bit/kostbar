@@ -1,0 +1,57 @@
+/* Das gleiche sichtbare Rechteck gilt für alle offenen und verschachtelten Dialoge. */
+body.heute-theme dialog[open] {
+  position: fixed;
+  inset: var(--dialog-oben, 0px) var(--dialog-rechts, 0px) var(--dialog-unten, 0px) var(--dialog-links, 0px);
+  max-width: calc(var(--dialog-breite, 100vw) - 1rem);
+  max-height: calc(var(--dialog-hoehe, 100dvh) - 1rem);
+  margin: auto;
+  overscroll-behavior: contain;
+}
+
+body.heute-theme dialog.kb-wizard[open] {
+  border-radius: var(--radius, 1.5rem);
+}
+
+body.heute-theme dialog.wf-dialog[open] .wf {
+  max-height: calc(var(--dialog-hoehe, 100dvh) - 2rem);
+}
+
+body.heute-theme dialog[open] .produkt-form {
+  max-height: calc(var(--dialog-hoehe, 100dvh) - 2.5rem);
+}
+
+body.heute-theme dialog.ki-kamera-dialog[open] .ki-kamera {
+  max-height: calc(var(--dialog-hoehe, 100dvh) - 3.2rem);
+}
+
+body.heute-theme dialog.ki-kamera-dialog[open] .ki-kamera-video {
+  max-height: calc(var(--dialog-hoehe, 100dvh) - 9.5rem);
+}
+
+/* Der Verlauf gibt Platz frei, während die Eingabeleiste am sichtbaren unteren Rand bleibt. */
+body.heute-theme dialog.ki-chat-dialog[open] {
+  height: calc(var(--dialog-hoehe, 100dvh) - 1rem);
+  overflow: hidden;
+}
+
+body.heute-theme .ki-chat-dialog .ki-chat {
+  height: 100%;
+  min-height: 0;
+}
+
+body.heute-theme .ki-chat-dialog .ki-chat-verlauf {
+  min-height: 0;
+  max-height: none;
+}
+
+body.heute-theme .ki-chat-dialog :is(.ki-chat-kopf, .ki-chat-intro, .ki-chat-fuss) {
+  flex-shrink: 0;
+}
+
+body.heute-theme .ki-chat-dialog .ki-chat-fuss {
+  margin-top: auto;
+}
+
+body.heute-theme .ki-chat-dialog :is(.ki-chat-anhaenge, .ki-chat-datei-hinweis):empty {
+  display: none;
+}

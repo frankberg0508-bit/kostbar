@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tagesjournal — Varianten 3</title>
+<link rel="stylesheet" href="/mockups/tagesjournal.css?v=11">
+</head>
+<body>
+  <h1>Tagesjournal — Notiz vorn, Blutzucker daneben</h1>
+  <p class="lead">Einspaltig wie jetzt, darunter die breite Fassung über zwei Spalten. Beispieldaten.</p>
+
+  <p class="label">1 — schmale Kachel (heute)</p>
+  <div class="reihe">
+    <div class="kachel">
+      <div class="kopf"><span class="sym">📖</span><h2>Tagesjournal</h2></div>
+      <p class="zitat">„nach dem Sport gut vertragen"</p>
+      <div class="fuss-zeile">
+        <span class="bzpille">BZ 112 <span>09:12</span></span>
+        <span class="leise">3 Messungen</span>
+      </div>
+    </div>
+
+    <div class="kachel">
+      <div class="kopf"><span class="sym">📖</span><h2>Tagesjournal</h2></div>
+      <div class="zwei">
+        <div>
+          <span class="mini-label">Notiz</span>
+          <p class="notiz-kurz">nach dem Sport gut vertragen, abends noch Hunger gehabt</p>
+        </div>
+        <div class="rechts">
+          <span class="mini-label">Blutzucker</span>
+          <strong class="mittel">112</strong><span class="einheit">mg/dl</span>
+          <p class="zeile leise">09:12 · nüchtern</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <p class="label abstand">2 — breite Kachel über zwei Spalten</p>
+  <div class="breit">
+    <div class="kachel weit">
+      <div class="kopf"><span class="sym">📖</span><h2>Tagesjournal</h2><span class="rechts-leise">25. November</span></div>
+      <div class="weit-grid">
+        <div class="notiz-fach">
+          <span class="mini-label">Notiz</span>
+          <p class="zitat">„nach dem Sport gut vertragen, abends noch Hunger gehabt"</p>
+        </div>
+        <div class="fach">
+          <span class="mini-label">Blutzucker</span>
+          <strong class="mittel">112</strong><span class="einheit">mg/dl</span>
+          <p class="zeile leise">3 Messungen · zuletzt 138</p>
+        </div>
+        <div class="fach leer">
+          <span class="mini-label">Platz für später</span>
+          <p class="zeile leise">Stimmung, Wasser, Fastenzeit …</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <p class="label abstand">3 — breit, Notiz oben über die ganze Breite</p>
+  <div class="breit">
+    <div class="kachel weit">
+      <div class="kopf"><span class="sym">📖</span><h2>Tagesjournal</h2><span class="rechts-leise">25. November</span></div>
+      <p class="zitat gross-zitat">„nach dem Sport gut vertragen, abends noch Hunger gehabt"</p>
+      <div class="streifen">
+        <div><span class="mini-label">Blutzucker</span><strong>112 <small>mg/dl</small></strong><span class="leise">3 Messungen · zuletzt 138</span></div>
+        <div><span class="mini-label">Notiz</span><strong>1</strong><span class="leise">Eintrag</span></div>
+      </div>
+    </div>
+  </div>
+
+  <p class="label abstand">Fenster beim Antippen — Bereiche mit Schalter</p>
+  <div class="fenster" id="journal-fenster">
+    <div class="tabs" role="tablist">
+      <button class="tab an" data-bereich="notiz">Notiz</button>
+      <button class="tab" data-bereich="blutzucker">Blutzucker</button>
+      <label class="schalter" title="Diesen Bereich im Widget anzeigen">
+        <input type="checkbox" id="bereich-an" checked aria-label="Bereich im Widget anzeigen">
+        <span class="spur"><span class="kugel"></span></span>
+      </label>
+    </div>
+
+    <div class="bereich" data-bereich="notiz">
+      <p class="zeile leise">Für 25. November</p>
+      <textarea rows="5" placeholder="Was war heute besonders?">nach dem Sport gut vertragen, abends noch Hunger gehabt</textarea>
+    </div>
+
+    <div class="bereich" data-bereich="blutzucker" hidden>
+      <div class="wert-zeile">
+        <strong class="gross">112</strong><span class="einheit">mg/dl</span>
+        <span class="sub">09:12 · nüchtern</span>
+      </div>
+      <ul class="liste" id="bz-liste">
+        <li><span class="zeit">09:12</span><span class="was">nüchtern</span><span class="kcal">112</span></li>
+        <li><span class="zeit">13:05</span><span class="was">nach dem Essen</span><span class="kcal">138</span></li>
+        <li><span class="zeit">18:40</span><span class="was">vor dem Essen</span><span class="kcal">104</span></li>
+        <li class="neu-zeile" id="bz-neu"><span class="plus">+</span> Eintrag</li>
+      </ul>
+    </div>
+
+    <div class="aktionen">
+      <button class="btn sek">Schließen</button>
+      <button class="btn">Notiz speichern</button>
+    </div>
+  </div>
+  <script src="/mockups/tagesjournal.js?v=11"></script>
+</body>
+</html>

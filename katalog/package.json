@@ -1,0 +1,5 @@
+{
+  "private": true,
+  "type": "commonjs",
+  "description": "Produkt- und Zutatenkatalog fuer Mahlzeit (Skripte ohne npm-Pakete)"
+}

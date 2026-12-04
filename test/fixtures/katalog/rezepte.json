@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "stand": "2026-11-18",
+  "hinweis": "Test-Fixture. Nährwerte werden aus zutaten.json berechnet.",
+  "rezepte": [
+    { "slug": "quark-beeren", "titel": "Quark mit Beeren", "rolle": "fruehstueck", "kategorie": "Quark",
+      "zubereitung_min": 5, "portionen": 1,
+      "zutaten": [
+        { "key": "magerquark", "menge": 250, "einheit": "g" },
+        { "key": "beeren_tk", "menge": 100, "einheit": "g" },
+        { "key": "zimt", "menge": 1, "einheit": "prise" }
+      ],
+      "schritte": ["Beeren auftauen.", "Quark glatt rühren, Beeren darauf."],
+      "hinweis": "Kein Saft dazu.", "tags": ["schnell", "vegetarisch"],
+      "bild": "bilder/rezepte/quark-beeren.jpg", "bildAutor": "Testfotograf", "bildLizenz": "CC BY 4.0",
+      "bildQuelle": "https://commons.wikimedia.org/wiki/File:Test.jpg" },
+    { "slug": "ruehrei-hafer", "titel": "Rührei mit Haferbrei", "rolle": "fruehstueck", "kategorie": "Eier",
+      "zubereitung_min": 15, "portionen": 2,
+      "zutaten": [
+        { "key": "ei", "menge": 4, "einheit": "stk" },
+        { "key": "olivenoel", "menge": 1, "einheit": "el" },
+        { "key": "haferflocken", "menge": 60, "einheit": "g" },
+        { "key": "zimt", "menge": 1, "einheit": "tl" },
+        { "key": "milch", "menge": 100, "einheit": "ml" }
+      ],
+      "schritte": ["Eier in Öl stocken lassen.", "Haferflocken mit Milch und Zimt aufkochen."],
+      "hinweis": "", "tags": ["warm"],
+      "bild": "katalog/bilder/rezepte/fehlt.jpg", "bildAutor": "Niemand", "bildLizenz": "CC0", "bildQuelle": null },
+    { "slug": "gurkensalat", "titel": "Gurkensalat", "rolle": "snack", "kategorie": "Salat",
+      "zubereitung_min": 5, "portionen": 1,
+      "zutaten": [
+        { "key": "gurke", "menge": 1, "einheit": "stk" },
+        { "key": "kaputt", "menge": 10, "einheit": "g" }
+      ],
+      "schritte": ["Gurke hobeln."], "hinweis": "", "tags": [],
+      "bild": null, "bildAutor": null, "bildLizenz": null, "bildQuelle": null },
+    { "slug": "Ohne Rolle", "titel": "", "rolle": "nachtisch", "kategorie": "X",
+      "zubereitung_min": 5, "portionen": 1,
+      "zutaten": [{ "key": "milch", "menge": 100, "einheit": "ml" }],
+      "schritte": [], "hinweis": "", "tags": [],
+      "bild": null, "bildAutor": null, "bildLizenz": null, "bildQuelle": null }
+  ]
+}

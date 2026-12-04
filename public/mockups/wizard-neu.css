@@ -1,0 +1,133 @@
+/* Erweiterungen für den neuen Assistenten: große Zahl mit Plus/Minus, Kacheln, Widget-Raster. */
+.kb-wizard .kb-pick {
+  display: grid;
+  grid-template-columns: 3.25rem minmax(0, 1fr) 3.25rem;
+  align-items: center;
+  gap: .5rem;
+  margin: .35rem 0 .6rem;
+}
+.kb-pick-btn {
+  width: 3.25rem;
+  height: 3.25rem;
+  border: 0;
+  border-radius: 50%;
+  background: var(--kb-card);
+  color: var(--kb-ink);
+  font: 700 1.5rem/1 system-ui, sans-serif;
+  cursor: pointer;
+}
+.kb-pick-btn:active { transform: scale(.96); }
+.kb-pick-value {
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  gap: .3rem;
+  font-size: clamp(2.6rem, 11vw, 3.4rem);
+  font-weight: 700;
+  letter-spacing: -.03em;
+}
+.kb-pick-value span { font-size: .95rem; font-weight: 600; color: var(--kb-muted); letter-spacing: 0; }
+.kb-scale {
+  width: 100%;
+  height: 2rem;
+  margin: 0;
+  appearance: none;
+  background: transparent;
+  cursor: pointer;
+}
+.kb-scale::-webkit-slider-runnable-track { height: .3rem; border-radius: 999px; background: var(--kb-line); }
+.kb-scale::-moz-range-track { height: .3rem; border-radius: 999px; background: var(--kb-line); }
+.kb-scale::-webkit-slider-thumb {
+  appearance: none; width: 1.15rem; height: 1.15rem; margin-top: -.42rem;
+  border-radius: 50%; background: var(--kb-accent); border: 2px solid var(--kb-sheet);
+}
+.kb-scale::-moz-range-thumb {
+  width: 1.15rem; height: 1.15rem; border-radius: 50%; background: var(--kb-accent); border: 2px solid var(--kb-sheet);
+}
+.kb-wizard .kb-tiles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .5rem; }
+.kb-wizard .kb-tiles .kb-wizard-choice { flex-direction: column; align-items: flex-start; justify-content: center; min-height: 5rem; gap: .2rem; }
+.kb-wizard .kb-tiles .kb-wizard-choice.kb-breit { grid-column: 1 / -1; flex-direction: row; align-items: center; justify-content: center; min-height: 3.25rem; }
+.kb-wizard .kb-zeile { display: grid; gap: .1rem; }
+.kb-wizard .kb-zeile small { color: var(--kb-muted); font-size: .8rem; font-weight: 500; }
+/* Auswahlzeilen bekommen rechts ein Häkchen wie bei der Vorlage. */
+.kb-wizard .kb-wizard-choice:has(input[type="radio"])::after {
+  content: ''; flex: none; width: 1.15rem; height: 1.15rem; margin-left: auto;
+  border: 1px solid var(--kb-muted); border-radius: 50%;
+}
+.kb-wizard .kb-wizard-choice:has(input[type="radio"]:checked)::after {
+  content: '✓'; border-color: var(--kb-ink); background: var(--kb-ink); color: var(--kb-sheet);
+  font: 700 .7rem/1.15rem system-ui, sans-serif; text-align: center;
+}
+/* Widget-Kacheln im letzten Schritt */
+.kb-widgets { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .5rem; }
+.kb-widget {
+  position: relative; display: flex; align-items: center; gap: .45rem;
+  min-height: 3.4rem; padding: .6rem .7rem; border: 2px solid transparent; border-radius: 1rem;
+  background: var(--kb-card); color: var(--kb-ink); font-size: .9rem; font-weight: 600; cursor: pointer;
+}
+.kb-widget input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.kb-widget .kb-widget-symbol { font-size: 1.05rem; }
+.kb-widget:has(input:checked) { border-color: var(--kb-accent); }
+.kb-widget::after { content: ''; width: 1.15rem; height: 1.15rem; margin-left: auto; border: 1px solid var(--kb-muted); border-radius: 50%; }
+.kb-widget:has(input:checked)::after { content: '✓'; border-color: var(--kb-ink); background: var(--kb-ink); color: var(--kb-sheet); font: 700 .7rem/1.15rem system-ui, sans-serif; text-align: center; }
+/* Der Rahmen des Sheets ist kein Fokusring. */
+.kb-wizard:focus,
+.kb-wizard:focus-visible { outline: none; }
+.kb-wizard h2:focus,
+.kb-wizard h2:focus-visible { outline: none; }
+
+/* Rad-Picker: Einheit oben, drei Werte, die Mitte ist ein echtes Eingabefeld. */
+.kb-wheels {
+  display: grid;
+  grid-template-columns: 1.15fr .9fr .95fr;
+  gap: .7rem;
+  margin: .5rem 0 .2rem;
+  padding: .7rem .6rem;
+  border-radius: 1.1rem;
+  background: var(--kb-card);
+}
+.kb-wheel-halter { min-width: 0; text-align: center; }
+.kb-wheel-kopf {
+  display: block; margin-bottom: .5rem;
+  color: var(--kb-muted); font-size: .68rem; letter-spacing: .07em; text-transform: uppercase;
+}
+.kb-rad-neben {
+  height: 2.1rem; display: grid; place-items: center;
+  color: var(--kb-muted); font-size: 1.05rem; font-variant-numeric: tabular-nums;
+}
+.kb-rad-feld {
+  box-sizing: border-box; display: block; width: 100%; height: 2.9rem; margin: .15rem 0;
+  padding: 0 .2rem; text-align: center;
+  border: 0; border-radius: .85rem;
+  background: color-mix(in srgb, var(--kb-ink) 9%, transparent);
+  color: var(--kb-ink); font: 700 1.45rem/1 system-ui, sans-serif; font-variant-numeric: tabular-nums;
+}
+.kb-rad-feld:focus {
+  outline: 2px solid var(--kb-accent); outline-offset: 1px;
+  background: color-mix(in srgb, var(--kb-ink) 14%, transparent);
+}
+/* Seite darf weiter scrollen, auch wenn der Assistent offen ist. */
+html:has(.kb-wizard[open]) { overflow: auto; }
+/* Roll-Animation beim Drehen: die Zahlen gleiten kurz nach. */
+.kb-rad-stapel { transition: transform .12s ease-out; }
+.kb-rad-stapel.rollt-hoch { animation: kb-roll-hoch .2s cubic-bezier(.2,.8,.3,1); }
+.kb-rad-stapel.rollt-runter { animation: kb-roll-runter .2s cubic-bezier(.2,.8,.3,1); }
+.kb-rad-stapel.rollt-neu { animation: kb-roll-neu .16s ease-out; }
+@keyframes kb-roll-hoch { from { transform: translateY(26%); opacity: .35; } to { transform: none; opacity: 1; } }
+@keyframes kb-roll-runter { from { transform: translateY(-26%); opacity: .35; } to { transform: none; opacity: 1; } }
+@keyframes kb-roll-neu { from { opacity: .4; } to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) {
+  .kb-rad-stapel.rollt-hoch, .kb-rad-stapel.rollt-runter, .kb-rad-stapel.rollt-neu { animation: none; }
+}
+/* Scrollen ja, Scrollbalken nein. */
+html, body, .kb-wizard-body { scrollbar-width: none; -ms-overflow-style: none; }
+html::-webkit-scrollbar, body::-webkit-scrollbar,
+.kb-wizard-body::-webkit-scrollbar { width: 0; height: 0; display: none; }
+/* Offene Rechnung und Quelle beim Kalorienziel. */
+.kb-rechnung { margin: .9rem 0 .6rem; padding: .7rem .8rem; border-radius: .9rem; background: color-mix(in srgb, var(--kb-ink) 6%, transparent); font-size: .88rem; }
+.kb-rechnung div { display: flex; justify-content: space-between; gap: .6rem; padding: .18rem 0; }
+.kb-rechnung dt { color: var(--kb-muted); }
+.kb-rechnung dd { margin: 0; font-weight: 600; font-variant-numeric: tabular-nums; }
+.kb-quelle { margin: .2rem 0 0; color: var(--kb-muted); font-size: .75rem; line-height: 1.45; }
+.kb-quelle a { color: var(--kb-accent); text-decoration: none; }
+.kb-quelle a:hover { text-decoration: underline; }

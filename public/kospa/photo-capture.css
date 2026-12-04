@@ -1,0 +1,110 @@
+/* Foto-Erfassung: eigenständiger Baustein, der nur zusammen mit public/photo-capture.js geladen wird.
+   Nutzt die Farbvariablen aus style.css und funktioniert auch ohne deren übrige Regeln. */
+.foto-erfassung {
+  --foto-linie: var(--line, #e4d5ba);
+  --foto-karte: var(--card, #fffdf7);
+  --foto-text: var(--fg, #293a2e);
+  --foto-leise: var(--mute, #6f7a68);
+  --foto-akzent: var(--cy, #4e7a3d);
+  --foto-bad: var(--bad, #b84a34);
+  --foto-warn: var(--warn, #b7791f);
+  background: var(--foto-karte);
+  color: var(--foto-text);
+  border: 1px solid var(--foto-linie);
+  border-radius: 1rem;
+  padding: 1rem;
+  margin: 1rem 0;
+}
+.foto-erfassung [hidden] { display: none !important; }
+.foto-erfassung h2 { margin: 0 0 .35rem; font-size: 1.15rem; }
+.foto-erfassung h3 { margin: 1rem 0 .45rem; font-size: 1rem; }
+.foto-erfassung h4 { margin: 0; font-size: .98rem; }
+.foto-hinweis { margin: 0 0 .75rem; color: var(--foto-leise); font-size: .86rem; }
+.foto-aktionen { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; }
+.foto-erfassung .btn {
+  min-height: 2.75rem;
+  padding: .7rem 1rem;
+  border: 0;
+  border-radius: .5rem;
+  background: var(--foto-akzent);
+  color: #fff;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+.foto-erfassung .btn.sek { background: var(--foto-karte); color: var(--foto-text); border: 1px solid var(--foto-linie); }
+.foto-erfassung .btn:disabled { opacity: .55; cursor: not-allowed; }
+.foto-erfassung .btn[disabled] { opacity: .55; cursor: not-allowed; }
+.foto-status { min-height: 1.4rem; margin: .75rem 0 0; font-size: .88rem; color: var(--foto-leise); }
+.foto-status[data-art="fehler"] { color: var(--foto-bad); }
+.foto-status[data-art="bereit"], .foto-status[data-art="entwurf"] { color: var(--foto-akzent); font-weight: 600; }
+.foto-status[data-art="manuell"] { color: var(--foto-warn); }
+.foto-vorschau {
+  margin: .8rem 0 0;
+  border: 1px solid var(--foto-linie);
+  border-radius: .75rem;
+  overflow: hidden;
+  background: var(--bg, #fbf7ed);
+}
+.foto-vorschau img { display: block; width: 100%; max-height: 22rem; object-fit: contain; background: #f1eadb; }
+.foto-vorschau figcaption { padding: .4rem .6rem; color: var(--foto-leise); font-size: .78rem; }
+.foto-pruefen { margin-top: .8rem; }
+.foto-entwurf, .foto-manuell {
+  margin-top: 1rem;
+  padding-top: .85rem;
+  border-top: 1px solid var(--foto-linie);
+}
+.foto-entwurf-liste { display: grid; gap: .55rem; }
+.foto-posten {
+  border: 1px solid var(--foto-linie);
+  border-radius: .7rem;
+  padding: .65rem .7rem;
+  background: var(--bg, #fbf7ed);
+}
+.foto-posten-kopf { display: flex; justify-content: space-between; gap: .6rem; align-items: flex-start; }
+.foto-badge {
+  flex: none;
+  border: 1px solid var(--foto-warn);
+  border-radius: 999px;
+  padding: 0 .5rem;
+  color: var(--foto-warn);
+  font-size: .72rem;
+  line-height: 1.6;
+}
+.foto-werte { margin: .35rem 0 0; color: var(--foto-text); font-size: .86rem; }
+.foto-fussnote { margin: .55rem 0 0; color: var(--foto-leise); font-size: .78rem; }
+.foto-manuell label { display: block; margin: .6rem 0 .2rem; color: var(--foto-leise); font-size: .82rem; }
+.foto-manuell input { box-sizing: border-box; width: 100%; min-height: 2.75rem; padding: .6rem; border: 1px solid var(--foto-linie); border-radius: .5rem; background: var(--foto-karte); color: var(--foto-text); font: inherit; }
+.foto-treffer { display: grid; gap: .4rem; margin: .5rem 0; }
+.foto-treffer-item {
+  display: grid;
+  gap: .1rem;
+  width: 100%;
+  padding: .55rem .65rem;
+  border: 1px solid var(--foto-linie);
+  border-radius: .55rem;
+  background: var(--foto-karte);
+  color: var(--foto-text);
+  text-align: left;
+  font: inherit;
+  cursor: pointer;
+}
+.foto-treffer-item:hover { border-color: var(--foto-akzent); }
+.foto-treffer-name { font-weight: 600; }
+.foto-auswahl {
+  margin-top: .75rem;
+  padding: .7rem;
+  border: 1px solid var(--foto-linie);
+  border-radius: .7rem;
+  background: var(--bg, #fbf7ed);
+}
+.foto-auswahl .btn { margin-top: .55rem; }
+.foto-erfassung .meta { color: var(--foto-leise); font-size: .82rem; margin: .25rem 0 0; }
+.foto-erfassung :focus-visible { outline: 2px solid var(--foto-akzent); outline-offset: 2px; }
+@media (max-width: 30rem) {
+  .foto-aktionen .btn { flex: 1 1 100%; }
+  .foto-posten-kopf { flex-direction: column; }
+}
+
+/* Hinweis in der Kamera, wenn sie nebenbei Barcodes sucht. */
+.ki-kamera-hinweis{margin:.1rem 0 0;text-align:center;font-size:.78rem;color:var(--ink-2,#a9abb4)}

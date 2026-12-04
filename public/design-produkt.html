@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Produkt hinzufügen – Varianten</title>
+<link rel="stylesheet" href="/design-produkt.css">
+</head>
+<body>
+<div class="wrap">
+  <h1>Produkt hinzufügen – drei Varianten</h1>
+  <p class="lead">Gleiche Farben und Kachel, andere Feldformen. Beispielwerte sind eingetragen, damit man die Dichte beurteilen kann.</p>
+  <div class="grid">
+
+    <section class="v">
+      <h2><em>A</em>Gruppen</h2>
+      <p class="hint">Felder in drei ruhigen Blöcken. Weniger offene Fläche, klare Reihenfolge.</p>
+      <form onsubmit="return false">
+        <div class="a-group"><b>Basis</b>
+          <div class="feld"><label>Name</label><input value="Spinat-Lasagne"></div>
+          <div class="row mt"><div class="feld"><label>Marke</label><input value="Frostkiste"></div>
+          <div class="feld"><label>EAN</label><input value="4001234567890"></div></div>
+        </div>
+        <div class="a-group"><b>Packung</b>
+          <div class="row eng"><div class="feld"><label>Füllmenge</label>
+            <div class="einheit"><input value="400"><i>g</i></div></div>
+          <div class="feld"><label>Portionen</label><input value="1"></div></div>
+        </div>
+        <div class="a-group"><b>Nährwerte je 100 g</b>
+          <div class="a-nw">
+            <div class="feld"><label>Kalorien</label><div class="einheit"><input value="132"><i>kcal</i></div></div>
+            <div class="feld"><label>Kohlenhydrate</label><div class="einheit"><input value="14,2"><i>g</i></div></div>
+            <div class="feld"><label>Zucker</label><div class="einheit"><input value="2,1"><i>g</i></div></div>
+            <div class="feld"><label>Eiweiß</label><div class="einheit"><input value="6,5"><i>g</i></div></div>
+            <div class="feld"><label>Fett</label><div class="einheit"><input value="5,4"><i>g</i></div></div>
+            <div class="feld"><label>Ballaststoffe</label><div class="einheit"><input value="1,8"><i>g</i></div></div>
+            <div class="feld"><label>Salz</label><div class="einheit"><input value="0,7"><i>g</i></div></div>
+          </div>
+        </div>
+        <div class="schalter"><span>Mit Open Food Facts teilen</span><b class="an"></b></div>
+        <div class="aktion"><button class="btn" type="submit">Speichern</button><button class="btn sek" type="button">Abbrechen</button></div>
+      </form>
+    </section>
+
+    <section class="v">
+      <h2><em>B</em>Tabelle</h2>
+      <p class="hint">Kompakt und schnell auszufüllen: Nährwerte als Liste mit Einheit rechts.</p>
+      <form onsubmit="return false">
+        <div class="b-kopf"><div class="feld"><label>Name</label><input value="Spinat-Lasagne"></div>
+          <div class="feld"><label>Marke</label><input value="Frostkiste"></div></div>
+        <div class="b-ean"><span>EAN</span><input value="4001234567890"><span>·</span><input class="kurz" value="400"><span>g</span></div>
+        <table class="b-table">
+          <tr><td class="l">Kalorien</td><td><input value="132"></td><td class="u">kcal</td></tr>
+          <tr><td class="l">Kohlenhydrate</td><td><input value="14,2"></td><td class="u">g</td></tr>
+          <tr><td class="l">davon Zucker</td><td><input value="2,1"></td><td class="u">g</td></tr>
+          <tr><td class="l">Eiweiß</td><td><input value="6,5"></td><td class="u">g</td></tr>
+          <tr><td class="l">Fett</td><td><input value="5,4"></td><td class="u">g</td></tr>
+          <tr><td class="l">Ballaststoffe</td><td><input value="1,8"></td><td class="u">g</td></tr>
+          <tr><td class="l">Salz</td><td><input value="0,7"></td><td class="u">g</td></tr>
+        </table>
+        <div class="schalter"><span>Mit Open Food Facts teilen</span><b class="an"></b></div>
+        <div class="aktion"><button class="btn" type="submit">Speichern</button><button class="btn sek" type="button">Abbrechen</button></div>
+      </form>
+    </section>
+
+    <section class="v">
+      <h2><em>C</em>Schritt für Schritt</h2>
+      <p class="hint">Immer nur ein Thema pro Bildschirm. Für längere Eingaben der ruhigste Weg.</p>
+      <form onsubmit="return false">
+        <div class="schritte"><i class="on"></i><i class="on"></i><i></i></div>
+        <div class="c-titel">Schritt 1 von 3 · Was ist es?</div>
+        <div class="c-feld"><label>Name</label><input value="Spinat-Lasagne"></div>
+        <div class="c-feld"><label>Marke</label><input value="Frostkiste"></div>
+        <div class="c-feld"><label>EAN</label><input value="4001234567890"></div>
+        <p class="c-hinweis">Die Nährwerte kommen im dritten Schritt – erst prüfen, ob das Produkt stimmt.</p>
+        <div class="aktion"><button class="btn" type="button">Weiter</button><button class="btn sek" type="button">Abbrechen</button></div>
+      </form>
+    </section>
+
+  </div>
+</div>
+</body>
+</html>

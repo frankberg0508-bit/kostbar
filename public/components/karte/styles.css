@@ -1,0 +1,101 @@
+/* Karte — das gemeinsame Aussehen aller Kästchen.
+ * Eine Definition, vier Größenstufen. Die Stufe setzt nur Innenabstand, Radius
+ * und Anordnung; Rand, Fläche und Schatten sind überall dieselben.
+ * Die Breite kommt nie von hier, sondern vom Raster der Seite. */
+.kospa-karte {
+  --karte-pad: .85rem;
+  --karte-radius: var(--radius-s, 12px);
+  --karte-gap: .6rem;
+  --karte-flaeche: var(--card);
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  padding: var(--karte-pad);
+  border: 1px solid var(--line);
+  border-radius: var(--karte-radius);
+  background: var(--karte-flaeche);
+  color: var(--fg);
+  box-shadow: var(--card-shadow, none);
+}
+
+/* Pille: Tag, Knopf, Pfeil — klein, einreihig, nur so breit wie nötig. */
+.kospa-karte--pille {
+  --karte-pad: .3rem .6rem;
+  --karte-radius: var(--radius-s, 10px);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .35rem;
+  width: auto;
+  font-size: .9rem;
+  line-height: 1.15;
+}
+
+/* Zeile: Eintrag, Planzeile — flach, Inhalt behält seine eigene Anordnung. */
+.kospa-karte--zeile {
+  --karte-pad: .55rem .7rem;
+}
+
+/* Reihe: Ordner, breiter Eintrag — Inhalt nebeneinander, volle Breite. */
+.kospa-karte--reihe {
+  --karte-pad: 1rem;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  gap: .8rem;
+}
+
+/* Fläche: die große Karte — Inhalt untereinander. */
+.kospa-karte--flaeche {
+  --karte-pad: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: var(--karte-gap);
+}
+
+/* Klickbare Karte: Aussehen einer Karte, Verhalten eines Knopfes. */
+.kospa-karte--knopf {
+  font: inherit;
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+  appearance: none;
+}
+.kospa-karte--knopf:hover,
+.kospa-karte--knopf:focus-visible { border-color: var(--accent, var(--cy, currentColor)); }
+
+.kospa-karte > .kospa-karte-kopf {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .6rem;
+}
+.kospa-karte > .kospa-karte-kopf > :is(h2, h3) {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 650;
+  line-height: 1.2;
+  letter-spacing: -.01em;
+}
+.kospa-karte-hinweis { color: var(--mute); font-size: .78rem; white-space: nowrap; }
+.kospa-karte > .kospa-karte-inhalt {
+  display: grid;
+  gap: .35rem;
+  min-width: 0;
+  flex: 1 1 auto;
+}
+.kospa-karte > .kospa-karte-fuss {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+/* Nebeneinander: gleiche Höhe, Spaltenbreite gibt das Raster vor. */
+.kospa-karten {
+  display: grid;
+  gap: .75rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+  align-items: stretch;
+}

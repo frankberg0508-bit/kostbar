@@ -1,0 +1,82 @@
+/* Sprachkugel über dem Chat. Eingabe und Verlauf bleiben erreichbar. */
+.korb {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  display: grid;
+  place-items: center;
+  pointer-events: none;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+  opacity: 0;
+  transition: opacity .55s ease;
+}
+.korb.ist-sichtbar{opacity:1}
+.korb[hidden]{display:none}
+.korb-svg{flex:none;width:min(70%,44vh,22rem);height:auto;aspect-ratio:1;background:rgba(15,23,42,.94);border-radius:50%;box-shadow:0 .7rem 2rem rgba(0,0,0,.4);transform-origin:50% 50%;animation:korb-schau 9s cubic-bezier(.42,0,.58,1) infinite}
+.korb-spur{fill:none;stroke:rgba(255,255,255,.08);stroke-width:12}
+.korb-ring{fill:none;stroke:var(--accent,#3ddc97);stroke-width:12;stroke-linecap:round;transition:stroke .3s ease,stroke-dasharray .5s ease}
+.korb-augen ellipse,.korb-augen path{fill:#06210f;stroke:none;transform-box:fill-box;transform-origin:center;transition:transform .12s ease}
+/* Zufälliges Blinzeln: Augen kurz zusammendrücken. */
+.korb[data-blinzelt="ja"] .korb-augen ellipse,
+.korb[data-blinzelt="ja"] .korb-augen path { transform: scaleY(.08); }
+/* Weicher Wechsel zwischen den Gesichtern statt hartem Austausch. */
+.korb-satz{opacity:0;transition:opacity .32s cubic-bezier(.4,0,.2,1)}
+.korb-augen path{fill:none;stroke:#06210f;stroke-width:7;stroke-linecap:round}
+.korb-mund path{fill:#06210f;stroke:none}
+.korb-mund path:not(.orb-mund-sprechen){fill:none;stroke:#06210f;stroke-width:7;stroke-linecap:round}
+.korb[data-spricht="ja"] .orb-mund-sprechen{animation:none;transform-box:fill-box;transform-origin:50% 0;transform:scaleY(calc(.22 + var(--pegel,0) * 1.35));transition:transform .07s linear}
+.korb[data-stimmung="boese"] .korb-svg{animation:korb-atmen 2.2s ease-in-out infinite}
+.korb[data-hoert="ja"] .korb-ring{animation:korb-ring-puls 2.2s ease-in-out infinite}
+.korb[data-stimmung="gut"] .korb-svg{animation:korb-froh 6.5s cubic-bezier(.42,0,.58,1) infinite}
+.korb[data-hoert="ja"] .korb-svg{animation:korb-hoeren 2.4s cubic-bezier(.45,0,.55,1) infinite}
+.korb[data-spricht="ja"] .korb-svg{animation:korb-wippe 1.8s cubic-bezier(.45,0,.55,1) infinite}
+@keyframes korb-atmen{0%,100%{transform:scale(1)}50%{transform:scale(1.028)}}
+@keyframes korb-schau{0%,100%{transform:rotate(-1.1deg) scale(1)}30%{transform:rotate(.6deg) scale(1.02)}60%{transform:rotate(1.1deg) scale(1)}80%{transform:rotate(0deg) scale(1.015)}}
+@keyframes korb-froh{0%,100%{transform:translateY(0) scale(1) rotate(0)}18%{transform:translateY(-6px) scale(1.03) rotate(-1.4deg)}36%{transform:translateY(0) scale(.99) rotate(0)}54%{transform:translateY(-4px) scale(1.025) rotate(1.4deg)}72%{transform:translateY(0) scale(1) rotate(0)}}
+@keyframes korb-ring-puls{0%,100%{opacity:.5}50%{opacity:1}}
+/* Kein Filter in der Animation: drop-shadow wird pro Frame neu gerechnet und ruckelt.
+   Bewegung nur über transform, Glanz über opacity. */
+@keyframes korb-hoeren{0%,100%{transform:scale(1) rotate(-1.6deg)}25%{transform:scale(1.05) rotate(0deg)}50%{transform:scale(1.06) rotate(1.6deg)}75%{transform:scale(1.03) rotate(0deg)}}
+@keyframes korb-wippe{0%,100%{transform:scale(1) rotate(0) translateY(0)}25%{transform:scale(1.03) rotate(-1.8deg) translateY(-2px)}50%{transform:scale(1.02) rotate(0) translateY(0)}75%{transform:scale(1.03) rotate(1.8deg) translateY(-2px)}}
+@keyframes korb-blinzeln{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.1)}}
+@keyframes korb-sprechen{0%,100%{transform:scaleY(.3)}40%{transform:scaleY(1.3)}65%{transform:scaleY(.55)}85%{transform:scaleY(1.05)}}
+/* Bei „Bewegung reduzieren" bleibt die Kugel lebendig, nur ruhiger: Atmen und Sprechen
+   gehören zur Funktion (man sieht, dass sie zuhört und redet), Blinzeln darf weg. */
+@media (prefers-reduced-motion:reduce){
+  .korb-svg{animation:korb-schau 12s ease-in-out infinite!important}
+  .korb[data-hoert="ja"] .korb-svg{animation:korb-hoeren 4s ease-in-out infinite!important}
+  .korb[data-spricht="ja"] .korb-svg{animation:korb-wippe 2.8s ease-in-out infinite!important}
+  .korb-augen ellipse,.korb-augen path{animation:none!important}
+  .korb-mund .orb-mund-sprechen{animation:none!important}
+}
+
+/* Während der Antwort dreht sich der Ring ruhig weiter — kein toter Moment. */
+.korb[data-denkt="ja"] .korb-ring { animation: korb-ring-dreht 1.4s linear infinite; }
+.korb[data-denkt="ja"] .korb-svg { animation: korb-atmen 2.6s ease-in-out infinite; }
+@keyframes korb-ring-dreht {
+  0% { stroke-dashoffset: 0; opacity: .5; }
+  50% { opacity: 1; }
+  100% { stroke-dashoffset: -60; opacity: .5; }
+}
+
+/* Weicher Blickwechsel beim Denken. */
+.korb-augen, .korb-mund { transition: transform .1s ease-out; }
+
+/* Die Kugel trägt den Akzent des gewählten Themas (Azur, Grün, Violett …). */
+.korb-stop-1 { stop-color: color-mix(in srgb, var(--accent, #3ddc97) 22%, #ffffff); }
+.korb-stop-2 { stop-color: var(--accent, #3ddc97); }
+.korb-stop-3 { stop-color: color-mix(in srgb, var(--accent, #3ddc97) 62%, #000000); }
+.korb-stop-4 { stop-color: color-mix(in srgb, var(--accent, #3ddc97) 28%, #000000); }
+
+/* Flüssigkeit: eigene GPU-Ebene, keine Neuberechnung des Layouts.
+   Nur transform und opacity animieren, damit der Compositor die Arbeit macht. */
+.korb { contain: layout paint; }
+.korb-svg, .korb-augen, .korb-mund, .korb-ring {
+  will-change: transform;
+  backface-visibility: hidden;
+  transform: translateZ(0);
+}
+.korb-svg { transform: translateZ(0); }

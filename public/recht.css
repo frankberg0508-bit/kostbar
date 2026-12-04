@@ -1,0 +1,98 @@
+.recht-dlg {
+  position: fixed;
+  inset: 0;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  width: min(560px, calc(100vw - 28px));
+  max-width: 560px;
+  max-height: calc(100dvh - 24px);
+  padding: 0;
+  overflow: hidden;
+  border: 1px solid rgba(255,255,255,.14);
+  border-radius: 20px;
+  background:
+    radial-gradient(120% 90% at 0% 0%, rgba(62,207,142,.13), transparent 55%),
+    radial-gradient(90% 70% at 100% 0%, rgba(122,168,255,.10), transparent 60%),
+    linear-gradient(165deg, rgba(44,46,55,.92), rgba(17,18,22,.97));
+  color: #ececf0;
+  font: 15px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  box-shadow:
+    0 40px 90px -34px rgba(0,0,0,.98),
+    0 2px 10px rgba(0,0,0,.5),
+    inset 0 1px 0 rgba(255,255,255,.14),
+    inset 0 -1px 0 rgba(0,0,0,.45);
+  backdrop-filter: blur(26px) saturate(155%);
+  -webkit-backdrop-filter: blur(26px) saturate(155%);
+}
+.recht-dlg::before {
+  content: '';
+  position: absolute; inset: 0 0 auto; height: 140px;
+  background: linear-gradient(180deg, rgba(255,255,255,.10), transparent);
+  -webkit-mask-image: linear-gradient(180deg, #000, transparent);
+  mask-image: linear-gradient(180deg, #000, transparent);
+  pointer-events: none;
+}
+.recht-dlg::backdrop {
+  background: radial-gradient(100% 70% at 50% 0%, rgba(10,22,16,.72), rgba(3,5,4,.86));
+  backdrop-filter: blur(6px) saturate(120%);
+  -webkit-backdrop-filter: blur(6px) saturate(120%);
+}
+.recht-kopf { position: relative; padding: 18px 20px 6px; }
+.recht-kopf h2 { margin: 0; font-size: 19.5px; letter-spacing: .2px; color: #fff; text-shadow: 0 1px 0 rgba(0,0,0,.5); }
+.recht-kopf p { margin: 4px 0 0; color: #a9abb4; font-size: 12.5px; }
+.recht-text {
+  position: relative;
+  flex: 1 1 auto;
+  min-height: 0;
+  max-height: min(62vh, 520px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 14px 20px 18px;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255,255,255,.22) transparent;
+}
+.recht-text:focus, .recht-text:focus-visible { outline: none; }
+.recht-text::-webkit-scrollbar { width: 10px; }
+.recht-text::-webkit-scrollbar-track { background: transparent; }
+.recht-text::-webkit-scrollbar-thumb {
+  border: 3px solid transparent;
+  border-radius: 999px;
+  background-clip: content-box;
+  background-color: rgba(255,255,255,.2);
+}
+.recht-text::-webkit-scrollbar-thumb:hover { background-color: rgba(255,255,255,.3); }
+.recht-text h3 { margin: 18px 0 6px; font-size: 14.5px; color: #fff; }
+.recht-text h3:first-child { margin-top: 0; }
+.recht-text p { margin: 0 0 9px; color: #d9dae1; }
+.recht-text ul { margin: 0 0 10px; padding-left: 1.1rem; color: #d9dae1; }
+.recht-text li { margin: 0 0 5px; }
+.recht-text b { color: #fff; }
+.recht-text a { color: #3ecf8e; text-decoration: none; }
+.recht-text a:hover { text-decoration: underline; }
+.recht-text .kasten {
+  margin: 0 0 12px; padding: 11px 13px; border-radius: 12px;
+  border: 1px solid rgba(62,207,142,.32);
+  background: linear-gradient(180deg, rgba(62,207,142,.14), rgba(62,207,142,.06));
+  color: #cfeedf; font-size: 13.5px;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.08);
+}
+.recht-fuss {
+  position: relative;
+  display: flex; justify-content: flex-end;
+  padding: 8px 15px 16px;
+}
+.recht-fuss button {
+  padding: 10px 20px; border-radius: 12px;
+  border: 1px solid rgba(255,255,255,.18);
+  background: linear-gradient(180deg, rgba(255,255,255,.16), rgba(255,255,255,.05));
+  color: #fff; font: inherit; font-size: 14px; font-weight: 600; cursor: pointer;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.22), 0 2px 8px rgba(0,0,0,.35);
+  transition: border-color .15s ease, color .15s ease, box-shadow .15s ease;
+}
+.recht-fuss button:hover {
+  border-color: rgba(62,207,142,.7); color: #b8f7dc;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.26), 0 0 18px -4px rgba(62,207,142,.55);
+}
+.recht-fuss button:active { transform: translateY(1px); }

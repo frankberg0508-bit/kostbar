@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "stand": "2026-11-18",
+  "hinweis": "Test-Fixture für externe Rezepte (Wikibooks, TheMealDB). Nährwerte werden aus ../zutaten.json berechnet.",
+  "rezepte": [
+    { "slug": "wb-quark-beeren", "titel": "Beerenquark nach Wikibooks", "rolle": "fruehstueck", "kategorie": "Quark",
+      "zubereitung_min": 5, "portionen": 1,
+      "zutaten": [
+        { "key": "magerquark", "menge": 250, "einheit": "g" },
+        { "key": "beeren_tk", "menge": 100, "einheit": "g" }
+      ],
+      "schritte": ["Beeren auftauen.", "Mit dem Quark verrühren."],
+      "hinweis": "Angepasst: 1 EL Zucker weggelassen.", "tags": ["schnell"],
+      "bild": "extern/bilder/wb-quark-beeren.jpg", "bildAutor": "Testfotograf", "bildLizenz": "CC0",
+      "bildQuelle": "https://commons.wikimedia.org/wiki/File:Test.jpg",
+      "quelle": "wikibooks", "quelleUrl": "https://de.wikibooks.org/wiki/Kochbuch/_Beerenquark",
+      "textLizenz": "CC BY-SA 4.0", "textAutoren": "Wikibooks-Autoren, siehe Versionsgeschichte", "angepasst": true },
+    { "slug": "mdb-ei-gurke", "titel": "Spiegelei mit Gurke", "rolle": "abend", "kategorie": "Eier",
+      "zubereitung_min": 10, "portionen": 2,
+      "zutaten": [
+        { "key": "ei", "menge": 4, "einheit": "stk" },
+        { "key": "olivenoel", "menge": 1, "einheit": "el" },
+        { "key": "gurke", "menge": 200, "einheit": "g" }
+      ],
+      "schritte": ["Eier in Öl braten.", "Gurke in Scheiben dazu."],
+      "hinweis": "", "tags": ["herzhaft"],
+      "bild": null, "bildAutor": null, "bildLizenz": null, "bildQuelle": null,
+      "quelle": "themealdb", "quelleUrl": "https://www.themealdb.com/meal/1",
+      "textLizenz": "eigener Text (Zutaten/Mengen nach TheMealDB)",
+      "textAutoren": "Mahlzeit (eigene Formulierung); Zutatenliste: TheMealDB-Community", "angepasst": false }
+  ]
+}

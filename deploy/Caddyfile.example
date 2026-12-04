@@ -1,0 +1,16 @@
+# Beispiel für Caddy 2 als Reverse-Proxy mit Anmeldung (Scheibe 6).
+# Passwort-Hash erzeugen: caddy hash-password --plaintext 'dein-passwort'
+# Danach in Caddyfile einsetzen und Caddy neu laden. Die Domain zusätzlich in APP_HOSTS des
+# Tellerkreis-Containers eintragen, z. B. APP_HOSTS=mahlzeit.example.org.
+mahlzeit.example.org {
+	encode zstd gzip
+	basic_auth {
+		beispiel $2a$14$ERSETZE-DIESEN-HASH
+	}
+	# Host bleibt erhalten; die App prüft ihn gegen APP_HOSTS.
+	reverse_proxy 127.0.0.1:8787
+	header {
+		Strict-Transport-Security "max-age=31536000; includeSubDomains"
+		X-Content-Type-Options "nosniff"
+	}
+}

@@ -1,0 +1,114 @@
+:root{
+  --bg:#0a0b0d; --leiste:#0b0c0e; --karte:#121418; --feld:#0e1013;
+  --linie:rgba(255,255,255,.07); --linie-2:rgba(255,255,255,.13);
+  --text:#eef0f3; --text-2:#8b9099; --text-3:#6f757f;
+  --blau:#2f6df6; --blau-2:#4f8cff; --rot:#ff7b8a;
+  --leiste-breite:380px;
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0; background:var(--bg); color:var(--text);
+  font:15px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,Inter,sans-serif;
+  -webkit-font-smoothing:antialiased;
+}
+.buehne{display:flex; height:100vh; overflow:hidden}
+
+/* ---------- linke Einstellungsleiste ---------- */
+.leiste{
+  width:var(--leiste-breite); flex:0 0 var(--leiste-breite);
+  background:var(--leiste); border-right:1px solid var(--linie);
+  display:flex; flex-direction:column; min-height:0;
+}
+.leiste-kopf{display:flex; align-items:center; justify-content:space-between; padding:18px 18px 14px}
+.marke{font-size:17px; font-weight:600; letter-spacing:.2px}
+.icon{
+  display:grid; place-items:center; width:34px; height:34px; border-radius:10px;
+  background:transparent; border:1px solid transparent; color:var(--text-2);
+  font-size:16px; cursor:pointer;
+}
+.icon:hover{background:rgba(255,255,255,.05); color:var(--text)}
+.icon.gross{width:40px; height:40px; border-radius:12px; background:#14161a; border-color:var(--linie); color:var(--text)}
+
+.suche{
+  margin:0 18px 6px; padding:12px 14px; width:calc(100% - 36px);
+  background:#15171a; border:1px solid var(--linie); border-radius:12px;
+  color:var(--text); font:inherit; font-size:14px; outline:none;
+}
+.suche::placeholder{color:#767c86}
+.suche:focus{border-color:rgba(79,140,255,.45); box-shadow:0 0 0 3px rgba(47,109,246,.14)}
+
+.leiste-rolle{flex:1; overflow-y:auto; padding:8px 12px 24px}
+.leiste-rolle h4{
+  margin:16px 8px 8px; font-size:11px; font-weight:600; letter-spacing:.1em;
+  text-transform:uppercase; color:var(--text-3);
+}
+.eintrag{
+  display:grid; grid-template-columns:40px 1fr; align-items:center; gap:12px;
+  width:100%; padding:8px 10px; margin-bottom:2px;
+  background:transparent; border:1px solid transparent; border-radius:14px;
+  text-align:left; color:inherit; font:inherit; cursor:pointer;
+}
+.eintrag:hover{background:rgba(255,255,255,.045)}
+.eintrag.ist-aktiv{background:#16181d; border-color:var(--linie-2)}
+.eintrag .txt{display:flex; flex-direction:column; min-width:0}
+.eintrag b{font-size:15px; font-weight:600; color:var(--text); white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+.eintrag i{font-style:normal; font-size:12.5px; color:var(--text-2); white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+
+.ico{
+  display:grid; place-items:center; width:40px; height:40px; border-radius:12px;
+  font-size:17px; color:#fff; box-shadow:inset 0 0 0 1px rgba(255,255,255,.1);
+}
+.i-blau{background:linear-gradient(160deg,#2f6df6,#5b9bff)}
+.i-violett{background:linear-gradient(160deg,#5b4bf0,#8f7bff)}
+.i-orange{background:linear-gradient(160deg,#f0862f,#ffab5c)}
+.i-tuerkis{background:linear-gradient(160deg,#1fa8c4,#4fd4e6)}
+.i-rot{background:linear-gradient(160deg,#e8543f,#ff8a6b)}
+.i-lila{background:linear-gradient(160deg,#8b3df0,#c07bff)}
+.i-gruen{background:linear-gradient(160deg,#22a35b,#5ede8f)}
+
+/* ---------- rechtes Fenster ---------- */
+.inhalt-bereich{flex:1; display:flex; flex-direction:column; min-width:0; background:var(--bg)}
+.kopf{display:flex; align-items:flex-start; justify-content:space-between; gap:16px; padding:26px 30px 18px}
+.kopf h1{margin:0; font-size:23px; font-weight:700; letter-spacing:-.2px}
+.kopf p{margin:4px 0 0; font-size:13px; color:var(--text-2)}
+
+.untertabs{display:flex; gap:8px; padding:0 30px 16px; border-bottom:1px solid var(--linie); overflow-x:auto}
+.untertab{
+  padding:9px 16px; border-radius:10px; border:1px solid var(--linie);
+  background:#14161a; color:#c3c7cf; font:inherit; font-size:14px; cursor:pointer; white-space:nowrap;
+}
+.untertab:hover{background:#191c21}
+.untertab.ist-aktiv{
+  background:linear-gradient(180deg,var(--blau-2),var(--blau)); border-color:transparent;
+  color:#fff; font-weight:600; box-shadow:0 6px 18px rgba(47,109,246,.28);
+}
+
+.roll{flex:1; overflow-y:auto; padding:20px 30px 40px}
+.karte{
+  background:var(--karte); border:1px solid var(--linie); border-radius:16px;
+  padding:16px 18px; margin-bottom:14px;
+}
+.karte-kopf{display:grid; grid-template-columns:34px 1fr; gap:12px; align-items:center; margin-bottom:6px}
+.karte-kopf .ico{width:34px; height:34px; border-radius:10px; font-size:15px}
+.karte-kopf b{display:block; font-size:15px; font-weight:600}
+.karte-kopf i{font-style:normal; font-size:12.5px; color:var(--text-2)}
+
+.label{display:block; margin:16px 0 7px; font-size:11px; font-weight:600; letter-spacing:.08em; text-transform:uppercase; color:#7d828b}
+select,.feld{
+  width:100%; padding:12px 13px; border-radius:12px;
+  background:var(--feld); border:1px solid var(--linie-2); color:var(--text);
+  font:inherit; font-size:14px; outline:none; appearance:none;
+  background-image:linear-gradient(45deg,transparent 50%,#8b9099 50%),linear-gradient(135deg,#8b9099 50%,transparent 50%);
+  background-position:calc(100% - 20px) 50%,calc(100% - 14px) 50%;
+  background-size:6px 6px,6px 6px; background-repeat:no-repeat; padding-right:40px;
+}
+select:focus{border-color:rgba(79,140,255,.5)}
+.knopf{
+  display:block; width:100%; margin-top:12px; padding:12px 14px; border-radius:12px;
+  background:#14171b; border:1px solid var(--linie); color:var(--text);
+  font:inherit; font-size:14px; font-weight:500; cursor:pointer;
+}
+.knopf:hover{background:#191d23}
+.knopf.gefahr{background:rgba(220,60,80,.12); border-color:rgba(220,60,80,.35); color:var(--rot); font-weight:600}
+.hinweis{margin:10px 0 0; font-size:12.5px; color:var(--text-3)}

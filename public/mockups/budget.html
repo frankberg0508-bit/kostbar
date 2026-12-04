@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tagesbudget — Entwurf</title>
+<link rel="stylesheet" href="/mockups/budget.css">
+</head>
+<body>
+  <h1>Tagesbudget — Widget und Fenster</h1>
+  <p class="lead">Oben drei Kachel-Varianten für die Startseite, darunter das Fenster beim Antippen — mit Tabelle für manuelle Schritte.</p>
+
+  <p class="label">Kacheln</p>
+  <div class="reihe drei">
+    <div>
+      <p class="label">A — schlank</p>
+      <div class="kachel mitte">
+        <div class="kopf"><span class="sym">◎</span><h2>Tagesbudget</h2></div>
+        <div class="wert">2.200<small>kcal</small></div>
+        <p class="zusatz">incl. <span class="zuschlag">+340</span> aus Bewegung</p>
+      </div>
+    </div>
+
+    <div>
+      <p class="label">B — mit Rest</p>
+      <div class="kachel mitte">
+        <div class="kopf"><span class="sym">◎</span><h2>Tagesbudget</h2></div>
+        <div class="wert">2.200<small>kcal</small></div>
+        <div class="rest">
+          <div class="rest-zeile"><span>1.450 gegessen</span><strong>750 übrig</strong></div>
+          <div class="balken"><i></i></div>
+        </div>
+      </div>
+    </div>
+
+    <div>
+      <p class="label">C — Aufteilung</p>
+      <div class="kachel">
+        <div class="kopf"><span class="sym">◎</span><h2>Tagesbudget</h2></div>
+        <ul class="aufteilung">
+          <li><span>Grundumsatz</span><strong>2.050</strong></li>
+          <li><span>Bewegung</span><strong class="plus">+ 340</strong></li>
+          <li><span>Ziel abnehmen</span><strong class="minus">− 190</strong></li>
+          <li class="summe"><span>Heute</span><strong>2.200 kcal</strong></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <p class="label label-abstand">Beim Antippen</p>
+  <div class="fenster breit">
+    <h2>Tagesbudget</h2>
+    <p class="sub">Mittwoch, 25.11.2026</p>
+
+    <ul class="aufteilung">
+      <li><span>Grundumsatz</span><strong>1.871 kcal</strong></li>
+      <li><span>Bewegung aus Schritten</span><strong class="plus">+ 333 kcal</strong></li>
+      <li><span>Ziel: abnehmen</span><strong class="minus">− 750 kcal</strong></li>
+      <li class="summe"><span>Dein Budget</span><strong>1.454 kcal</strong></li>
+    </ul>
+
+    <div class="zeile-schalter">
+      <p>Aktivität einrechnen<span>Schritte erhöhen das Budget</span></p>
+      <div class="schalter" role="img" aria-label="an"></div>
+    </div>
+
+    <p class="label tabelle-titel">Schritte</p>
+    <ul class="liste schritte">
+      <li><span class="datum">25.11.</span><span class="was">8.400 Schritte</span><strong class="plus">+ 333 kcal</strong><span class="weg">✕</span></li>
+      <li><span class="datum">24.11.</span><span class="was">6.100 Schritte</span><strong class="plus">+ 242 kcal</strong><span class="weg">✕</span></li>
+      <li><span class="datum">23.11.</span><span class="was">9.250 Schritte</span><strong class="plus">+ 366 kcal</strong><span class="weg">✕</span></li>
+      <li class="tj-neu"><span class="plus-zeichen">+</span> Eintrag</li>
+    </ul>
+
+    <p class="hinweis">Gerechnet wird nur der Mehraufwand gegenüber dem Sitzen: rund 0,04 kcal je Schritt bei 99 kg. Der Tag kommt automatisch aus dem Journal — Du tippst nur die Schrittzahl ein.</p>
+
+    <div class="aktionen">
+      <button class="btn sek">Schließen</button>
+      <button class="btn speichern">Speichern</button>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,59 @@
+# Daten und Persönliches bleiben lokal (nie ins Repository)
+data/
+privat/
+node_modules/
+android-web/
+
+# Typische Nebenprodukte, die keine Geheimnisse oder Datenbanken veröffentlichen dürfen
+.env
+.env.*
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+*.log
+*.bak
+*.tmp
+.DS_Store
+katalog/cache/
+katalog/extern/cache/
+
+# Zugangsdaten und Schlüssel neben dem Container
+unraid/google.key
+unraid/google.json
+unraid/client_secret_*.json
+unraid/konto.secret
+# Benutzerdaten bleiben lokal, die Vorlage gehört ins Repository.
+User/*
+!User/.template/
+
+# Große Datenbestände und Build-Artefakte
+backups/
+temp/
+apk/
+# Nur die großen Katalog-Bestände. Quell-JSONs und Rezeptbilder bleiben im Repo.
+/katalog/bilder/produkte/
+/katalog/cache/
+/katalog/extern/
+/katalog/ki-bilder/
+keystore/
+*.jks
+*.keystore
+
+# Schlüssel und Zugangsdaten
+unraid/*.json
+unraid/*.key
+unraid/konto.secret
+
+# Android-Build
+android/.gradle/
+android/app/build/
+android/build/
+android/local.properties
+
+# APK-Download (nicht ins Repository)
+public/download/
+
+# Aufgeraeumt, nicht im Repository
+Trash/

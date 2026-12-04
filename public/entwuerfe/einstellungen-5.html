@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Einstellungen — fünf Entwürfe</title>
+<style>
+  :root{
+    --bg:#0f1013; --ink:#ececf0; --ink2:#a9abb4; --line:rgba(255,255,255,.08); --line2:rgba(255,255,255,.15);
+    --card:rgba(255,255,255,.05); --card2:rgba(255,255,255,.03); --accent:#3ddc97; --on-accent:#03140c;
+    --grad:linear-gradient(120deg,#6cf2b6,#3ddc97 48%,#1fb5a0);
+  }
+  *{box-sizing:border-box}
+  body{margin:0;padding:2rem;background:var(--bg);color:var(--ink);font-family:'Inter',system-ui,sans-serif}
+  h1{font-size:1.35rem;margin:0 0 .3rem}
+  .lead{color:var(--ink2);margin:0 0 2rem;font-size:.92rem}
+  .raster{display:grid;grid-template-columns:repeat(auto-fit,minmax(19rem,1fr));gap:1.6rem}
+  .entwurf{background:var(--card2);border:1px solid var(--line);border-radius:1.2rem;padding:1rem}
+  .entwurf h2{font-size:.95rem;margin:.1rem 0 .15rem}
+  .entwurf p{font-size:.8rem;color:var(--ink2);margin:0 0 .9rem;line-height:1.35}
+  .fenster{background:#141519;border:1px solid var(--line);border-radius:1rem;padding:.9rem;min-height:24rem}
+  .titel{font-size:1rem;font-weight:700;margin:0 0 .8rem}
+  .zeile{display:flex;align-items:center;justify-content:space-between;gap:.6rem;padding:.62rem .7rem;border-radius:.7rem;background:var(--card);border:1px solid var(--line);margin-bottom:.4rem;font-size:.85rem}
+  .zeile small{display:block;color:var(--ink2);font-size:.72rem;margin-top:.1rem}
+  .wert{color:var(--ink2);font-size:.78rem}
+  .abschnitt{font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink2);margin:.9rem 0 .4rem}
+  .schalter{width:2.6rem;height:1.45rem;border-radius:999px;background:var(--grad);position:relative;flex:none}
+  .schalter::after{content:'';position:absolute;right:.16rem;top:.16rem;width:1.13rem;height:1.13rem;border-radius:50%;background:#07130e}
+  .schalter.aus{background:rgba(255,255,255,.14)}
+  .schalter.aus::after{right:auto;left:.16rem;background:#cfd2da}
+  .segmente{display:flex;gap:.25rem;background:rgba(0,0,0,.3);padding:.2rem;border-radius:.6rem}
+  .segmente span{padding:.25rem .55rem;border-radius:.45rem;font-size:.72rem;color:var(--ink2)}
+  .segmente .an{background:var(--card);color:var(--ink)}
+  .kacheln{display:grid;grid-template-columns:1fr 1fr;gap:.5rem}
+  .kachel{background:var(--card);border:1px solid var(--line);border-radius:.8rem;padding:.75rem;font-size:.82rem}
+  .kachel b{display:block;margin:.35rem 0 .1rem}
+  .kachel small{color:var(--ink2);font-size:.7rem}
+  .punkt{width:1.6rem;height:1.6rem;border-radius:.5rem;background:rgba(61,220,151,.15);display:grid;place-items:center;color:var(--accent);font-size:.9rem}
+  .leiste{display:flex;gap:.4rem;margin-bottom:.7rem}
+  .chip{padding:.3rem .6rem;border-radius:999px;border:1px solid var(--line);font-size:.72rem;color:var(--ink2)}
+  .chip.an{border-color:var(--accent);color:var(--accent)}
+  .sheet{position:relative;border-top:1px solid var(--line);margin-top:.8rem;padding-top:.7rem}
+  .sheet::before{content:'';display:block;width:2.4rem;height:.25rem;border-radius:999px;background:rgba(255,255,255,.2);margin:-.35rem auto .6rem}
+  .suche{display:flex;align-items:center;gap:.5rem;background:rgba(0,0,0,.3);border:1px solid var(--line);border-radius:.7rem;padding:.5rem .7rem;color:var(--ink2);font-size:.8rem;margin-bottom:.7rem}
+  .zweispaltig{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+  .gross{background:var(--grad);color:var(--on-accent);border-radius:.8rem;padding:.8rem;font-weight:700;font-size:.85rem}
+</style>
+</head>
+<body>
+<h1>Einstellungen — fünf Entwürfe</h1>
+<p class="lead">Gleiche Inhalte, fünf Aufbauweisen. Sag, welche Richtung passt.</p>
+<div class="raster">
+
+  <section class="entwurf">
+    <h2>A — Liste mit Unterseiten</h2>
+    <p>Ruhig, ein Punkt pro Zeile. Jeder öffnet seine eigene Seite.</p>
+    <div class="fenster">
+      <p class="titel">Einstellungen</p>
+      <div class="zeile"><span>Darstellung<small>Farben, Schriftgröße</small></span><span class="wert">›</span></div>
+      <div class="zeile"><span>Sprache und Einheiten<small>Deutsch · kg, cm</small></span><span class="wert">›</span></div>
+      <div class="zeile"><span>KI-Gedächtnis<small>an · 4 Notizen</small></span><span class="wert">›</span></div>
+      <div class="zeile"><span>Fotos aufbewahren<small>Bilder der Mahlzeiten</small></span><span class="wert">›</span></div>
+      <div class="zeile"><span>Teilen<small>Open Food Facts</small></span><span class="wert">›</span></div>
+      <div class="zeile"><span>Über Kostbar<small>Lizenzen und Hinweise</small></span><span class="wert">›</span></div>
+    </div>
+  </section>
+
+  <section class="entwurf">
+    <h2>B — Alles auf einer Seite</h2>
+    <p>Kein Klick nötig, dafür scrollen. Schalter direkt bedienbar.</p>
+    <div class="fenster">
+      <p class="titel">Einstellungen</p>
+      <p class="abschnitt">Darstellung</p>
+      <div class="zeile"><span>Farben</span><span class="segmente"><span>System</span><span class="an">Hell</span><span>Dunkel</span></span></div>
+      <div class="zeile"><span>Schriftgröße</span><span class="wert">100 %</span></div>
+      <p class="abschnitt">Daten</p>
+      <div class="zeile"><span>KI-Gedächtnis</span><span class="schalter"></span></div>
+      <div class="zeile"><span>Fotos aufbewahren</span><span class="schalter"></span></div>
+      <div class="zeile"><span>Teilen</span><span class="schalter aus"></span></div>
+    </div>
+  </section>
+
+  <section class="entwurf">
+    <h2>C — Kacheln mit Blatt</h2>
+    <p>Vier große Bereiche, der Rest öffnet sich von unten.</p>
+    <div class="fenster">
+      <p class="titel">Einstellungen</p>
+      <div class="kacheln">
+        <div class="kachel"><span class="punkt">◐</span><b>Darstellung</b><small>Hell · 100 %</small></div>
+        <div class="kachel"><span class="punkt">A</span><b>Einheiten</b><small>kg, cm</small></div>
+        <div class="kachel"><span class="punkt">✳</span><b>KI-Gedächtnis</b><small>an · 4 Notizen</small></div>
+        <div class="kachel"><span class="punkt">⧉</span><b>Daten</b><small>Fotos, Teilen</small></div>
+      </div>
+      <div class="sheet">
+        <p class="abschnitt">Zuletzt geändert</p>
+        <div class="zeile"><span>Akzentfarbe</span><span class="wert">Grün</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="entwurf">
+    <h2>D — Suche und Chips</h2>
+    <p>Schnellspringen statt scrollen. Gut, wenn es später viele Punkte werden.</p>
+    <div class="fenster">
+      <p class="titel">Einstellungen</p>
+      <div class="suche">🔍 Einstellung suchen</div>
+      <div class="leiste"><span class="chip an">Alle</span><span class="chip">Darstellung</span><span class="chip">Daten</span><span class="chip">Chat</span></div>
+      <div class="zeile"><span>Farben<small>Hell</small></span><span class="wert">›</span></div>
+      <div class="zeile"><span>Schriftgröße<small>100 %</small></span><span class="wert">›</span></div>
+      <div class="zeile"><span>KI-Gedächtnis<small>an</small></span><span class="wert">›</span></div>
+    </div>
+  </section>
+
+  <section class="entwurf">
+    <h2>E — Zwei Spalten mit Hauptschalter</h2>
+    <p>Links die Gruppen, rechts der Inhalt. Oben das Wichtigste groß.</p>
+    <div class="fenster">
+      <p class="titel">Einstellungen</p>
+      <div class="gross">KI-Gedächtnis ist an — 4 Dinge gemerkt</div>
+      <div class="zweispaltig" style="margin-top:.6rem">
+        <div>
+          <div class="zeile"><span>Darstellung</span></div>
+          <div class="zeile"><span>Einheiten</span></div>
+          <div class="zeile"><span>Daten</span></div>
+        </div>
+        <div>
+          <div class="zeile"><span>Farben</span><span class="segmente"><span class="an">Hell</span><span>Dunkel</span></span></div>
+          <div class="zeile"><span>Schriftgröße</span><span class="wert">100 %</span></div>
+          <div class="zeile"><span>Teilen</span><span class="schalter aus"></span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</div>
+</body>
+</html>

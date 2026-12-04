@@ -1,0 +1,182 @@
+/* Darstellung: fünf Varianten für Karten und Abstände.
+ * Gewählt wird in den Einstellungen; gesteuert über html[data-stil]. */
+
+/* ---------- A: Gruppen — Rahmen nur um eigenständige Einheiten ---------- */
+html[data-stil="a"] .nv .nv-kpi {
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+}
+html[data-stil="a"] .nv .nv-kpi-grid > .nv-kpi + .nv-kpi {
+  padding-left: 1rem;
+  border-left: 1px solid var(--line);
+}
+html[data-stil="a"] .heute-theme .nv .heute-verlauf .nv-entry,
+html[data-stil="a"] .nv .nv-body .nv-entry {
+  border: 0;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+}
+html[data-stil="a"] .heute-theme .nv .heute-verlauf .nv-entry + .nv-entry,
+html[data-stil="a"] .nv .nv-body .nv-entry + .nv-entry {
+  border-top: 1px solid var(--line);
+}
+
+/* ---------- B: Flach — kein Rahmen, Abschnitte durch Abstand und Haarline ---------- */
+html[data-stil="b"] .v3-heute .kospa-karte,
+html[data-stil="b"] .nv-stats .kospa-karte {
+  padding-inline: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+}
+html[data-stil="b"] .nv-stats .kospa-karte + .kospa-karte,
+html[data-stil="b"] .home-grid > .home-kachel + .home-kachel,
+html[data-stil="b"] .widget-raster > .home-kachel + .home-kachel {
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--line);
+}
+html[data-stil="b"] .nv .nv-kpi {
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+}
+html[data-stil="b"] .nv .nv-kpi-grid > .nv-kpi + .nv-kpi {
+  padding-left: 1rem;
+  border-left: 1px solid var(--line);
+}
+html[data-stil="b"] .heute-theme .nv .heute-verlauf .nv-entry,
+html[data-stil="b"] .nv .nv-body .nv-entry {
+  border: 0;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+}
+html[data-stil="b"] .heute-theme .nv .heute-verlauf .nv-entry + .nv-entry,
+html[data-stil="b"] .nv .nv-body .nv-entry + .nv-entry {
+  border-top: 1px solid var(--line);
+}
+
+/* ---------- C: Ein Held — nur die Bilanz trägt einen Rahmen ---------- */
+html[data-stil="c"] .v3-heute .kospa-karte:not(.heute-bilanz),
+html[data-stil="c"] .nv-stats .kospa-karte:not(.heute-bilanz) {
+  padding-inline: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+}
+html[data-stil="c"] .nv-stats .kospa-karte + .kospa-karte,
+html[data-stil="c"] .home-grid > .home-kachel + .home-kachel,
+html[data-stil="c"] .widget-raster > .home-kachel + .home-kachel {
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--line);
+}
+html[data-stil="c"] .nv .nv-kpi {
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+}
+html[data-stil="c"] .nv .nv-kpi-grid > .nv-kpi + .nv-kpi {
+  padding-left: 1rem;
+  border-left: 1px solid var(--line);
+}
+html[data-stil="c"] .heute-theme .nv .heute-verlauf .nv-entry,
+html[data-stil="c"] .nv .nv-body .nv-entry {
+  border: 0;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+}
+html[data-stil="c"] .heute-theme .nv .heute-verlauf .nv-entry + .nv-entry,
+html[data-stil="c"] .nv .nv-body .nv-entry + .nv-entry {
+  border-top: 1px solid var(--line);
+}
+
+/* ---------- E: Blatt — ein Rahmen um die ganze Seite, innen nur Haarlinien ---------- */
+html[data-stil="e"] .nv-stats .nv-body,
+html[data-stil="e"] .home-grid {
+  padding: 1rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius, 16px);
+  background:
+    radial-gradient(120% 90% at 0% 0%, color-mix(in srgb, var(--accent) 7%, transparent), transparent 55%),
+    linear-gradient(180deg, var(--card-a, var(--card)), var(--card-b, var(--card)));
+  box-shadow: var(--heute-glanz, none);
+}
+html[data-stil="e"] .nv-stats .kospa-karte,
+html[data-stil="e"] .v3-heute .kospa-karte {
+  padding-inline: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+}
+html[data-stil="e"] .nv-stats .kospa-karte + .kospa-karte,
+html[data-stil="e"] .home-grid > .home-kachel + .home-kachel,
+html[data-stil="e"] .widget-raster > .home-kachel + .home-kachel {
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--line);
+}
+html[data-stil="e"] .nv .nv-kpi {
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+}
+html[data-stil="e"] .nv .nv-kpi-grid > .nv-kpi + .nv-kpi {
+  padding-left: 1rem;
+  border-left: 1px solid var(--line);
+}
+html[data-stil="e"] .heute-theme .nv .heute-verlauf .nv-entry,
+html[data-stil="e"] .nv .nv-body .nv-entry {
+  border: 0;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+}
+html[data-stil="e"] .heute-theme .nv .heute-verlauf .nv-entry + .nv-entry {
+  border-top: 1px solid var(--line);
+}
+
+/* ---------- F: Eckig — harte Kanten, kein Schatten, dichter gesetzt ---------- */
+html[data-stil="f"] .kospa-karte,
+html[data-stil="f"] .nv .nv-kpi,
+html[data-stil="f"] .heute-theme .heute-bilanz {
+  border-radius: 0;
+}
+html[data-stil="f"] .kospa-karte {
+  --karte-pad: .8rem;
+  box-shadow: none;
+}
+html[data-stil="f"] .heute-theme .heute-bilanz .kospa-karte {
+  border-radius: 0;
+}
+html[data-stil="f"] .heute-theme .nv .heute-verlauf .nv-entry,
+html[data-stil="f"] .nv .nv-body .nv-entry {
+  border-radius: 0;
+}
+
+/* Wahl in den Einstellungen */
+.darstellung-liste { display: grid; gap: .5rem; margin: .4rem 0 0; }
+.darstellung-wahl {
+  display: grid;
+  gap: .15rem;
+  text-align: left;
+  padding: .6rem .75rem;
+  border: 1px solid var(--line);
+  border-radius: .6rem;
+  background: var(--card);
+  color: var(--fg);
+}
+.darstellung-wahl strong { font-size: .95rem; }
+.darstellung-wahl span { font-size: .78rem; color: var(--mute); }
+.darstellung-wahl[aria-pressed="true"] {
+  border-color: var(--accent, var(--cy));
+  box-shadow: inset 0 0 0 1px var(--accent, var(--cy));
+}

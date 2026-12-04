@@ -1,0 +1,36 @@
+<?xml version="1.0"?>
+<Container version="2">
+  <Name>Kostbar</Name>
+  <Repository>kostbar:1.0</Repository>
+  <Registry/>
+  <Network>br0</Network>
+  <MyIP>192.0.2.10</MyIP>
+  <Shell>sh</Shell>
+  <Privileged>false</Privileged>
+  <Support/>
+  <Project/>
+  <Overview>Kostbar – Ernährungsplaner und freiwilliges Ernährungstagebuch. Node.js ohne npm-Abhängigkeiten, SQLite-Datenbank. Feste IP 192.0.2.10 im Netz br0, Port 8787.</Overview>
+  <Category>Tools: HomeAutomation:</Category>
+  <WebUI>http://[IP]:[PORT:8787]/</WebUI>
+  <TemplateURL/>
+  <Icon>http://192.0.2.10:8787/icon.png</Icon>
+  <ExtraParams>--user=99:100 --env-file=/pfad/zu/kostbar/.env</ExtraParams>
+  <PostArgs/>
+  <CPUset/>
+  <DateInstalled>1795536000</DateInstalled>
+  <DonateText/>
+  <DonateLink/>
+  <Requires/>
+  <Config Name="Weboberfläche" Target="8787" Default="8787" Mode="tcp" Description="Port der App im Container. Bei eigener IP (br0) ohne Host-Mapping erreichbar unter http://192.0.2.10:8787" Type="Port" Display="always" Required="true" Mask="false">8787</Config>
+  <Config Name="Produktbilder" Target="/app/katalog/bilder/produkte" Default="/pfad/zu/kostbar/katalog/bilder/produkte" Mode="rw" Description="Selbst aufgenommene Produktfotos, liegen bei den Katalogbildern unter produkte/ (im Browser unter /fotos/)" Type="Path" Display="always" Required="true" Mask="false">/pfad/zu/kostbar/katalog/bilder/produkte</Config>
+  <Config Name="Daten" Target="/app/data" Default="/pfad/zu/kostbar/data" Mode="rw" Description="SQLite-Datenbank und Sicherungen" Type="Path" Display="always" Required="true" Mask="false">/pfad/zu/kostbar/data</Config>
+  <Config Name="Katalog" Target="/app/katalog" Default="/pfad/zu/kostbar/katalog" Mode="ro" Description="Katalogbilder und Startdaten, nur lesend" Type="Path" Display="always" Required="true" Mask="false">/pfad/zu/kostbar/katalog</Config>
+  <Config Name="HOST" Target="HOST" Default="0.0.0.0" Description="Im Container immer 0.0.0.0" Type="Variable" Display="advanced" Required="false" Mask="false">0.0.0.0</Config>
+  <Config Name="PORT" Target="PORT" Default="8787" Description="Muss zum Port oben passen" Type="Variable" Display="advanced" Required="false" Mask="false">8787</Config>
+  <Config Name="APP_HOSTS" Target="APP_HOSTS" Default="192.0.2.10" Description="Erlaubte Host-Köpfe, Komma-getrennt. Ohne Eintrag antwortet die App mit 421." Type="Variable" Display="advanced" Required="false" Mask="false">192.0.2.10,192.0.2.10:8787,beispiel.de,localhost,localhost:8787,127.0.0.1,127.0.0.1:8787</Config>
+  <Config Name="APP_PASSWORD" Target="APP_PASSWORD" Default="" Description="Optional: HTTP-Basic-Passwort für alle Zugriffe. Leer = keine Anmeldung." Type="Variable" Display="always" Required="false" Mask="true"></Config>
+  <Config Name="APP_USER" Target="APP_USER" Default="kostbar" Description="Benutzername für HTTP-Basic, falls Passwort gesetzt" Type="Variable" Display="advanced" Required="false" Mask="false">kostbar</Config>
+  <Config Name="ZUGANG_BENUTZER" Target="ZUGANG_BENUTZER" Default="kostbar" Description="Benutzername für das Tor-Passwort" Type="Variable" Display="advanced" Required="false" Mask="false">kostbar</Config>
+  <!-- ZUGANG_PASSWORT ist Pflicht und kommt aus /pfad/zu/kostbar/.env. -->
+  <!-- KONTO_SECRET signiert Konto-Cookies (mindestens 32 Zeichen). deploy.sh ergänzt einen fehlenden Eintrag in .env. -->
+</Container>

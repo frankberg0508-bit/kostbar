@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spritze — Fenster</title>
+<link rel="stylesheet" href="/mockups/spritze.css">
+</head>
+<body>
+  <h1>Spritze — so soll das Fenster aussehen</h1>
+  <p class="lead">Kopf wie Variante 2, Eingabe wie Variante 1 — ohne Datum und Uhrzeit, mit dem letzten Wert vorbelegt.</p>
+
+  <div class="fenster kopf-mitte" style="max-width:440px">
+    <span class="sym gross" aria-hidden="true">💉</span>
+    <h2>Spritze</h2>
+    <p class="sub">0,5 mg · nächste Dosis in 3 Tagen</p>
+    <div class="balken"><i class="gruen" style="width:57%"></i></div>
+    <p class="zusatz">Semaglutid · wöchentlich · zuletzt am 21.11.</p>
+
+    <div class="zwei-spalten" style="margin-top:16px">
+      <div class="feld"><label>Präparat</label>
+        <select><option>Semaglutid (GLP-1)</option><option>Tirzepatid (GLP-1)</option><option>Insulin</option></select></div>
+      <div class="feld"><label>Rhythmus</label>
+        <select><option>wöchentlich</option><option>täglich</option></select></div>
+    </div>
+
+    <div class="zwei-spalten">
+      <div class="feld"><label>Dosis</label><input type="text" value="0,5"></div>
+      <div class="feld"><label>Einheit</label><select><option>mg</option><option>IE</option></select></div>
+    </div>
+
+    <p class="label" style="margin-top:16px">Einträge</p>
+    <ul class="liste">
+      <li class="heute"><span class="datum">25.11.</span><span class="was">Semaglutid</span><span class="dosis">0,5 mg</span></li>
+      <li><span class="datum">21.11.</span><span class="was">Semaglutid</span><span class="dosis">0,5 mg</span></li>
+      <li><span class="datum">14.11.</span><span class="was">Semaglutid</span><span class="dosis">0,25 mg</span></li>
+      <li class="neu">+ Eintrag</li>
+    </ul>
+
+    <div class="aktionen">
+      <button class="btn sek">Schließen</button>
+      <button class="btn">Speichern</button>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="kostbar_dunkel">#0F1013</color>
+    <color name="widget_text">#ECECF0</color>
+    <color name="widget_muted">#A9ABB4</color>
+    <color name="widget_protein">#7AA8FF</color>
+    <color name="widget_fiber">#8FD694</color>
+    <color name="widget_fat">#FFB27A</color>
+    <color name="widget_carbs">#FFD166</color>
+    <color name="widget_salt">#FF92A8</color>
+    <color name="widget_water">#84DBE5</color>
+</resources>

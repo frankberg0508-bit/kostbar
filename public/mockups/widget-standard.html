@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kostbar · Widget-Standard</title>
+<link rel="stylesheet" href="/kospa/style.css">
+<link rel="stylesheet" href="/kospa/heute.css">
+<link rel="stylesheet" href="/mockups/widget-standard.css">
+</head>
+<body class="heute-theme">
+<div class="muster">
+  <h1>Ein Skelett für alle Kacheln</h1>
+  <p class="unter">Sechs Beispiele, alle gleich aufgebaut. Was sich ändert, ist nur der Inhalt.
+    Die Stellen für Ziel, Wert, Hinweis und Balken liegen in jeder Kachel auf derselben Höhe —
+    dadurch bleibt das Raster ruhig, egal welche Widgets an sind.</p>
+
+  <ul class="teile">
+    <li><b>1</b>Titel</li>
+    <li><b>2</b>Ziel rechts</li>
+    <li><b>3</b>großer Wert</li>
+    <li><b>4</b>Hinweis</li>
+    <li><b>5</b>Balken am Fuß</li>
+  </ul>
+
+  <div class="abschnitt">Ganz oben, volle Breite</div>
+  <div class="raster">
+    <article class="kachel kachel-notiz">
+      <div class="kachel-kopf"><h2>Notiz</h2><span class="chip offen">frei</span></div>
+      <p class="notiz-text">Noch keine Notiz — tippen zum Schreiben</p>
+      <div class="kachel-fuss">Samstag, 28. November</div>
+    </article>
+  </div>
+
+  <div class="abschnitt">Mit Ziel</div>
+  <div class="raster">
+
+    <article class="kachel">
+      <div class="kachel-kopf"><h2>Gewicht</h2><span class="chip">Ziel 88,0 kg</span></div>
+      <div class="kachel-wert">98,7 <small>kg</small></div>
+      <p class="kachel-hinweis gut">▼ 1,6 kg seit dem Start</p>
+      <div class="balken"><i class="gut" style="width:64%"></i></div>
+    </article>
+
+    <article class="kachel">
+      <div class="kachel-kopf"><h2>Blutzucker</h2><span class="chip">Ziel 120 mg/dl</span></div>
+      <div class="kachel-wert">133 <small>mg/dl</small></div>
+      <p class="kachel-hinweis schlecht">13 über dem Ziel · 08:12 Uhr</p>
+      <div class="balken"><i class="schlecht" style="width:78%"></i></div>
+    </article>
+
+    <article class="kachel">
+      <div class="kachel-kopf"><h2>Aktivität</h2><span class="chip">Ziel 10.000</span></div>
+      <div class="kachel-wert">4.321 <small>Schritte</small></div>
+      <p class="kachel-hinweis">43 % · es fehlen 5.679</p>
+      <div class="balken"><i style="width:43%"></i></div>
+    </article>
+
+    <article class="kachel">
+      <div class="kachel-kopf"><h2>Tagesbudget</h2><span class="chip">2.160 kcal</span></div>
+      <div class="kachel-wert">820 <small>gegessen</small></div>
+      <p class="kachel-hinweis">1.340 kcal übrig · 38 %</p>
+      <div class="balken"><i class="gut" style="width:38%"></i></div>
+    </article>
+
+
+    <article class="kachel">
+      <div class="kachel-kopf"><h2>Spritze</h2><span class="chip">heute</span></div>
+      <div class="kachel-wert">14 <small>mg</small></div>
+      <p class="kachel-hinweis">Semaglutid (GLP-1) · zuletzt 26.11.</p>
+      <div class="balken"><i class="gut" style="width:100%"></i></div>
+    </article>
+
+  </div>
+
+  <div class="abschnitt">Ohne Ziel — gleiches Maß, nur ohne Chip-Inhalt und ohne Balken</div>
+  <div class="raster">
+
+
+    <article class="kachel">
+      <div class="kachel-kopf"><h2>Fasten</h2><span class="chip">16:8</span></div>
+      <div class="kachel-wert">12:40 <small>h</small></div>
+      <p class="kachel-hinweis">noch 3 h 20 min</p>
+      <div class="balken"><i style="width:79%"></i></div>
+    </article>
+
+    <article class="kachel">
+      <div class="kachel-kopf"><h2>Vorrat &amp; Einkauf</h2><span class="chip offen">14 Artikel</span></div>
+      <div class="kachel-wert">3 <small>offen</small></div>
+      <p class="kachel-hinweis">auf der Einkaufsliste</p>
+    </article>
+
+  </div>
+</div>
+</body>
+</html>
